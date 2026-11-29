@@ -365344,27 +365344,733 @@
         "Jacopo Serpieri"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240261261",
+      "title": "Degradation assessment of I&C cable insulation materials under synergistic ageing environment in NPPs",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115355",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115355",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "T.V. Santhosh",
+        "N.B. Shrestha",
+        "A.K. Ahirwar",
+        "P.K. Ramteke",
+        "V. Gopika",
+        "J. Chattopadhyay"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7164546894",
+      "title": "A differential MSM method for improved reactivity prediction of the JHR",
+      "abstract": "The experimental Jules Horowitz Reactor (JHR), currently under construction at Cadarache, will provide a state-of-the-art installation to investigate structural materials and fuel behavior under irradiation. The reactor core design is associated with a set of manufacturing tolerances impacting directly the reactivity predictions. The present study focuses on the application of a variant of the Modified Source Multiplication (MSM) method to determine the reactivity conditions of the core startup prior to the first subcritical approach, in order to predict the critical control rod position. Unlike the conventional MSM method, the differential MSM approach does not require to start from a known reference value of the reactivity for a given reactor configuration. The results show that this variant of the MSM method can be efficient at significantly reducing epistemic uncertainties arising from manufacturing tolerances of the main constituents of the core.",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113044",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113044",
+      "cited_by_count": 0,
+      "keywords": [
+        "Jules Horowitz Reactor",
+        "reactivity prediction",
+        "epistemic uncertainty",
+        "manufacturing tolerances",
+        "reactor core design"
+      ],
+      "authors": [
+        "Allan Gellenoncourt",
+        "David Blanchet",
+        "R. Jacqmin",
+        "Benoît Gall"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7204179085",
+      "title": "Cause analysis and model improvement for underestimation of 41Ar source term in reactor building of PWR nuclear power plant",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113064",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113064",
+      "cited_by_count": 0,
+      "keywords": [
+        "argon-41",
+        "reactor building",
+        "pressurized water reactor",
+        "radiation protection",
+        "nuclear data"
+      ],
+      "authors": [
+        "Lili Zhang",
+        "Huaiming Cui",
+        "Bo Wang",
+        "Songqian Tang",
+        "Xingjian Wen",
+        "Tao Zhang",
+        "Gen Li",
+        "Lan Li",
+        "Futing Jing"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240209986",
+      "title": "Green-synthesized Fe3O4/ZrO2 nanocomposites: morphological, optical, photocatalytic, and gamma radiation shielding properties",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113070",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113070",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Taymour A. Hamdalla",
+        "Heba Ibrahim Abd El‐Moaty",
+        "Mai M. Khalaf",
+        "Abdulrhman M. Alsharari",
+        "Hany M. Abd El‐Lateef",
+        "Shams A.M. Issa"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240227027",
+      "title": "First measurement of the neutron capture cross section in the 13–15 MeV neutron-energy range using a highly enriched 134Xe isotope gas target",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113066",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113066",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Junhua Luo",
+        "Long He",
+        "Li Jiang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240242413",
+      "title": "Numerical study on the thermal–hydraulic characteristics of a rotating lithium target for an accelerator-based boron neutron capture therapy system",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113054",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113054",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Jing Qiu",
+        "Chen QiJian",
+        "Yufeng Guo",
+        "Guan Wang",
+        "Su XingKang",
+        "Wang YongQuan",
+        "Gu Long"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240255828",
+      "title": "Loss of coolant accident in the pump suction line in CANDU-6 nuclear power plant: Effect of CCFL modelling and the break size",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113017",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113017",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Santiago F. Corzo",
+        "Johan Sarache Piña",
+        "Ricardo Ugarte",
+        "Damián Enrique Ramajo"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240214836",
+      "title": "Influence of boron on hydrogen adsorption behavior of Ti-V-Nb non-evaporable getter surfaces for fusion relevant vacuum devices",
+      "abstract": "Non-evaporable getter (NEG) technologies are one of the vacuum solutions deployed in tokamak systems including the main chamber, neutral beam injection (NBI) ducts, and divertor regions to maintain ultra-high vacuum for plasma stability and reliable operation. Ternary Ti-V-Nb alloys are promising distributed getter coatings due to their low activation temperature, high sorption capacity and structural stability. Tokamak wall boronization suppresses plasma impurities but introduces boron species that may alters getter performance. Our DFT calculations investigate hydrogen adsorption and electronic structure modification on three amorphous Ti-V-Nb surfaces: Pristine, B-dispersed, B-clustered. The pristine H4 site exhibits strong hydrogen adsorption (-1.517 eV) and the highest d-band centre (-1.379 eV). Boron contamination weakens adsorption to -1.057 eV (B-dispersed) and -1.174 eV (B-clustered), shifting d-band downward to -1.525 eV and -1.504 eV. PDOS reveals reduced metal-H orbital overlap and B 2p states forming B-H bonds. Mulliken analysis shows strong B-H bond populations of 0.86 (B-dispersed) and 0.98 (B-clustered). EDD maps visualize charge accumulation around H and B atoms. Work function increases from 3.348 eV (pristine) to 3.392 eV (B-dispersed) and 3.384 eV (B-clustered). LST/QST calculations show mean surface-to-subsurface H penetration barriers increase from 1.390 eV (pristine) to 1.574 eV (B-dispersed) and 1.516 eV (B-clustered). B-clustered surface adsorb slightly more strongly and have lower barriers than B-dispersed because B-B interactions partially compensate weakened metal-H bonding. Boron distribution affects adsorption at boron-containing sites where dispersed binds least strongly while clustering partially mitigates this and metal-only sites remain unaffected. These findings clarify boronization effects on Ti-V-Nb NEG coatings.",
+      "journal_name": "Journal of Nuclear Science and Technology",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1080/00223131.2026.2764249",
+      "doi": "https://doi.org/10.1080/00223131.2026.2764249",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Alvin Kambondo",
+        "Jie Wang",
+        "Yan Yang Qin",
+        "Aleena Ishfaq",
+        "Pan Huang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7162067893",
+      "title": "Development of 1 MGy Rad Hard Electronics for ITER Remote Handling",
+      "abstract": "The ITER project requires advanced remote handling systems to maintain reactor components in highly radioactive environments and constrained spaces. This work presents the development work over the past 10 years in the field of radiation-hardened electronics for ITER’s remote handling applications. To address the challenges of space constraints due to packed environment, it has been necessary to reduce the number of cables and miniaturising the surveillance systems. To this end, a radiation-hardened multiplexer and camera have been developed, targeting a total ionizing dose tolerance of 1 MGy. The approach is centered on the creation of application-specific integrated circuits (ASICs) integrated into modular systems. Fusion for Energy (F4E) collaborated with experienced industrial partners to apply robust design methodologies that mitigate radiation effects at these extreme levels. The development process followed incremental steps in complexity, validated through simulations and reliabiltiy tests, including irradiations. In the absence of dedicated standards for such high radiation environments, the ESCC 22900 standard for space applications was used as a reference. The resulting MARCO multiplexer, based on the BiSS protocol, enables modular and scalable sensor and actuator integration, while the compact camera system demonstrates the feasibility of deploying digital imaging in harsh environments. These innovations significantly reduce cabling requirements and enable new capabilities for remote operations in ITER, with potential applicability to other radiation-harsh environments.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-11-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104887",
+      "doi": "https://doi.org/10.1016/j.net.2026.104887",
+      "cited_by_count": 0,
+      "keywords": [
+        "radiation-hardened electronics",
+        "multiplexer",
+        "camera systems",
+        "application-specific integrated circuits",
+        "surveillance systems",
+        "cabling reduction",
+        "fusion reactor maintenance"
+      ],
+      "authors": [
+        "Laura Mont Casellas",
+        "Nicola Pintus",
+        "Emilio Ruiz Morales",
+        "Nicole Alejandra Pintos Cabera",
+        "Carlos Arcediano",
+        "Ying Cao",
+        "David Geys",
+        "Hagen Marien",
+        "Sam Thys",
+        "Jelle Van Rethy",
+        "Vincent Goiffon",
+        "Olivier Marcelot",
+        "Sébastien Rolando",
+        "M. Dentan",
+        "Marta Bagatin",
+        "Laurent Berti",
+        "Richard Meek",
+        "Olli Suominen",
+        "Carmen Casterás Román",
+        "N. Van De Ven",
+        "Marco Chiappone",
+        "Sevil de Veer",
+        "Marco Van Uffelen"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240259886",
+      "title": "Component-Based 3-D Neutron Activation Analysis for BWR Decommissioning: Chinshan NPP",
+      "abstract": "This study presents a neutron activation analysis and a systematic 3-D component-based visualization workflow for the reactor pressure vessel (RPV) and internal components of Chinshan Nuclear Power Plant, a General Electric BWR/4 reactor with approximately 40 years of operation under decommissioning. MCNP was used for high-fidelity neutron flux calculations on a uniform 6-inch Cartesian mesh with 56-group energy resolution, and ORIGEN performed mesh-wise activation assessments for five structural materials. The key methodological contribution is a complete workflow converting MCNP/ORIGEN mesh results to VTK format for global visualization and mapping them onto component-specific finite-element meshes (ExodusII) via log-trilinear interpolation — a method shown to produce distributions more physically consistent with the expected exponential attenuation behavior of radiation fields than nearest-cell and trilinear approaches. Results show that the top guide plate, core shroud, and core bottom plate contain significant fractions of Greater-Than-Class-C (GTCC) waste (up to 67.33%, 29.27%, and 30.54% by volume under conservative assumptions), while the RPV, dryer, separator, standpipe, and biological shield concrete are entirely Class A. These 3-D activation maps provide direct quantitative inputs for LLW classification, segmentation planning, and radiological safety assessments during decommissioning. Experimental validation through physical sampling and radiochemical measurements is planned as future work.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-11-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104888",
+      "doi": "https://doi.org/10.1016/j.net.2026.104888",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Po-Feng Lin",
+        "Tian-Zhuoh Lee"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240218399",
+      "title": "Recursive uncertainty aware inverse heat conduction for thermal load reconstruction in thermally stratified piping",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129964",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129964",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Qais Saifi",
+        "Vladislav V. Filonov"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240239594",
+      "title": "Augmenting vapor compression cooling capacity via direct evaporator spray integration for Li-ion battery thermal regulation",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129947",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129947",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Tian Jiang",
+        "Zhuohang Zhang",
+        "Shuo Tang",
+        "Shihao Wei",
+        "Zhendong Xiong",
+        "Trevor Hocksun Kwan",
+        "Jielin Luo"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7172533377",
+      "title": "Graph neural network based real-time prediction of temperature fields in thermal batteries for hybrid electric vehicle exhaust heat recovery",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129953",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129953",
+      "cited_by_count": 0,
+      "keywords": [
+        "graph neural networks",
+        "thermal batteries",
+        "phase change materials",
+        "exhaust heat recovery",
+        "hybrid electric vehicles",
+        "automotive waste heat recovery",
+        "transfer learning"
+      ],
+      "authors": [
+        "Bo Zhu",
+        "Yunhao Li",
+        "Yi Zhang",
+        "Jiaqing Li",
+        "Zexing Wang",
+        "Jiong Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240243194",
+      "title": "Improved modeling of coupled heat and moisture transfer in textile tumbler drying: Parameter refinement and thermal-hygric coupling characteristics",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129950",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129950",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Zhuang Chen",
+        "Yanhua Guo",
+        "Jiajun Zhao",
+        "Shao Jing’ai",
+        "张淑蓉",
+        "Shuangquan Shao"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240251411",
+      "title": "Heat transfer and drag around porous spheroids in Carreau fluids: Distinct couplings of inertia with rheology and geometry",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129941",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129941",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Pengyue Guo",
+        "Haishan Miao",
+        "Dechao Hu",
+        "Xizhong An",
+        "Dongmin Yang",
+        "Shibo Kuang",
+        "Hao Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240259262",
+      "title": "Modeling low-pressure evaporation through coupled CFD and non-equilibrium thermodynamics",
+      "abstract": "Computational Fluid Dynamics (CFD) is a powerful tool for investigating evaporation and the associated transport phenomena at the liquid–vapor interface, offering spatial details beyond what is typically accessible in experiments. However, the predictive accuracy of CFD simulations depends critically on the interfacial model used to describe mass and heat fluxes. Experimentally observed temperature discontinuities across the vapor–liquid interface are typically neglected or artificially enforced as fixed boundary values. In this work, we present a CFD framework that fully integrates the force-flux formulation of Non-Equilibrium Thermodynamics (NET) at the liquid–vapor interface. The proposed approach intrinsically satisfies the interfacial conservation equations and predicts the temperature discontinuity as part of the solution rather than requiring it as an a priori input. The model is validated against seven low-pressure evaporation experiments with water and ethanol, covering different geometries, materials, and interface shapes, with good agreement for temperature discontinuities, vapor-side temperature profiles, and surface-averaged evaporation mass fluxes. The validated framework is subsequently used to investigate the influence of large-scale flow structures and key design parameters on the local interfacial mass flux. The results reveal a strong coupling between the liquid-phase flow structures, interfacial temperature distribution, and local evaporation rate, with the highest mass fluxes typically occurring near the three-phase contact line. The sensitivity analysis shows that the experimental configuration can strongly influence the evaporation rate; increasing the container wall thermal conductivity over the investigated range increases the surface-averaged mass flux by more than an order of magnitude. Finally, the interfacial transport resistances are analyzed across the different experimental configurations. For water, the mass transfer resistance collapses onto a common temperature-dependent trend, while the heat transfer resistance collapses when scaled by the local interfacial mass flux, indicating that at a given liquid-side interfacial temperature, the heat transfer resistance is inversely proportional to the local mass flux.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129937",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129937",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Farid Aligolzadeh",
+        "Mohammad Amin Kazemi",
+        "Øivind Wilhelmsen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240220296",
+      "title": "Dynamics of low-frequency large-amplitude combustion oscillations in a scramjet combustor: Effects of fuel injection location",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134148",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134148",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Yitong Zhao",
+        "Ye Tian",
+        "Jianping Li",
+        "Guangming Du"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240237390",
+      "title": "Heat transfer enhancement and thermoelectric performance improvement of a PV/2 T-PCM-TEG hybrid system through channel diameter variation",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134172",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134172",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Xinyu Peng",
+        "Jing Xue",
+        "Chenliang Xu",
+        "Guannan Li",
+        "Chao Ma",
+        "Tao Li"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240244091",
+      "title": "Experimental study on salt pills of adiabatic demagnetization refrigerator in ultra-low temperature",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134218",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134218",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Long Yang",
+        "Yanan Zhao",
+        "Yian Lu",
+        "Yang Cao",
+        "Daoxu Ni",
+        "Heng Tu",
+        "Jun Shen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240246432",
+      "title": "Investigation into the effect of throat width on sCO2 axial turbine stage performance for a high- and low-pressure turbine for CSP applications",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134158",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134158",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Nicholas Hunter Cato",
+        "Johannes P. Pretorius",
+        "Adam Venter",
+        "Ryno Laubscher"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240268478",
+      "title": "A flexible temperature sensor based on conductive polymer/graphene oxide/cobalt tetroxide for early thermal safety monitoring of lithium-ion batteries",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134228",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134228",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Xiangpeng Zheng",
+        "Yunjie Zhu",
+        "Song Xie"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7162679045",
+      "title": "Reduction of detent force in a tubular linear starter/generator for cold-start capability and stable combustion of a free-piston linear range extender",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134012",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134012",
+      "cited_by_count": 0,
+      "keywords": [
+        "detent force reduction",
+        "destructive interference",
+        "cogging force",
+        "end force",
+        "surrogate models",
+        "multi-objective optimization",
+        "cold start",
+        "ignition pressure"
+      ],
+      "authors": [
+        "Yuguo Ma",
+        "Shuojian Wei",
+        "Wenqi Yang",
+        "Yidi Wei",
+        "Boru Jia",
+        "Haoyang Du",
+        "Huihua Feng"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7171661344",
+      "title": "Enhanced in-plane thermal characterization in suspended thin films using localized transducer FDTR: From thermal isolators to heat spreaders",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134133",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134133",
+      "cited_by_count": 0,
+      "keywords": [
+        "frequency-domain thermoreflectance",
+        "in-plane thermal conductivity",
+        "suspended thin films",
+        "heat spreader",
+        "silicon nitride membranes",
+        "polyimide",
+        "graphite",
+        "anisotropic thermal conductivity",
+        "two-dimensional materials"
+      ],
+      "authors": [
+        "Changho Kim",
+        "Minyoung Lee",
+        "Jae Hun Seol"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7172395231",
+      "title": "Data-driven operating strategy design of Bi2Te3-based thermoelectric cooler arrays for efficient multi-hotspot chip thermal management",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134169",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134169",
+      "cited_by_count": 0,
+      "keywords": [
+        "Bi2Te3",
+        "chip thermal management",
+        "hot spot cooling",
+        "multi-objective optimization",
+        "peak temperature prediction",
+        "surrogate-based optimization",
+        "finite element model validation"
+      ],
+      "authors": [
+        "Hangyu Zhang",
+        "Xianhua Nie",
+        "Xinyi Zhang",
+        "Xuan Yao",
+        "Shuai Deng",
+        "Li Zhao"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7220382178",
+      "title": "Thermal storage in conical solar stills using recycled aluminum beverage cans",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134199",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134199",
+      "cited_by_count": 0,
+      "keywords": [
+        "thermal energy storage",
+        "sensible heat storage",
+        "solar desalination",
+        "freshwater production",
+        "exergy efficiency",
+        "black coatings",
+        "circular economy",
+        "waste reuse",
+        "cost analysis",
+        "simple payback period",
+        "El Oued"
+      ],
+      "authors": [
+        "Mohammed El Hadi Attia",
+        "Mohamed Bechir Ben Hamida",
+        "Moataz M. Abdel‐Aziz"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240216335",
+      "title": "Unsteady-state identification of multiple thermal parameters in building envelopes using infrared thermography and physics-informed neural networks",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134214",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134214",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Daifeng Dang",
+        "Yong Zhou",
+        "Heng Zhou",
+        "Zhihao Zhang",
+        "Xiang Li",
+        "Yingying Wang",
+        "Yanfeng Liu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240227252",
+      "title": "Deep reinforcement learning-based multi-objective thermal management for single-phase liquid immersion cooling of high-power charging modules",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134152",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134152",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Haoran Wu",
+        "Jinwang Liu",
+        "Yu Zhang",
+        "Kuibin Huang",
+        "Jiaqi Zhao",
+        "Lei Dong"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240236170",
+      "title": "Energy services in fully integrated, optimally controlled multi-vector micro energy communities: Evaluation of space cooling strategies",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134118",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134118",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Lucas Verleyen",
+        "Jelger Jansen",
+        "Lieve Helsen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240254461",
+      "title": "Salt-resistant evaporator with hydrogel channel and interfacial water activation",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134105",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134105",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Zihan Liang",
+        "Xiaoke Li",
+        "Linzhuang Xing",
+        "Yuan Ha",
+        "Hongyu Yang",
+        "李志民"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240258066",
+      "title": "Numerical thermal analysis and BP-ANN prediction of a lithium-ion battery module with a PCM-metal foam-based hexagonal enclosure",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134132",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134132",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Priti Dnyaneshwar Dhabarde",
+        "Rajendra Prasad Soni",
+        "Jyoti Suryawanshi"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240261804",
+      "title": "A coaxial bypass ejector for enhanced hydrogen recirculation over a wide PEMFC operating range: Surrogate-assisted multi-objective optimization",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134234",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134234",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Seungmin Lee",
+        "Jaesung Hwang",
+        "Jaiyoung Ryu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240262090",
+      "title": "Solar-assisted advanced adiabatic compressed air energy storage system coupled with an organic Rankine cycle for cascaded utilization of stored compression heat",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134155",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134155",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Chuang Wu",
+        "Weiguo Zhang",
+        "Zihao Huang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240216402",
+      "title": "Thermal Analysis and Optimization of Liquid-Cooled Automotive Battery Modules",
+      "abstract": "To improve the thermal performance of automotive prismatic lithium-ion battery modules, a multi-region conjugate heat transfer model comprising the cells, cold plate, and coolant was established in OpenFOAM. The equivalent single-cell model was assessed through a numerical consistency comparison with previously reported COMSOL-based results, and the computational grid was selected through mesh-independence and grid convergence index analyses. Coolant type, flow configuration, and inlet velocity were evaluated using an L9(33) orthogonal design under 2 C discharge. Range analysis and analysis of variance distinguished factor influence trends from statistical significance for the maximum module temperature, Tmax, and maximum temperature difference, ΔTmax. Among the nine cases, water with a six-inlet/five-outlet configuration and an inlet velocity of 0.0465 m/s yielded the lowest Tmax and ΔTmax, at 303.68 and 3.26 K, respectively. Coolant type significantly affected Tmax, whereas no factor was statistically significant for ΔTmax, although inlet velocity showed the largest variation trend. Seven supplementary computational fluid dynamics (CFD) cases formed a 16-sample dataset for a mixed categorical–continuous surrogate model coupled with NSGA-II. The equal-weight normalized ideal-distance criterion identified a compromise optimal scheme of 50% EG/H2O, six-inlet/five-outlet flow, and 0.0461 m/s; CFD recalculation yielded Tmax=304.71 K and ΔTmax=3.17 K.",
+      "journal_name": "Heat Transfer Engineering",
+      "published_date": "2026-11-27",
+      "url": "https://doi.org/10.1080/01457632.2026.2762691",
+      "doi": "https://doi.org/10.1080/01457632.2026.2762691",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Li Li",
+        "Xin Dong",
+        "Guo Xuan Bu"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 14417,
+    "total": 14450,
     "journals": 277,
-    "last_update": "2026-11-28 07:28:21",
-    "reactor-thermal_count": 2384,
-    "heat-transfer_count": 4397,
+    "last_update": "2026-11-29 06:59:51",
+    "reactor-thermal_count": 2394,
+    "heat-transfer_count": 4420,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2577
+        "count": 2593
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1051
+        "count": 1057
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 653
+        "count": 659
       },
       {
         "name": "International Journal of Thermal Sciences",
@@ -365372,11 +366078,11 @@
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 533
+        "count": 535
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 358
+        "count": 359
       },
       {
         "name": "Progress in Nuclear Energy",
@@ -365392,7 +366098,7 @@
       },
       {
         "name": "Journal of Nuclear Science and Technology",
-        "count": 106
+        "count": 107
       },
       {
         "name": "Science",
@@ -365536,7 +366242,7 @@
       },
       {
         "name": "Heat Transfer Engineering",
-        "count": 72
+        "count": 73
       },
       {
         "name": "American Journal of Epidemiology",
@@ -366465,16 +367171,12 @@
     ],
     "trend": [
       {
-        "date": "2026-10-30",
-        "count": 39
-      },
-      {
         "date": "2026-10-31",
         "count": 28
       },
       {
         "date": "2026-11-01",
-        "count": 160
+        "count": 162
       },
       {
         "date": "2026-11-02",
@@ -366578,10 +367280,14 @@
       },
       {
         "date": "2026-11-27",
-        "count": 0
+        "count": 24
       },
       {
         "date": "2026-11-28",
+        "count": 7
+      },
+      {
+        "date": "2026-11-29",
         "count": 0
       }
     ]
@@ -366800,5 +367506,5 @@
       }
     ]
   },
-  "export_time": "2026-11-28T07:28:21.186573"
+  "export_time": "2026-11-29T06:59:51.173466"
 }
