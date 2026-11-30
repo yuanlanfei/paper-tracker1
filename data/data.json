@@ -366050,43 +366050,583 @@
         "Guo Xuan Bu"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7172207075",
+      "title": "Numerical investigation of control rod drop under inclined conditions with frictional contact",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115334",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115334",
+      "cited_by_count": 0,
+      "keywords": [
+        "control rod drop",
+        "frictional contact",
+        "hydrodynamic drag",
+        "beam elements",
+        "drop time",
+        "friction coefficient",
+        "nuclear reactor safety"
+      ],
+      "authors": [
+        "Gil‐Yong Lee",
+        "Kwanghyun Ahn",
+        "Daeguen Lim"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240535778",
+      "title": "Monte Carlo based pin-resolved neutronics and thermal-hydraulics coupling burnup analysis for a small pressurized water reactor",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115352",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115352",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Mingtao He",
+        "Xinxin Wang",
+        "Rong Duan",
+        "Xuezhong Li",
+        "Zhaoyang Qi",
+        "Changyou Zhao",
+        "Dechang Cai"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7202274662",
+      "title": "Function of exposure period in the derivation of operational intervention level for relocation",
+      "abstract": "In protection strategies for nuclear emergencies, operational intervention levels (OILs) serve as triggers for implementing protective actions, such as evacuation and relocation, and are intended to ensure that the public do not receive doses exceeding generic criteria (GC) even if they continue their normal lives without protective actions. In this study, we investigate the effect of variations in the exposure period from radionuclides deposited on the ground surface on the OIL 2 γ function and the default value with respect to relocation using a tool capable of treating the exposure period as a parameter in the OIL function framework developed by the International Atomic Energy Agency (IAEA). By parameterizing the exposure period, the OIL 2 γ functions are calculated. As one possible set of typical lower envelope lines for the result, a set of default OIL 2 γ values that differ from the value recommended by the IAEA is assumed. These default values are evaluated based on the ground shine component of projected doses. The result obtained using the default value recommended by the IAEA suggests a correspondence between the consistency of the exposure period from radionuclides deposited on the ground surface with the exposure period of the GC in the IAEA’s derivation of OIL 2 γ and the ground shine component of the projected dose for the fetus remaining below the GC. The results obtained by varying the former exposure period indicate that whether this component exceeds the GC does not correspond uniquely to the relationship between the two exposure periods.",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113041",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113041",
+      "cited_by_count": 0,
+      "keywords": [
+        "nuclear emergency preparedness",
+        "relocation",
+        "exposure time",
+        "radiation protection",
+        "evacuation"
+      ],
+      "authors": [
+        "hideo kawaguchi"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240537845",
+      "title": "A preliminary event tree method for multi-unit probabilistic safety assessment considering different initiating event impact scopes: application to an AP1000 nuclear power plant",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113080",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113080",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Wanxin Feng",
+        "Mingzhu ZHANG",
+        "Yu YU",
+        "Fenglei Niu"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240564322",
+      "title": "Innovative analytical treatment of a multi-group of delayed neutrons on Feynman alpha formula for a two-energy group reactor model",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113051",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113051",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Ahmed Ebrahim Aboanber",
+        "Abdallah A. Nahla",
+        "Noha M. Hassan"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240532954",
+      "title": "A phase-fitted and amplification-adjusted two-step Runge–Kutta scheme for stiff oscillatory nuclear reactor kinetics",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106713",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106713",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Abeer Aljohani",
+        "Javanshir Zeynalov",
+        "Ali Shokri",
+        "Hosein Saadat"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240535253",
+      "title": "Host-rock screening for geological disposal of radioactive waste under deep uncertainty: A non-aggregative decision framework and carbonate applications",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106714",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106714",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Karol Bot",
+        "Natalie De Falco",
+        "Ofra Klein Ben-David",
+        "Noam Weisbrod"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7240533717",
+      "title": "Predicting Radiocesium Interception Potential in Soils from Physicochemical Properties and the Cesium Distribution Coefficient: Explainable Machine Learning and Transfer Evaluation across Materials",
+      "abstract": "Radiocesium ( 137 Cs) retention in soil is governed by the radiocesium interception potential (RIP), reflecting frayed edge site (FES) capacity in micaceous minerals. We developed an explainable machine learning framework predicting RIP from soil physicochemical properties and the cesium distribution coefficient (Kd), an essential predictor carrying direct selective sorption information. Gradient boosting models (CatBoost, XGBoost) were trained on 849 global soils. Because RIP operationally links to Kd, a Kd-excluded ablation model quantified routine-property performance. Evaluations spanned random cross-validation (CV), blocked CV (by locality, soil group, and region), an internal test set, and a cross-material transfer test (24 silt fractions, 3 clay minerals). CatBoost achieved random CV R 2 of 0.78–0.91 with Kd versus 0.62 without Kd. Stricter blocked CV yielded R 2 = 0.78–0.88 with Kd but dropped to 0.04–0.46 without Kd, demonstrating Kd's necessity across unseen domains. Cross-material transfer reached R 2 = 0.78 (log scale) and 0.56 (original scale). SHAP interpretation showed Kd and K as dominant predictors while bulk clay contributed minimally, consistent with mineralogy governing retention rather than clay quantity. Adding geographic features (Run 3) induced domain-specific memorization (R 2 ≈ 1.00). The model provides an interpretable screening tool for radiocesium hazard assessment within the training domain.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-11-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104883",
+      "doi": "https://doi.org/10.1016/j.net.2026.104883",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Zico Pratama Putra",
+        "Ahsanti Adiba",
+        "Hendra Adhi Pratama",
+        "Budi Setiawan",
+        "Mochamad Adhiraga Pratama",
+        "Sucipta Sucipta",
+        "Sitti Hijraini Nur",
+        "Gustri Nurliati",
+        "Nurul Efri Ekaningrum",
+        "Moh. Cecep Cepi Hikmat",
+        "Andry Setiawan",
+        "Heru Sriwahyuni",
+        "Niken Siwi Pamungkas",
+        "Muhammad Yusuf"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7196990712",
+      "title": "Interfacial evolution and low-energy deicing mechanism of pulsed heating",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129958",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129958",
+      "cited_by_count": 0,
+      "keywords": [
+        "ice accretion",
+        "ice adhesion strength",
+        "ice detachment",
+        "interfacial melting",
+        "power density",
+        "transient heat transfer",
+        "interfacial thermal resistance",
+        "liquid film"
+      ],
+      "authors": [
+        "Zhengang Pu",
+        "Lai Wei",
+        "Yang Qi",
+        "Yunyun Meng",
+        "Nan Wu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240530855",
+      "title": "Optimizing of triply periodic minimal surface based porous media for enhanced heat transfer and energy conversion in micro generators",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129952",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129952",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Yang Jiang",
+        "Hucheng Lei",
+        "Lei Hu",
+        "Xingqin Wu",
+        "Yi Li",
+        "Qingguo Peng"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240531200",
+      "title": "Dual-service cold plate for EV power electronics with multi-directional heat load",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129912",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129912",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Akin Chakma",
+        "Himel Barua",
+        "Amitav Tikadar"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240532773",
+      "title": "Heat transfer during drop impact on a heated wall film",
+      "abstract": "The impact of a single drop on a wetted wall is relevant to numerous industrial applications, especially spray cooling. When the impinging drop is colder than the wall film, the impact produces a local and transient decrease in the wall temperature whose magnitude and duration depend on both the impact hydrodynamics and the subsequent heat conduction. In the present study, synchronized high-speed shadowgraphy and infrared thermography are used to resolve the impact morphology and the two-dimensional temperature field at the film–substrate interface for single silicone-oil drops impacting on heated silicone-oil films. The measurements reveal a pronounced separation between the hydrodynamic time scale of crown formation and collapse and the slower thermal response of the liquid–solid system. A reduced axisymmetric conjugate heat transfer model is developed to describe the long-time thermal response, with established hydrodynamic correlations providing estimates of the post-impact liquid-layer thicknesses. Complementary, the measured interfacial temperature fields are used in transient heat conduction simulations of the sapphire substrate to reconstruct two-dimensional heat flux fields and the resulting area-integrated heat transfer rate. The combined approach captures the characteristic cooling and subsequent reheating of the impact region and provides a framework for relating single-impact heat transfer to the operating parameters of wetted-wall spray cooling.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129939",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129939",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Lukas Weimar",
+        "Jeanette Hussong",
+        "Ilia V. Roisman"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240533109",
+      "title": "Introducing vacancy defects to effectively regulate interfacial thermal transport in silicon/germanium heterostructures",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129959",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129959",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Rong Deng",
+        "Xin Zhang",
+        "Jiapeng Guo",
+        "Yun Dong"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240534134",
+      "title": "Morphology–flow coupling governing film cooling from ablated cylindrical and fan-shaped holes on a turbine vane",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129961",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129961",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Yuansheng LIU",
+        "Weipeng Xue",
+        "Jin He",
+        "Jiaxin Li",
+        "Cunliang LIU",
+        "Lei CHEN",
+        "Penggang LI",
+        "Kun Du"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240547093",
+      "title": "Experimental study of heat transfer in an in-line tube bundle under reciprocating pulsating cross-flow: Effects of Prandtl number and waveform asymmetry",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129963",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129963",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "A R Hayrullin",
+        "A I Haibullina",
+        "Julia Dyachuk",
+        "D S Balzamov",
+        "Vladimir Kuzmich Ilyin"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7239425136",
+      "title": "Formation mechanisms and mitigation of temperature nonuniformity in an industrial-scale supercritical CO2 dyeing kettle: numerical analysis with engineering validation",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-11-24",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134176",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134176",
+      "cited_by_count": 0,
+      "keywords": [
+        "supercritical CO2 dyeing",
+        "waterless dyeing",
+        "non-uniform temperature distribution",
+        "heat transfer",
+        "circulation rate",
+        "textile dyeing"
+      ],
+      "authors": [
+        "Xiaojun Lin",
+        "Guotong Liao",
+        "Yulin Sun",
+        "Jiewei Pan",
+        "Jiaxin Xu",
+        "Zijie Zhang",
+        "Tian Zhang",
+        "Wei Xiao",
+        "Kai Ye",
+        "Tingting Huang",
+        "Jinxin Lin"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240544525",
+      "title": "Processing methane via electron beam radiolysis: experimental facility, measurements and results",
+      "abstract": "A facility was constructed to conduct electron beam radiolysis experiments with incident electron kinetic energies that were ≤ 100 keV (5 to 50 times less than results in the literature) with the objective to maximize energy transfer to the target CH 4 . These goals were achieved using a 300 nm thick Si 3 N 4 window that separated a vacuum-based linear accelerator from the CH 4 , and reactor geometry to minimize high-energy electron impact on the reactor walls. For the 20 keV and 100 keV range, an average of 97.6 % of the initial energies were deposited in the CH 4 as they came into thermal equilibrium. The measured G -values ( i.e. , number of molecules produced per 100 eV absorbed) was consistent with values previously published in the literature, such that 𝐺 H 2 = 5, 𝐺 C 2 ⁢ H 6 = 1.7, and 𝐺 C 3 ⁢ H 8 ∼ 0.3. In terms of mass fraction, the products were typically 40 % C 2 H 6 , 13 % C 3 H 8 , 9 % H 2 , 4 % C 4 H 10 , and 0.4 % of combined non-alkanes of C 2 H 4 , C 2 H 2 , and C 6 H 6 . Mass balances of C and H showed that 30 % of the product mass was not measurable in the calibrated range ( i.e. , <C5, other than benzene) of a GC. This unaccounted-for mass had an H:C ratio of 2:1, which for ≥ C6 compounds, and knowing their saturation pressures, means that these products are most likely a liquid. Having liquids produced for the dose range of 1 to 4 MGy was unexpected and requires further exploration and composition quantification.",
+      "journal_name": "Experimental Thermal and Fluid Science",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.expthermflusci.2026.111873",
+      "doi": "https://doi.org/10.1016/j.expthermflusci.2026.111873",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Abdul Rahman Khan",
+        "Pooja Saini",
+        "Thomas Simala-Grant",
+        "Jason S. Olfert",
+        "Larry W. Kostiuk"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240550571",
+      "title": "Temperature-dependent responses of cavity length and thermodynamic parameter in venturi cavitation: an experimental study",
+      "abstract": "",
+      "journal_name": "Experimental Thermal and Fluid Science",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.expthermflusci.2026.111874",
+      "doi": "https://doi.org/10.1016/j.expthermflusci.2026.111874",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Maosen Xu",
+        "Zimo Hu",
+        "Yun Ren",
+        "Xinping Long"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7125715168",
+      "title": "Thermal conductivity of wood char up to 800°C",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111497",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111497",
+      "cited_by_count": 2,
+      "keywords": [
+        "wood char",
+        "thermal conductivity",
+        "high-temperature thermal conductivity",
+        "radiative transfer",
+        "Rosseland approximation",
+        "poplar",
+        "fir",
+        "larch",
+        "char combustion",
+        "empirical correlations",
+        "hot wire technique"
+      ],
+      "authors": [
+        "Hassan Flity",
+        "Yves Jannot",
+        "Zoubir Acem",
+        "Gilles Parent"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7170032178",
+      "title": "Prediction of the film cooling efficiency of the leading edge cat-ear hole using Coord-DDPM",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111501",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111501",
+      "cited_by_count": 0,
+      "keywords": [
+        "film cooling",
+        "turbine blade leading edge",
+        "diffusion models",
+        "transformer models",
+        "surrogate models",
+        "high-resolution image generation",
+        "extrapolation"
+      ],
+      "authors": [
+        "Zengyao Wang",
+        "Jianqin Zhu",
+        "Chenhong Du",
+        "Suping Shen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240528416",
+      "title": "Numerical investigation and multi-objective optimization of thermo-hydraulic performance for serrated-corrugated plate-fin heat exchanger",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111532",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111532",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Jingcheng Liu",
+        "Yang Zhou",
+        "Yongfan Lu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240529370",
+      "title": "Deep learning based analysis of near field radiative heat transfer in twisted bilayer graphene grating structures",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111530",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111530",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Yanqi Xu",
+        "Zihan Xu",
+        "Zhiguo Xu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240531383",
+      "title": "From single cell to stack: A cross-scale multi-physics coupling model for accelerated multi-field prediction and optimization of solid oxide cell stacks",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111537",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111537",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Junhua Fan",
+        "Jixin Shi",
+        "Yuqing Wang",
+        "Yixiang Shi"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240547081",
+      "title": "Numerical analysis of heat transfer performance in liquid-metal triangular fin and pin fin composite multi-jet microchannel systems",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111516",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111516",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Chunquan Li",
+        "Rui Zhang",
+        "Yuling Shang",
+        "Wenluo Huang",
+        "Xinghang Li",
+        "Yufeng Liang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240547693",
+      "title": "Transient conjugate heat transfer in eccentric flatness rolls: A second-order spatiotemporal numerical framework based on conformal mapping",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111526",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111526",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Shuang Liao",
+        "Tongyuan Zhang",
+        "Kaifeng Cao",
+        "Hongmin Liu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7240560810",
+      "title": "Machine learning-assisted optimization of Hilbert-fin enhanced phase change material thermal management systems for lithium-ion batteries",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111527",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111527",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Zihang Li",
+        "Xueyang Shen",
+        "Shuai Kuang",
+        "Zhaoyang Feng"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 14450,
+    "total": 14476,
     "journals": 277,
-    "last_update": "2026-11-29 06:59:51",
-    "reactor-thermal_count": 2394,
-    "heat-transfer_count": 4420,
+    "last_update": "2026-11-30 07:48:20",
+    "reactor-thermal_count": 2402,
+    "heat-transfer_count": 4438,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2593
+        "count": 2594
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1057
+        "count": 1064
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 659
+        "count": 662
       },
       {
         "name": "International Journal of Thermal Sciences",
-        "count": 574
+        "count": 582
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 535
+        "count": 536
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 359
+        "count": 361
       },
       {
         "name": "Progress in Nuclear Energy",
-        "count": 278
+        "count": 280
       },
       {
         "name": "Nuclear Technology",
@@ -366099,6 +366639,10 @@
       {
         "name": "Journal of Nuclear Science and Technology",
         "count": 107
+      },
+      {
+        "name": "Experimental Thermal and Fluid Science",
+        "count": 102
       },
       {
         "name": "Science",
@@ -366134,10 +366678,6 @@
       },
       {
         "name": "Energy",
-        "count": 100
-      },
-      {
-        "name": "Experimental Thermal and Fluid Science",
         "count": 100
       },
       {
@@ -367171,12 +367711,8 @@
     ],
     "trend": [
       {
-        "date": "2026-10-31",
-        "count": 28
-      },
-      {
         "date": "2026-11-01",
-        "count": 162
+        "count": 163
       },
       {
         "date": "2026-11-02",
@@ -367268,7 +367804,7 @@
       },
       {
         "date": "2026-11-24",
-        "count": 23
+        "count": 24
       },
       {
         "date": "2026-11-25",
@@ -367284,10 +367820,14 @@
       },
       {
         "date": "2026-11-28",
-        "count": 7
+        "count": 31
       },
       {
         "date": "2026-11-29",
+        "count": 0
+      },
+      {
+        "date": "2026-11-30",
         "count": 0
       }
     ]
@@ -367506,5 +368046,5 @@
       }
     ]
   },
-  "export_time": "2026-11-29T06:59:51.173466"
+  "export_time": "2026-11-30T07:48:20.431724"
 }
