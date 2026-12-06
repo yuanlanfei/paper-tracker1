@@ -371367,5 +371367,756 @@
       "Xiubao Sui"
     ],
     "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7172224106",
+    "title": "Experimental investigation and prediction of critical heat flux degradation in inclined tubes",
+    "abstract": "",
+    "journal_name": "Nuclear Engineering and Design",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.nucengdes.2026.115361",
+    "doi": "https://doi.org/10.1016/j.nucengdes.2026.115361",
+    "cited_by_count": 0,
+    "keywords": [
+      "critical heat flux",
+      "inclined tube",
+      "small modular reactors",
+      "R134a",
+      "CHF correlation",
+      "modified Froude number",
+      "flow regime transition",
+      "gravity effects on boiling"
+    ],
+    "authors": [
+      "Ya Li",
+      "Huanjun Kong",
+      "Jianqiang Shan",
+      "Miao Gui"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242562258",
+    "title": "Mechanistic modeling of semi-integral LOCA tests using DRACCAR: Methodology and application to JAEA MMDA series",
+    "abstract": "",
+    "journal_name": "Nuclear Engineering and Design",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.nucengdes.2026.115362",
+    "doi": "https://doi.org/10.1016/j.nucengdes.2026.115362",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Cédric Sébastien Leclere",
+      "Akihiro Yamauchi"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242628946",
+    "title": "Effects of high burn-up structure on effective thermal conductivity of uranium dioxide: A phase-field microstructure-based calculation",
+    "abstract": "",
+    "journal_name": "Nuclear Engineering and Design",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.nucengdes.2026.115367",
+    "doi": "https://doi.org/10.1016/j.nucengdes.2026.115367",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Yanbo Jiang",
+      "Zhipeng Sun",
+      "Lipan Zhu",
+      "Wenbo Liu",
+      "Yong Xin",
+      "Xun Lan",
+      "Huiqiu Deng"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242603301",
+    "title": "Flow and heat transfer characteristics of argon space in thermal shield system for sodium-cooled fast reactor coolant pump",
+    "abstract": "",
+    "journal_name": "Annals of Nuclear Energy",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.anucene.2026.113098",
+    "doi": "https://doi.org/10.1016/j.anucene.2026.113098",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Zhaoyang Sun",
+      "Yizhu Yang",
+      "Xiyuan Cao",
+      "Liang Zhao",
+      "Hui Dong",
+      "J Wang"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242604372",
+    "title": "Cosine-similarity-based measurement point optimization for radiation field reconstruction with limited measurements",
+    "abstract": "",
+    "journal_name": "Annals of Nuclear Energy",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.anucene.2026.113092",
+    "doi": "https://doi.org/10.1016/j.anucene.2026.113092",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Zongzhen Shi",
+      "Nan Chao",
+      "Guohua Wu",
+      "Xinying Gao"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242622949",
+    "title": "Engineering WO3-loaded PVA/PEG/MWCNTs hybrid nanocomposites: Theoretical assessment of gamma ray attenuation and photon buildup",
+    "abstract": "",
+    "journal_name": "Annals of Nuclear Energy",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.anucene.2026.113090",
+    "doi": "https://doi.org/10.1016/j.anucene.2026.113090",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Dalal Abdullah Aloraini",
+      "Aly Saeed"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242623889",
+    "title": "Verification of a porous medium model for the graphite-moderated channel-type molten salt reactor",
+    "abstract": "",
+    "journal_name": "Annals of Nuclear Energy",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.anucene.2026.113082",
+    "doi": "https://doi.org/10.1016/j.anucene.2026.113082",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Jue Wu",
+      "Jiajie Shen",
+      "Long He"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242586379",
+    "title": "Development and preliminary application of a Modelica-based dynamic model for an organic Rankine cycle system",
+    "abstract": "",
+    "journal_name": "Progress in Nuclear Energy",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.pnucene.2026.106730",
+    "doi": "https://doi.org/10.1016/j.pnucene.2026.106730",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Hongfei Zhu",
+      "Ming Ding",
+      "Qiuwan Du",
+      "Cheng Zhang",
+      "Xiao Yan"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242621018",
+    "title": "Multidimensional energy security and the dimensionality of acceptance: How the level of institutional trust divides the direction and the intensity of public preferences for nuclear and solar power",
+    "abstract": "",
+    "journal_name": "Progress in Nuclear Energy",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.pnucene.2026.106727",
+    "doi": "https://doi.org/10.1016/j.pnucene.2026.106727",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Sohee Kim",
+      "Seoyong Kim",
+      "Hyesong Ha"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242630384",
+    "title": "A PESTLE Analysis of Nuclear-Powered Commercial Shipping: Assessing the Social Dimension and Crew Acceptability",
+    "abstract": "Nuclear propulsion in merchant shipping represents a novel and potentially transformative technology with the capacity to substantially reduce greenhouse gas emissions from international maritime transport. It enables long operational intervals without refueling and can support either higher transit speeds or increased cargo capacity, depending on the priorities of the shipping companies. At the same time, the technology introduces a distinct set of challenges, which are examined in this study through a comprehensive PESTLE analysis. Although the technical and regulatory challenges are substantial, the social dimension plays an especially critical role. Nuclear propulsion involves a dynamic stakeholder landscape, as vessels move between ports and jurisdictions. This study identifies the key stakeholders in nuclear-powered merchant shipping, with a particular focus on the maritime workforce. It examines the level of acceptance of nuclear-powered vessels, as well as the design features and operational conditions deemed necessary for considering employment on board such ships. By identifying the prerequisites for successful implementation across the political, economic, social, technological, legal, and environmental domains, and by addressing the pivotal human factor of crew acceptance, this study contributes to a more comprehensive understanding of the factors that will influence the successful integration of nuclear propulsion into the future commercial fleet.",
+    "journal_name": "Nuclear Science and Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1080/00295639.2026.2771015",
+    "doi": "https://doi.org/10.1080/00295639.2026.2771015",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Marianne Synnes Emblemsvåg",
+      "Jan Emblemsvåg"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7220698573",
+    "title": "Stationary Fissile Plasma Irradiated by Neutron Flux",
+    "abstract": "The formation of high-energy particles of fission fragments and electrons strongly affects the chemical kinetics of neutral gas when a stationary fissile gas is irradiated with a neutron flux, as well as the general structure of the formation of diffusion fluxes of fission fragments and electrons. The transmition coefficients also undergo significant changes, and the procedure for their calculation changes significantly. Although collisions of electrons with each other and with fission fragments can be neglected, their mutual influence occurs through the processes of formation of primary electrons during ionization of neutral gas by fission products, and their outgo is associated with the relaxation of electrons with neutral atoms and further through the processes of attachment and recombination with the formed positive clusters. Their kinetics are based on the system of self-consistent Boltzmann equations for fission fragments and electrons. Probe diagnostics and absolute optical spectra intensities experimental measurements were implemented in the center of the active zone of the test nuclear reactor WWR-K (Water-cooled Water Reactor of Kazakhstan). The developed system of self-consistent kinetic equations for electrons and fission fragments in a fissile stationary plasma in the presence of neutron flux is used to verify experimental data on probing and diagnostics of optical spectra. All calculated data are in good agreement with experimental data.",
+    "journal_name": "Nuclear Technology",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1080/00295450.2026.2764417",
+    "doi": "https://doi.org/10.1080/00295450.2026.2764417",
+    "cited_by_count": 0,
+    "keywords": [
+      "neutron irradiation",
+      "fission fragments",
+      "electron transport",
+      "buffer gas",
+      "transport properties",
+      "hydrodynamic equations",
+      "optical spectra",
+      "plasma diagnostics",
+      "stationary plasma"
+    ],
+    "authors": [
+      "S. Kunakov",
+      "Aigerim Shapiyeva",
+      "Zhiger Bolatov"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242627536",
+    "title": "Evaluation of the wall-friction partition methods and the interfacial drag force models for void fraction prediction in rod bundles using the system analysis code AMAGI",
+    "abstract": "To improve the prediction accuracy of system analysis codes based on one-dimensional two-fluid models, this study investigated the critical modeling challenges that impact void fraction prediction: interfacial drag force models and partition methods for the two-phase wall-friction force. For drift-flux-based interfacial drag modeling, the appropriate selection of the distribution parameter and drift velocity is essential. The validity of the wall-friction partition methods is also crucial to ensuring the correct momentum balance between gas and liquid phases. In this study, two drift-flux correlations for upward dispersed two-phase flow in a rod bundle were evaluated: (D1) the state-of-the-art Hibiki–Tsukamoto correlation and (D2) the correlation implemented in the U.S. NRC TRACE code. As wall-friction partition methods, (P1) the theoretically derived Hibiki–Jeong method and (P2) a method that assigns the entire two-phase wall-friction force to the liquid momentum equation were considered. Using the system analysis code AMAGI developed by the Nuclear Regulation Authority, Japan, the void fraction prediction performance of various combinations of interfacial drag force models (D1 and D2) and wall-friction partition methods (P1 and P2) was evaluated. Experimental data from the NUPEC BFBT steam–water void test and Purdue air–water rod bundle test were used for validation. The calculation results showed that the combination of (D1) the state-of-the-art Hibiki–Tsukamoto correlation and (P1) the theoretically derived Hibiki–Jeong method predicted void fractions with the highest accuracy over a wide pressure range of 0.1–8.6 MPa without considerable bias.",
+    "journal_name": "Journal of Nuclear Science and Technology",
+    "published_date": "2026-12-03",
+    "url": "https://doi.org/10.1080/00223131.2026.2773750",
+    "doi": "https://doi.org/10.1080/00223131.2026.2773750",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Naofumi Tsukamoto",
+      "Takashi Hibiki"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242649706",
+    "title": "Energy-dependent source–device matching for high-performance 4H-SiC betavoltaic batteries",
+    "abstract": "",
+    "journal_name": "Nuclear Engineering and Technology",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.net.2026.104885",
+    "doi": "https://doi.org/10.1016/j.net.2026.104885",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Long Fan",
+      "Jialu Li",
+      "Yu Zhao",
+      "Zhongyuan Han",
+      "Hongyun Wang",
+      "Heqiu Zhang",
+      "Yang Liu",
+      "夏晓川",
+      "Hongwei Liang"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7203499793",
+    "title": "A novel synthetic time-of-flight methodology for the characterization of laser-driven ion beams",
+    "abstract": "Reliable discrimination of ion species is a fundamental challenge in laser--plasma experiments, where multiple ion populations are commonly accelerated simultaneously and accurate species identification is essential for beam characterization and data interpretation. Among the available diagnostic techniques, Time-of-Flight (TOF) detectors offer fast response, reliability and compatibility with high-repetition-rate experiments. However, their discrimination capability is often limited when different ion species produce overlapping TOF signals. In this work, we present a methodology for quantitative multi-species ion discrimination based on a stacked TOF detector configuration and a self-consistent reconstruction of the detector response. Starting from the measured TOF signal acquired by the first detector layer, ion energy spectra are reconstructed under different species hypotheses. These spectra are then propagated through the detector stack by accounting for the detector geometry, layer thicknesses and ion energy losses calculated from stopping-power data, generating the current signals expected in each detector layer. The discrimination capability arises from the fact that the same incident ion population evolves differently while traversing the detector stack according to its mass, energy and stopping behavior, producing characteristic signal distributions across successive detector layers. The measured signals are compared with the propagated hypotheses, and the ion composition is reconstructed through a constrained non-negative least-squares (NNLS) minimization, supporting both single-species and mixed-species solutions. The methodology is validated using simulated TOF signals generated from known ion energy spectra, allowing a quantitative assessment of the reconstruction accuracy before application to experimental measurements. The results show that stacked TOF detectors significantly enhance ion-species discrimination with respect to single-layer configurations by exploiting the complementary information provided by successive active layers. Although the present implementation is developed for stacked diamond detectors, the proposed methodology can be extended to stacked TOF systems employing different materials.",
+    "journal_name": "Nuclear Engineering and Technology",
+    "published_date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.net.2026.104881",
+    "doi": "https://doi.org/10.1016/j.net.2026.104881",
+    "cited_by_count": 0,
+    "keywords": [
+      "time-of-flight detector",
+      "laser-driven ion beams",
+      "stopping power",
+      "diamond detectors",
+      "laser-plasma experiments",
+      "ion species identification"
+    ],
+    "authors": [
+      "Armando Raso",
+      "Gianluca Verona-Rinati",
+      "C. Verona"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242583640",
+    "title": "Design-oriented Assessment of Ultimate Pressure Capacity of an SMR Steel Containment Considering Candidate Materials and Elevated Temperatures",
+    "abstract": "Previous ultimate pressure capacity (UPC) studies have focused on finalized containment vessel (CV) configurations. However, structural integrity assessments during the development of small modular reactors (SMRs) must accommodate evolving penetration configurations, candidate materials, and thermal conditions. This study develops a UPC assessment framework for an SMR steel CV considering these design-stage changes. A study-specific penetration size threshold was identified through comparative finite element analyses to simplify the model. A quantitative procedure was then developed to identify free-field regions based on membrane strain differences between models with and without major penetrations, and empirical equations were derived for application. The UPCs were evaluated using the 1.5% membrane strain criterion, and the associated membrane stresses were compared with ASME design limits. The UPCs ranged from 12.41 to 15.05 MPa, corresponding to 2.48–3.01 times the design pressure, while the associated membrane stresses were approximately 236–274% of the applicable ASME limits. Because detailed severe accident (SA) pressure–temperature histories may not be available during the design stage, the postulated SA-based UPC was defined using prescribed elevated temperatures. The pressure capacity decreased with temperature, depending on material configuration and evaluation location. The proposed framework facilitates preliminary material comparisons and systematic structural capacity assessment throughout SMR containment development.",
+    "journal_name": "Nuclear Engineering and Technology",
+    "published_date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.net.2026.104894",
+    "doi": "https://doi.org/10.1016/j.net.2026.104894",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Min Jeong Park",
+      "Do Yeon Lee",
+      "Yoon‐Suk Chang"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242587454",
+    "title": "VALIDATION AND ANGULAR RESPONSE EVALUATION OF THE MATRIXX RESOLUTION 2D DETECTOR ARRAY FOR PATIENT-SPECIFIC QA",
+    "abstract": "",
+    "journal_name": "Nuclear Engineering and Technology",
+    "published_date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.net.2026.104886",
+    "doi": "https://doi.org/10.1016/j.net.2026.104886",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "İsmail Durmuş",
+      "Burak Özyürek",
+      "Emre TAŞ",
+      "Yasemin Karapınar",
+      "Dursun Eşitmez"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242643626",
+    "title": "Neutronics/Thermal-hydraulics coupling for PWR core loaded with rod-type and annular-type fuel assemblies",
+    "abstract": "Annular fuel with an inner cladding and a central coolant channel shortens the radial heat conduction path and improves the safety margin. During the transition stage of introducing annular fuel into a rod-type core, both assembly types coexist, and the coupled neutronic/thermal-hydraulic behavior differs markedly from that of a uniformly loaded core. This paper develops a neutronic/thermal-hydraulics coupling framework for a mixed rod/annular PWR core and integrates it into the Bamboo-C code system. A double-sided heat-conduction model is established for the annular fuel rod, in which the heat split between the inner and outer channels is determined by the adiabatic surface method. A two-level coolant flow distribution method is then proposed, consisting of a local step for the inner and outer channels and a global step for the whole mixed core. The model is verified against Fluent under six operating conditions with relative power levels of 10%, 50%, 100%, 150%, 200% and 245%, and the maximum deviation reaches 9 K at the limiting power level. The local flow distribution reduces the inner/outer outlet temperature difference from 10.7 K to about -4.9 K. The global flow distribution mainly affects the relative power of the annular fuel assemblies, with a maximum deviation of -2.89% at BOL, which stabilizes at about -1.58% at MOL and EOL. The M310 mixed loading scheme is evaluated over the whole fuel cycle, with the maximum F ΔH and F q being 1.455 and 1.935, both far below the design limits, verifying the thermal-hydraulic safety and feasibility of the mixed loading scheme.",
+    "journal_name": "Nuclear Engineering and Technology",
+    "published_date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.net.2026.104892",
+    "doi": "https://doi.org/10.1016/j.net.2026.104892",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Jiahe Bai",
+      "Kai Zhang",
+      "Chenghui Wan",
+      "He Fang",
+      "Zhewen Xiao",
+      "Hongchun Wu"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7242573038",
+    "title": "Multi-objective constructal designs of a double-layer serpentine microchannel in a stacked electronic device via composite-function, ANN and NSGA-II",
+    "abstract": "",
+    "journal_name": "International Journal of Heat and Mass Transfer",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129995",
+    "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129995",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Tingfang Ming",
+      "Huijun Feng",
+      "Lingen Chen",
+      "戈延林",
+      "Shaojun Xia"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242599063",
+    "title": "Substrate-temperature-dependent ice dendrite growth in two-dimensional water droplets during nucleation and recalescence stage",
+    "abstract": "",
+    "journal_name": "International Journal of Heat and Mass Transfer",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129998",
+    "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129998",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Runmiao Gao",
+      "Mengjie Song",
+      "Yukui Tian",
+      "Yudong Guo",
+      "Bo Zhang",
+      "Long Zhang"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242608782",
+    "title": "Boiling enhancement on the vibrated flexible heater",
+    "abstract": "",
+    "journal_name": "International Journal of Heat and Mass Transfer",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129968",
+    "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129968",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Xiaojing Ma",
+      "Chengcan Xu",
+      "Junchao Wang",
+      "Songhe Wang",
+      "Jinliang Xu"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242615774",
+    "title": "Sequentially coupled thermo-mechanical-damage analysis of biological tissue under a moving Gaussian laser source: A DPL-based explicit finite difference study",
+    "abstract": "",
+    "journal_name": "International Journal of Heat and Mass Transfer",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129980",
+    "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129980",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Yingze Wang",
+      "Shuang Zeng",
+      "Sheng Zhang",
+      "Xiaoli Dai"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7171659667",
+    "title": "Physics-informed operator learning for electric motor thermal transients under varying liquid-cooling conditions",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134191",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134191",
+    "cited_by_count": 0,
+    "keywords": [
+      "interior permanent magnet synchronous motor",
+      "transient thermal behavior",
+      "liquid cooling",
+      "lumped parameter thermal network",
+      "electromagnetic losses",
+      "convective heat transfer",
+      "heat transfer correlations",
+      "stator coils",
+      "permanent magnets",
+      "coolant flow rate"
+    ],
+    "authors": [
+      "Hyeyeon Chang",
+      "Seongsu Jeong",
+      "Junhyoung Jo",
+      "Namryeol Kim",
+      "Jihyung Yoo"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7212363238",
+    "title": "Physics-constrained data-driven design method of porous structures for transpiration cooling",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134331",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134331",
+    "cited_by_count": 0,
+    "keywords": [
+      "transpiration cooling",
+      "porous structure",
+      "additive manufacturing",
+      "physics-informed neural networks",
+      "temperature field prediction",
+      "homogenization method",
+      "injection ratio",
+      "porosity",
+      "pore size",
+      "cooling effectiveness",
+      "thermal protection",
+      "high heat flux"
+    ],
+    "authors": [
+      "Bensi Dong",
+      "Yu Wu",
+      "Guoqiang Xu",
+      "Chengyan Tan",
+      "Jiajia Lin",
+      "Yunxiao Han",
+      "Sha Li"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7213289948",
+    "title": "Experimental study on transpiration cooling thermal protection of rudder leading edge with graded-thickness porous materials",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134324",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134324",
+    "cited_by_count": 0,
+    "keywords": [
+      "transpiration cooling",
+      "aerodynamic heating",
+      "thermal protection",
+      "cooling effectiveness",
+      "injection ratio",
+      "permeability",
+      "heat capacity",
+      "coolant flow distribution",
+      "back pressure",
+      "high-speed vehicles",
+      "infrared thermometry"
+    ],
+    "authors": [
+      "Yuan Feng",
+      "Dundian Gang",
+      "Yuxin Zhao",
+      "Shihe Yi",
+      "Xiaoge Lu",
+      "Zhiyao Yang"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7214429724",
+    "title": "Dynamic thermal-state prediction of an industrial suspension roasting furnace using mechanism-constrained residual learning",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134278",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134278",
+    "cited_by_count": 0,
+    "keywords": [
+      "refractory iron ore",
+      "lumped parameter dynamic model",
+      "XGBoost",
+      "GRU",
+      "LSTM",
+      "TCN",
+      "SHAP"
+    ],
+    "authors": [
+      "Yanzhao Li",
+      "Yuexin Han",
+      "Peng Gao",
+      "Jinghui Qiao",
+      "Zhidong Tang",
+      "Zhe Bai"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242562843",
+    "title": "Effect of heat flux frequency variation on impingement jet cooling performance using supercritical carbon dioxide: A numerical study",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134330",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134330",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Junwoo Kim",
+      "Young Seo Noh",
+      "Taewoo Kim",
+      "Jeong-Heon Shin"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242566973",
+    "title": "Numerical investigation of heat transfer and flow characteristics in bioinspired and object-inspired pin-fin heat sinks with variable profiles and perforations",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134297",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134297",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Tanjid Khan Saad",
+      "Mohammed Abu Sayem Chowdhury",
+      "Md Atiqul Haque",
+      "Mohammad Rejaul Haque",
+      "Abu Hamja"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242569882",
+    "title": "Underfloor heating with TiO₂, MgO, and CuO nano-enhanced PCMs: An experimental assessment",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134309",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134309",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Mehmet Onur Karaağaç",
+      "Hussain Ali Omer Oheida",
+      "Alper Ergün"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242597468",
+    "title": "Fully Closed Hydrogen-Oxygen Power Cycles with Integrated Electrolyzers in Modified Graz and Combined Cycles",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134329",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134329",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Kewen Guo",
+      "Yujie Yan",
+      "高正阳",
+      "Wenfeng Fu",
+      "Weijie Yang",
+      "Xi Yang"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242607053",
+    "title": "Comprehensive performance evaluation of a novel compressed air energy storage system integrating solar-driven methane steam reforming and solid oxide fuel cells",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134157",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134157",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Weiwei Wang",
+      "Xingqi Ding",
+      "Jiahao Wang",
+      "Qing Li",
+      "Yunqi Li",
+      "Nan Zheng",
+      "Liqiang Duan",
+      "Umberto Desideri"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242618912",
+    "title": "Workload-weather dual-driven cooling optimization for AI data centers with seasonal and TOU-based differentiated control",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134270",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134270",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Xiaowen Wu",
+      "Shanran Wang",
+      "Yihui Yin",
+      "Wen Liu",
+      "Li Pin"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242631363",
+    "title": "Parametric performance assessment of a novel two-shaft micro gas turbine: Impact of water injection on energy and exergy efficiency",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134119",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134119",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "A. Baghernejad",
+      "Ward De Paepe"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242649640",
+    "title": "Constant, reciprocating, and intermittent rotation for solidification enhancement in a triplex-tube latent heat storage system",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134241",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134241",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Prashant Saini",
+      "Julian David Osorio",
+      "Ruhanii Avula"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7165890733",
+    "title": "Study on the splashing behavior of high-temperature alumina droplets impacting a char layer",
+    "abstract": "",
+    "journal_name": "Experimental Thermal and Fluid Science",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.expthermflusci.2026.111876",
+    "doi": "https://doi.org/10.1016/j.expthermflusci.2026.111876",
+    "cited_by_count": 0,
+    "keywords": [
+      "droplet impact",
+      "char layer",
+      "solid rocket motors",
+      "splashing",
+      "capillary instability",
+      "spreading coefficient",
+      "satellite droplets",
+      "Weber number",
+      "two-phase flow",
+      "droplet generator",
+      "regime map"
+    ],
+    "authors": [
+      "Yong Yan",
+      "Guoqiang He",
+      "Kang Li",
+      "Jiang Li",
+      "Jian Chen",
+      "Chunbo Hu"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242585798",
+    "title": "Slow-light effect driven Ti-SiO2-Ti stepped frustum for ultra-broadband solar harvesting and synergistic thermal emission",
+    "abstract": "",
+    "journal_name": "International Journal of Thermal Sciences",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111548",
+    "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111548",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Kang An",
+      "Jiao Wang",
+      "Aiqing Li",
+      "Kaiping Zhang",
+      "Zao Yi",
+      "Shicai Xu",
+      "Hailiang Li"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7242650886",
+    "title": "Experimental thermohydraulic and entropy-generation assessment of Al2O3–water nanofluid flow in opposed-dimpled hexagonal tubes with explainable machine learning",
+    "abstract": "",
+    "journal_name": "International Journal of Thermal Sciences",
+    "published_date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111565",
+    "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111565",
+    "cited_by_count": 0,
+    "keywords": [],
+    "authors": [
+      "Mehmet Gürdal",
+      "Büşra Yıldırım",
+      "Celal Nazlı"
+    ],
+    "category": "heat-transfer"
   }
 ]
