@@ -372119,23 +372119,401 @@
         "Celal Nazlı"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7162185272",
+      "title": "Rational failure criteria and damage index-based probabilistic internal pressure fragility assessment for steel containment vessels",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115364",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115364",
+      "cited_by_count": 0,
+      "keywords": [
+        "internal pressure",
+        "fragility curves",
+        "loss of coolant accident",
+        "damage index",
+        "failure criteria",
+        "equivalent plastic strain",
+        "weld quality",
+        "stress triaxiality",
+        "material property variation",
+        "Latin hypercube sampling",
+        "reactor containment building",
+        "Level 2 probabilistic safety assessment",
+        "geometric discontinuities"
+      ],
+      "authors": [
+        "Jinbok Choi",
+        "Daegi Hahm",
+        "Tae‐Hyun Kwon"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7244093940",
+      "title": "Effect of regular fuel packing arrangement on dynamic behavior of pebble bed in the HTGR fresh fuel storage canister under impact",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115371",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115371",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Mengyao Wang",
+        "Yue Li",
+        "Bin Wu",
+        "Wei Zhang",
+        "Lihua Gao",
+        "Haitao Wang",
+        "Bing Liu",
+        "Jinhua Wang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7244290798",
+      "title": "Droplet-wall impact dynamics: implications for separation mechanisms in corrugated-plate dryers",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115350",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115350",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Aoxiang Qin",
+        "YuAng Tan",
+        "Yuhao Wang",
+        "Puzhen Gao",
+        "Sichao Tan",
+        "孙如雷",
+        "Ruifeng Tian"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7244785619",
+      "title": "Review of multiscale modeling and validation strategies for heat pipes in nuclear energy systems",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106729",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106729",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Seham Shahid",
+        "Khaled Saleh Al-Athel",
+        "Pieter David Boom",
+        "Imtiyaz Hussain",
+        "Muhammad Talha",
+        "Ali Alshehri"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7244806827",
+      "title": "Established and Recent Human Reliability Analysis Methods for Nuclear Power Plants: Insights from an Attribute-Based Evaluation and an Empirical Benchmark",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104903",
+      "doi": "https://doi.org/10.1016/j.net.2026.104903",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Jooyoung Park"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7168341506",
+      "title": "Study on thermal management improvement for UAV PEMFC based on dual stage optimization design",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129992",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129992",
+      "cited_by_count": 0,
+      "keywords": [
+        "proton exchange membrane fuel cells",
+        "topology optimization",
+        "flow channel design",
+        "vortex generators",
+        "heat transfer enhancement",
+        "temperature uniformity",
+        "multi-objective optimization",
+        "Nusselt number",
+        "wake vortices",
+        "coolant flow distribution"
+      ],
+      "authors": [
+        "Jiren Li",
+        "Jianmin Gao",
+        "Liang Xu",
+        "Lei Xi",
+        "Feng Liang",
+        "Yunlong Zhou",
+        "Hongxin Ran",
+        "Hongwei Lin",
+        "Tao Yang",
+        "Yunlong Li",
+        "Tangbo Chen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7242910846",
+      "title": "Thermal-viscous acoustic coupling in an oil-immersed magnetically controlled distribution transformer based on linearized Navier–Stokes equations",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134208",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134208",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Zhichao Chen",
+        "Zhiye Du",
+        "Xiaoguo Chen",
+        "Hang Zhou",
+        "Yu Zhan",
+        "Yuexin Wang",
+        "Guohua Yue",
+        "Jiaxin Yuan"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7243826022",
+      "title": "Experimental investigation on frost spatial distribution characteristics and air-side performance of fin-tube heat exchangers",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134328",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134328",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Qi Chen",
+        "Lu Xiaoya",
+        "Yutao Zhang",
+        "Liaoyu Deng",
+        "Gang Yan"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7244601085",
+      "title": "Experimental study on natural and train-induced mixed convection heat transfer of circular tube bank fin heat exchangers",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134292",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134292",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Shiqiang Zhu",
+        "Yuqian Guo",
+        "Xin Lü",
+        "Xin Na",
+        "Bo Hou",
+        "Liangbi Wang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7244723603",
+      "title": "Hybrid thermal management strategies for high-power batteries: A review on liquid cooling and phase change material integration",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134257",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134257",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Ning Yang",
+        "Yan Zhang",
+        "Pengyang Wang",
+        "Bowen Wang",
+        "Zhiming Bao",
+        "Yuhang Zhang",
+        "Yaoxuan Shang",
+        "Binjian Nie",
+        "Kui Jiao",
+        "Lei Xing"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7244843831",
+      "title": "Three-dimensional diagnosis and thermal-hydraulic mechanisms of low-energy recirculation zones in pillow plate heat exchangers",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134301",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134301",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Qi Yang",
+        "Xin Yang",
+        "Bingyang Shang",
+        "Ri Li",
+        "Ye Wang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7244862932",
+      "title": "Pressure-assisted bubble-free CO2 membrane absorption using hydrophobic ceramic membranes and porous ionic liquids under simulated flue gas conditions",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134359",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134359",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Tianjing An",
+        "Weihao Xu",
+        "Zhaohao Li",
+        "Dan Gao",
+        "Suslov Konstantin",
+        "Jiaxi Yang",
+        "Hongyuan Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7244879746",
+      "title": "Transient thermal modeling and performance analysis of water- and nanofluid-based photovoltaic/thermal collectors using a fourth-order Runge–Kutta method",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134344",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134344",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Bouchta Jaouad",
+        "Said Bouchta",
+        "M’barek Feddaoui",
+        "Mouna Benshab",
+        "Marwane Ihassane"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7244886609",
+      "title": "Cold charging/discharging characteristics of phase change material-embedded cold storage walls for emergency cooling of equipment rooms: an experimental study",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134220",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134220",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Xueying Sun",
+        "Wenke Zheng",
+        "Xin Wang",
+        "Yiqiang Jiang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7243760980",
+      "title": "Feature engineering and regime classification in L-shaped oscillating heat pipe",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134268",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134268",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Cezary Czajkowski",
+        "Hongbin Ma",
+        "Sławomir Pietrowicz"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7244365718",
+      "title": "Transient Thermoelastic Responses of Functionally Graded Porous Medium With Porosity‐Dependent Material Properties",
+      "abstract": "Functionally graded porous materials hold great promise for thermal protection systems, yet their coupled thermoelastic behavior under extreme thermal environments remains insufficiently understood. This work investigates the influences of the material composition and porosity on the thermeolastic response with considering the porosity‐dependent material properties in the context of dual‐phase‐lag thermoelatic coupling theory. The nonlinear transient behavior in two‐dimensional functionally graded porous media under the action of thermal shock is captured through finite element analysis. The temperature, displacement, and stress fields under different material gradations and porosity configurations are examined graphically. The findings can offer a theoretical foundation for the performance improvement of thermal structures.",
+      "journal_name": "ASME Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-04",
+      "url": "https://doi.org/10.1002/jhmt.70002",
+      "doi": "https://doi.org/10.1002/jhmt.70002",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Luke Qin",
+        "Xiaoya Li"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7243578025",
+      "title": "A double-layer heater with enhanced thermal uniformity and suppressed magnetic-field gradients",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111546",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111546",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Lingchen Zhang",
+        "Ruilin Chai",
+        "Bin Wang",
+        "Xing Heng"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7244227195",
+      "title": "One-dimensional transient heat transfer modeling of ice layers subjected to thermal pulses with experimental validation",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111568",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111568",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Santai Zhang",
+        "Mengjie Song",
+        "Han Shi",
+        "Long Zhang",
+        "Chunfeng Lao",
+        "Zhi Li"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 14737,
+    "total": 14755,
     "journals": 277,
-    "last_update": "2026-12-06 07:05:49",
-    "reactor-thermal_count": 2495,
-    "heat-transfer_count": 4606,
+    "last_update": "2026-12-07 07:43:16",
+    "reactor-thermal_count": 2500,
+    "heat-transfer_count": 4619,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2719
+        "count": 2728
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1078
+        "count": 1079
       },
       {
         "name": "Annals of Nuclear Energy",
@@ -372143,19 +372521,19 @@
       },
       {
         "name": "International Journal of Thermal Sciences",
-        "count": 608
+        "count": 610
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 555
+        "count": 556
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 374
+        "count": 377
       },
       {
         "name": "Progress in Nuclear Energy",
-        "count": 293
+        "count": 294
       },
       {
         "name": "Nuclear Technology",
@@ -372890,6 +373268,10 @@
         "count": 13
       },
       {
+        "name": "ASME Journal of Heat and Mass Transfer",
+        "count": 13
+      },
+      {
         "name": "The Review of Economic Studies",
         "count": 12
       },
@@ -372923,10 +373305,6 @@
       },
       {
         "name": "Journal of Accounting & Economics",
-        "count": 12
-      },
-      {
-        "name": "ASME Journal of Heat and Mass Transfer",
         "count": 12
       },
       {
@@ -373240,10 +373618,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-07",
-        "count": 16
-      },
-      {
         "date": "2026-11-08",
         "count": 3
       },
@@ -373337,7 +373711,7 @@
       },
       {
         "date": "2026-12-01",
-        "count": 71
+        "count": 73
       },
       {
         "date": "2026-12-02",
@@ -373349,14 +373723,18 @@
       },
       {
         "date": "2026-12-04",
-        "count": 32
+        "count": 33
       },
       {
         "date": "2026-12-05",
-        "count": 0
+        "count": 13
       },
       {
         "date": "2026-12-06",
+        "count": 2
+      },
+      {
+        "date": "2026-12-07",
         "count": 0
       }
     ]
@@ -373575,5 +373953,5 @@
       }
     ]
   },
-  "export_time": "2026-12-06T07:05:49.884464"
+  "export_time": "2026-12-07T07:43:16.393264"
 }
