@@ -372497,27 +372497,164 @@
         "Zhi Li"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7168390653",
+      "title": "Data-driven surrogates for rapid near-field radionuclide dispersion prediction for ACP100 emergency response",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113100",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113100",
+      "cited_by_count": 0,
+      "keywords": [
+        "small modular reactors",
+        "emergency response",
+        "deep learning surrogate model",
+        "U-Net",
+        "vision transformer",
+        "iodine-131",
+        "atmospheric release"
+      ],
+      "authors": [
+        "Shuyu He",
+        "Tao Zhou",
+        "Yuxuan Cui",
+        "Haolei Zhang",
+        "Yao Yao"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7246607158",
+      "title": "A review of Machine Learning applications in reducing computational costs of Dynamic Probabilistic Risk Assessments for nuclear power plants",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113087",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113087",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Nana Yaw A. Angu",
+        "Behnam Manavi",
+        "Vincent Philip Paglioni"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7246961807",
+      "title": "High-speed visual measurements and hierarchical empirical correlations for bubble-swarm hydrodynamics under severe-accident pool-scrubbing conditions",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113107",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113107",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Zijie Mei",
+        "Bin Zhang",
+        "Haohao Zhou",
+        "Jianqiang Shan"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7246068014",
+      "title": "Scalable wettability-engineered cooling coils for energy-efficient dehumidification under hot-humid conditions",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129981",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129981",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Xuwen WANG",
+        "Leymus Yong Xiang Lum",
+        "Huanyu Zhao",
+        "梁华旭",
+        "Jin Yao Ho"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7246382986",
+      "title": "Mapping the performance boundaries of wave-driven pressure exchange in transcritical CO2 systems",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134300",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134300",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Ayan Sengupta",
+        "Mani Sankar Dasgupta",
+        "Riley B. Barta"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7246921517",
+      "title": "Numerical analysis of phase change material assisted low-airflow operation in refrigerated trucks under external thermal loads",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134312",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134312",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Lingfei Liang",
+        "Jiri Zhou",
+        "Hongwei Wu",
+        "Ruiyong Mao",
+        "Zujing Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7247103590",
+      "title": "A production knowledge-guided deep learning framework for material and energy demand prediction in blast furnace ironmaking process under multiple operating conditions",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134310",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134310",
+      "cited_by_count": 0,
+      "keywords": [],
+      "authors": [
+        "Bo Li",
+        "Congbo Li",
+        "Shenglong Jiang",
+        "Ke Dong",
+        "Xufeng Yan",
+        "Chunyan Shi"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 14755,
+    "total": 14762,
     "journals": 277,
-    "last_update": "2026-12-07 07:43:16",
-    "reactor-thermal_count": 2500,
-    "heat-transfer_count": 4619,
+    "last_update": "2026-12-08 10:43:05",
+    "reactor-thermal_count": 2503,
+    "heat-transfer_count": 4623,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2728
+        "count": 2731
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1079
+        "count": 1080
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 687
+        "count": 690
       },
       {
         "name": "International Journal of Thermal Sciences",
@@ -373618,10 +373755,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-08",
-        "count": 3
-      },
-      {
         "date": "2026-11-09",
         "count": 16
       },
@@ -373731,10 +373864,14 @@
       },
       {
         "date": "2026-12-06",
-        "count": 2
+        "count": 8
       },
       {
         "date": "2026-12-07",
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
         "count": 0
       }
     ]
@@ -373953,5 +374090,5 @@
       }
     ]
   },
-  "export_time": "2026-12-07T07:43:16.393264"
+  "export_time": "2026-12-08T10:43:05.813419"
 }
