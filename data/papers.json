@@ -378370,5 +378370,600 @@
       "Jahar Sarkar"
     ],
     "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250719823",
+    "title": "Experimental investigation on separation performance of corrugated plate dryers with different heights under acoustic field excitation",
+    "abstract": "",
+    "journal_name": "Annals of Nuclear Energy",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.anucene.2026.113126",
+    "doi": "https://doi.org/10.1016/j.anucene.2026.113126",
+    "cited_by_count": 0,
+    "keywords": [
+      "separation performance",
+      "particle separation"
+    ],
+    "authors": [
+      "Cheng Zhang",
+      "Tuo Wang",
+      "Zerun Zhang",
+      "XiangLin Chen",
+      "Guoqing Shen",
+      "Ru Li"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7250709732",
+    "title": "MOSAIC: Unsupervised demagnetization-state discovery in nuclear magnetic-drive main pumps at unseen rotational speeds",
+    "abstract": "Demagnetization faults in nuclear magnetic-drive main pumps are concealed within sealed magnetic couplings. Their vibration signatures are jointly affected by rotational speed, circumferential demagnetization topology, and multisensor transfer paths. Demagnetized samples and state labels are scarce, while the true number of states is generally unknown. We therefore designed 12 controlled states spanning different remanence levels and circumferential topologies. We built a closed-loop test rig and synchronously acquired four-channel vibration signals at 19 speeds from 700 to 2400 r/min. We then developed Multi-view Operating-condition-invariant Structure-Adaptive Inference and Clustering (MOSAIC). MOSAIC forms a balanced multi-view representation and attenuates condition drift through training-side speed residualization. Neighborhood evidence, speed-trajectory prototypes, and anonymous cluster-prior transport subsequently enable batch inference at an unseen speed. Under strict leave-one-speed-out validation, MOSAIC selected 12 clusters in every one of the 19 outer folds and achieved an equally weighted mean accuracy of 98.17%. When refitted separately without labels on the CWRU and UPATRAS datasets, MOSAIC attained cross-condition accuracies of 95.37% and 84.46%, respectively. MOSAIC therefore provides an auditable and interpretable framework for unsupervised demagnetization diagnosis when the target speed is unseen, state labels are unavailable, and the number of states is unknown.",
+    "journal_name": "Nuclear Engineering and Technology",
+    "published_date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.net.2026.104919",
+    "doi": "https://doi.org/10.1016/j.net.2026.104919",
+    "cited_by_count": 0,
+    "keywords": [
+      "vibration signature analysis",
+      "unsupervised fault detection",
+      "multi-view representation",
+      "CWRU dataset"
+    ],
+    "authors": [
+      "Yingzhi Jian",
+      "Xiaomeng Dong",
+      "Anqi Xu",
+      "Yong Liu",
+      "Yuzhao Ye",
+      "Jiawang Yuan",
+      "Ruizhe Luo",
+      "Guoming Yin",
+      "Yu Zhou",
+      "Xi Huang"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7250714259",
+    "title": "Sensitivity Analysis of the Time-Dependent Error Probability in the IDHEAS-ECA",
+    "abstract": "The Integrated Human Event Analysis System for Event and Condition Assessment (IDHEAS-ECA) published by the U.S. Nuclear Regulatory Commission (NRC) is the latest Human Reliability Analysis (HRA) method, which is an important part of nuclear power plant Probabilistic Safety Assessment (PSA). One of its core features is the decomposition of the Human Error Probability (HEP) into two independent components: the Cognitive Error Probability ( P c ) and the Time-Dependent Error Probability ( P t ). However, the calculation and analysis of P t are generally simplified, and systematic studies on its sensitivity are relatively scarce. To address this, this paper selected three typical accident scenarios from nuclear power plants, and systematically conducted numerical experiments with 4×4 combinations of probability distributions. The results show that the order of magnitude of P t is governed jointly by the Time Margin Ratio (TMR) and the combined dispersion σ c of the two time distributions; P t is the most sensitive to distribution type at moderate TMR; and the median parameters dominate the output variance. A hierarchical screening framework gated by TMR, dispersion and task context is proposed, with a screening upper bound replacing the zero assignment; the conclusions hold under the point-estimate convention.",
+    "journal_name": "Nuclear Engineering and Technology",
+    "published_date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.net.2026.104916",
+    "doi": "https://doi.org/10.1016/j.net.2026.104916",
+    "cited_by_count": 0,
+    "keywords": [
+      "human error probability",
+      "sensitivity analysis",
+      "human reliability analysis",
+      "nuclear power plant safety",
+      "accident scenarios",
+      "zero assignment"
+    ],
+    "authors": [
+      "Zipeng Liu",
+      "Xu Yunlong",
+      "Zhibo Li",
+      "Tengjiao Zheng",
+      "Lei Song"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7250715767",
+    "title": "Implementation and Assessment of Acceleration Strategies for Monte Carlo method in BNCT based on McNuvera program",
+    "abstract": "Boron Neutron Capture Therapy (BNCT) is an emerging radiotherapy modality with binary targeting advantages. It requires an efficient Treatment Planning System (TPS) for dose assessment. However, the common-adopted Monte Carlo method suffers from low efficiency, despite its high accuracy. In this study, three acceleration strategies are investigated based on the in-house dose-assessment program McNuvera. The first one optimizes the MPI parallelization strategy by reducing the number of time-consuming operations of reducing tallying results and introduces task rebalance algorithm to mitigate the performance disparities between CPUs. The second one reconstructs the total cross sections of different materials based on the uniform energy-grid to avoid unnecessary cross section calculations during the processes of particle-tracing. The third one is the float-compiling mode, in which all tally-related arrays are stored in single precision to reduce the memory consumption and the communication overhead. Numerical results demonstrate that these methods achieve speedups of 1.63 and 1.22 for the 10 8 - and 10 9 -particle cases respectively without introducing appreciable discrepancies. The memory consumption was reduced per CPU by nearly half. The weak-scaling factors maintain above 0.93 with up to 100 processors. This study provides important support for the development of BNCT-TPS and further enhances the efficacy and safety of BNCT.",
+    "journal_name": "Nuclear Engineering and Technology",
+    "published_date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.net.2026.104915",
+    "doi": "https://doi.org/10.1016/j.net.2026.104915",
+    "cited_by_count": 0,
+    "keywords": [
+      "boron neutron capture therapy",
+      "Monte Carlo dose calculation",
+      "treatment planning system",
+      "parallel computing acceleration",
+      "single precision floating point",
+      "memory reduction",
+      "weak scaling"
+    ],
+    "authors": [
+      "Jie Li",
+      "Rongye Li",
+      "Qingchi Yu",
+      "Junlong Zheng",
+      "Zhaotong Wang",
+      "Zhifeng Li",
+      "Sheng Wang"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7203623897",
+    "title": "Vapor-driven helical-wire recoil sustains vapor removal in pool boiling",
+    "abstract": "",
+    "journal_name": "International Journal of Heat and Mass Transfer",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130023",
+    "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130023",
+    "cited_by_count": 0,
+    "keywords": [
+      "pool boiling",
+      "vapor removal",
+      "compliant surfaces",
+      "critical heat flux",
+      "high heat flux",
+      "elastic recoil",
+      "liquid entrainment",
+      "capillary retention",
+      "air injection",
+      "heat transfer enhancement"
+    ],
+    "authors": [
+      "C.Y. Wang",
+      "Ching‐Wen Lo"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250731933",
+    "title": "Multidimensional AgNWs-Gra-GO composite for enhanced thermal transport and combustion regulation in TKX-50",
+    "abstract": "",
+    "journal_name": "International Journal of Heat and Mass Transfer",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130030",
+    "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130030",
+    "cited_by_count": 0,
+    "keywords": [
+      "silver nanowires",
+      "graphene oxide",
+      "heat transport",
+      "composite materials",
+      "thermal management"
+    ],
+    "authors": [
+      "Xunjian Zhang",
+      "Shuping Zhang",
+      "Zhenbiao Liu",
+      "Nan Wu",
+      "Xu Jia",
+      "Yige Wu",
+      "Xiao Xu",
+      "Liqian Song",
+      "Juan Wang"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250742335",
+    "title": "A comprehensive review: Image-based measurement and modeling of boiling heat transfer using computer vision",
+    "abstract": "",
+    "journal_name": "International Journal of Heat and Mass Transfer",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130014",
+    "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130014",
+    "cited_by_count": 0,
+    "keywords": [
+      "boiling heat transfer",
+      "image-based measurement",
+      "computer vision",
+      "heat transfer coefficient",
+      "bubble dynamics",
+      "two-phase flow"
+    ],
+    "authors": [
+      "Yash Vijay Trivedi",
+      "Cosmin-Mihai Udroiu",
+      "Haotian Liu"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7172353694",
+    "title": "System-level performance assessment of a thermochemical salt-hydrate heat transfer fluid for data center cooling",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134381",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134381",
+    "cited_by_count": 0,
+    "keywords": [
+      "data center cooling",
+      "thermochemical energy storage",
+      "salt hydrates",
+      "heat transfer fluid",
+      "chiller coefficient of performance",
+      "power usage effectiveness",
+      "Na2SO4·10H2O",
+      "MgSO4·7H2O",
+      "slurry viscosity",
+      "pumping power"
+    ],
+    "authors": [
+      "Xianzhong Chen",
+      "Mohammadreza Borzooei",
+      "Hadi Ghasemi",
+      "Ben Liang Xu"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7203485618",
+    "title": "One-dimensional kinetic-transport modeling of iron reduction and dezincification in self-reducing rotary hearth furnace pellets under time-varying boundary conditions",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134320",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134320",
+    "cited_by_count": 0,
+    "keywords": [
+      "rotary hearth furnace",
+      "iron reduction",
+      "dezincification",
+      "heat transfer",
+      "gas diffusion",
+      "Boudouard reaction",
+      "iron metallization",
+      "temperature gradient",
+      "mechanistic modeling"
+    ],
+    "authors": [
+      "Sunkyu Shin",
+      "Jinsu Kim"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7214784772",
+    "title": "Thermal performance of borehole heat exchangers for ground source heat pumps using localized shape-stabilized phase change material in stratified ground with groundwater seepage",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134383",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134383",
+    "cited_by_count": 0,
+    "keywords": [
+      "borehole heat exchangers",
+      "ground source heat pump",
+      "shape-stabilized phase change materials",
+      "groundwater seepage",
+      "stratified ground",
+      "conjugate heat transfer",
+      "heat accumulation",
+      "melting point"
+    ],
+    "authors": [
+      "Amir Kavoosi",
+      "Reza Enayatollahi"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7219155053",
+    "title": "Deciphering elemental flow patterns and energy traceability throughout the full thermal runaway process of Ni-rich lithium metal batteries",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134347",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134347",
+    "cited_by_count": 0,
+    "keywords": [
+      "lithium metal batteries",
+      "thermal runaway",
+      "Ni-rich cathodes",
+      "elemental migration"
+    ],
+    "authors": [
+      "Chengyang Jiang",
+      "Qianran Zhou",
+      "Qinzheng Wang",
+      "Jing Feng",
+      "Hongquan Ye",
+      "Chenyu Zhang",
+      "Yiming Qin",
+      "Nan Wu",
+      "Yujun Zhao",
+      "Shuyi Zhuang",
+      "Yong Wang",
+      "Huaibin Wang",
+      "Chengshan Xu",
+      "Xuning Feng"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250709182",
+    "title": "Macro-scale Janus radiative cooling louvers with asymmetric geometry for directional thermal regulation of photovoltaic facades",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134378",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134378",
+    "cited_by_count": 0,
+    "keywords": [
+      "radiative cooling",
+      "photovoltaic facades",
+      "phase change materials",
+      "aluminum foil"
+    ],
+    "authors": [
+      "Yubo Wang",
+      "Jiwei Guo",
+      "Lulu Xu",
+      "Yiqiang Jiang",
+      "Cheng Sun",
+      "Sukumar Natarajan"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250710381",
+    "title": "PVDF-HFP films modified by h-BN and PDMS for passive daytime cooling of outdoor electronic devices",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134426",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134426",
+    "cited_by_count": 0,
+    "keywords": [
+      "passive radiative cooling",
+      "PVDF-HFP",
+      "hexagonal boron nitride",
+      "polydimethylsiloxane",
+      "polymer composite films",
+      "mid-infrared emissivity",
+      "electronics cooling",
+      "solar reflectance",
+      "surface hydrophobicity",
+      "antifouling"
+    ],
+    "authors": [
+      "Jing He",
+      "Wen Su",
+      "Dongze Luo",
+      "Wenzhu Lin",
+      "Bingzhi Liu",
+      "Jin Huang",
+      "Changhong Wang"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250722909",
+    "title": "Low-temperature failure mechanism and experimental validation of a TEC-cooled detector package induced by interfacial thermal resistance evolution",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134402",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134402",
+    "cited_by_count": 0,
+    "keywords": [
+      "thermoelectric cooler",
+      "interfacial thermal resistance",
+      "thermal contact resistance",
+      "thermal interface materials",
+      "thermal vacuum testing",
+      "space instrumentation"
+    ],
+    "authors": [
+      "Chenjie Wang",
+      "Guangwen Jiang",
+      "Wang Tian",
+      "Yang Sen",
+      "Qin Lei",
+      "Li Tao",
+      "Tao Wen-Quan"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250725170",
+    "title": "Integrating burlap-wick parallel channels, silver nano-enhanced phase change material, and nanofluid-assisted solar heating for high-performance solar distillation",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134457",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134457",
+    "cited_by_count": 0,
+    "keywords": [
+      "solar distillation",
+      "silver nanoparticles",
+      "phase change materials",
+      "nanofluids",
+      "solar heating",
+      "desalination",
+      "heat transfer enhancement"
+    ],
+    "authors": [
+      "Mohamed A. Eltawil",
+      "Ahmad A. Tareemi",
+      "Mohamed Abdelgaied",
+      "Ghayah M. Alsulaim",
+      "Abdulrahman O. Alghannam",
+      "Swellam Wafa Sharshir"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250726726",
+    "title": "Effects of transverse fire position and spacing on ceiling temperature distribution of dual fires in tunnels: Experimental investigation and analysis",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134400",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134400",
+    "cited_by_count": 0,
+    "keywords": [
+      "tunnel fire",
+      "flame interaction",
+      "air entrainment",
+      "thermal feedback",
+      "thermal hazard assessment",
+      "fire safety design"
+    ],
+    "authors": [
+      "Wei Peng",
+      "Yan Li",
+      "Qi Xie"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250727579",
+    "title": "Benchmarking physics-informed machine learning architectures for cooling load and operative temperature prediction in building predictive control",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134279",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134279",
+    "cited_by_count": 0,
+    "keywords": [
+      "physics-informed machine learning",
+      "benchmarking",
+      "HVAC control"
+    ],
+    "authors": [
+      "Simona Semeraro",
+      "Francesca Vecchi",
+      "Roberto Stasi",
+      "Umberto Berardi"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250730452",
+    "title": "First demonstration of pulsating heat pipe cooling of a superconducting magnet at liquid helium temperatures",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134486",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134486",
+    "cited_by_count": 0,
+    "keywords": [
+      "pulsating heat pipe",
+      "superconducting magnet cooling",
+      "high-temperature superconducting magnets",
+      "liquid helium temperature",
+      "cryocooler",
+      "helium working fluid",
+      "dry cooling",
+      "transient thermal response"
+    ],
+    "authors": [
+      "Tisha Dixit",
+      "Gilles Authelet",
+      "Vadim Stepanov",
+      "Thibault Lécrevisse",
+      "Philippe Fazilleau",
+      "Bertrand Baudouy"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250732385",
+    "title": "A study on an equivalent circuit model considering diffusion-induced heat generation for thermal behavior prediction of a lithium-ion battery",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134450",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134450",
+    "cited_by_count": 0,
+    "keywords": [
+      "lithium-ion batteries",
+      "equivalent circuit model",
+      "solid-phase diffusion",
+      "electro-thermal modeling",
+      "lumped thermal model",
+      "hybrid pulse power characterization",
+      "irreversible heat",
+      "pouch cells",
+      "fast charging",
+      "driving conditions",
+      "temperature prediction",
+      "parameter estimation"
+    ],
+    "authors": [
+      "Eonhyo Kim",
+      "Kisoo Yoo"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250741110",
+    "title": "Thermal-hydraulic performance and port sizing of a biomimetic composite-channel cold plate for high-power DC fast chargers",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134451",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134451",
+    "cited_by_count": 0,
+    "keywords": [
+      "thermal-hydraulic performance",
+      "composite channel",
+      "cold plate",
+      "heat dissipation",
+      "electric vehicle charging"
+    ],
+    "authors": [
+      "Zimo Wang",
+      "Yu Wang",
+      "Xiaolei Yuan"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250741638",
+    "title": "Performance evaluation and ANFIS surrogate modeling of a photovoltaic thermal system utilizing nanofluid, bio-fluid, and bio-nanofluid coolants in a Y-shaped collector",
+    "abstract": "",
+    "journal_name": "Applied Thermal Engineering",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.applthermaleng.2026.134338",
+    "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134338",
+    "cited_by_count": 0,
+    "keywords": [
+      "photovoltaic-thermal collectors",
+      "nanofluid cooling",
+      "carboxymethyl cellulose",
+      "Al2O3-water nanofluid",
+      "photovoltaic panel cooling",
+      "PV surface temperature",
+      "electrical efficiency",
+      "thermal efficiency",
+      "surrogate models",
+      "adaptive neuro-fuzzy inference system",
+      "principal component analysis",
+      "coolant comparison",
+      "volume fraction"
+    ],
+    "authors": [
+      "Singgih Dwi Prasetyo",
+      "Yuki Trisnoaji",
+      "Zainal Arifin",
+      "Arya Kusumawardana"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7250727011",
+    "title": "Load adaptability enhancement of a novel close-contact melting thermal buffer",
+    "abstract": "",
+    "journal_name": "International Journal of Thermal Sciences",
+    "published_date": "2026-12-12",
+    "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111542",
+    "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111542",
+    "cited_by_count": 0,
+    "keywords": [
+      "close-contact melting",
+      "bionic design",
+      "load adaptability",
+      "high thermal load",
+      "quasi-steady state"
+    ],
+    "authors": [
+      "Huaizhuo Zhang",
+      "Yongping Huang",
+      "Yongping Chen"
+    ],
+    "category": "heat-transfer"
   }
 ]
