@@ -378965,5 +378965,263 @@
       "Yongping Chen"
     ],
     "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7167276031",
+    "title": "ARIANT—A system thermalhydraulics code",
+    "abstract": "",
+    "journal_name": "Annals of Nuclear Energy",
+    "published_date": "2026-12-14",
+    "url": "https://doi.org/10.1016/j.anucene.2026.113093",
+    "doi": "https://doi.org/10.1016/j.anucene.2026.113093",
+    "cited_by_count": 0,
+    "keywords": [
+      "two-phase flow",
+      "multiphysics simulation",
+      "reactor safety analysis",
+      "molten salt coolant",
+      "liquid metal coolant",
+      "non-condensable gas",
+      "heat transfer",
+      "benchmark validation",
+      "advanced reactor design"
+    ],
+    "authors": [
+      "Nusret Aydemir"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7251133285",
+    "title": "The influences of initiating events and passive decay heat removal system design on loss-of-flow accident transient characteristics in submerged supercritical CO2 direct-cooling microreactor system",
+    "abstract": "",
+    "journal_name": "Annals of Nuclear Energy",
+    "published_date": "2026-12-13",
+    "url": "https://doi.org/10.1016/j.anucene.2026.113117",
+    "doi": "https://doi.org/10.1016/j.anucene.2026.113117",
+    "cited_by_count": 0,
+    "keywords": [
+      "loss of flow accident",
+      "passive decay heat removal",
+      "natural circulation",
+      "initiating events",
+      "reactor scram"
+    ],
+    "authors": [
+      "Hao Ding",
+      "Danting Sui",
+      "Daogang Lu",
+      "Yuhao Zhang",
+      "Xiaoyong Yang"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7251299399",
+    "title": "Coupled diffusion–CALPHAD modeling of B4C–stainless steel eutectic melting under severe accident heating conditions",
+    "abstract": "",
+    "journal_name": "Progress in Nuclear Energy",
+    "published_date": "2026-12-13",
+    "url": "https://doi.org/10.1016/j.pnucene.2026.106762",
+    "doi": "https://doi.org/10.1016/j.pnucene.2026.106762",
+    "cited_by_count": 0,
+    "keywords": [
+      "eutectic melting",
+      "severe accidents",
+      "control rod materials",
+      "interfacial diffusion",
+      "transient diffusion",
+      "heating rate effects"
+    ],
+    "authors": [
+      "Xuesong Bai",
+      "Qiang Lv",
+      "Lili Tong",
+      "Xuewu Cao"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7251375522",
+    "title": "Public preferences for compensation design in high-level radioactive waste repository siting: individual–collective, monetary–non-monetary, and present–future generation dimensions",
+    "abstract": "Siting a high-level radioactive waste (HLW) repository requires not only public acceptance but also decisions about how host communities should be compensated. Previous research has largely conceptualized compensation as a monetary amount, leaving the structure of compensation packages comparatively underexamined. This study investigates public preferences across three design dimensions: the target of compensation (individual vs. collective), its form (monetary vs. non-monetary), and its temporal beneficiary (present vs. future generations). Drawing on the psychometric paradigm, construal-level theory, and norm-activation theory, we examine whether these preferences are shaped by distinct determinants and whether perceived private and public benefits moderate their relationships with relevant predictors. Using data from a national online survey of 1,898 adults in South Korea, we estimate hierarchical regression models for each compensation dimension and test the distinctiveness of the three determinant structures directly, through cross-equation coefficient tests, a canonical dimensionality test, and block-level dominance analysis. The results provide partial support for the proposed framework. Preference for collective-oriented compensation was positively associated with perceived risk, competence-based trust, objective knowledge, personal norm, ascription of responsibility, and perceived likelihood of repository siting. Preference for non-monetary compensation was associated with siting likelihood, spatial distance, and objective knowledge, whereas negative affect and stigma were associated with stronger preference for monetary compensation. Preference for future-generation compensation was primarily associated with siting likelihood, social distance, and social norm. The coefficient vectors differed across the three axes and could not be reduced to a single dimension, but the differences were carried by a subset of predictors (social norm, social distance, and competence-based trust), and the predicted dominant block was obtained for the target and form axes but not for the generation axis. Of the six confirmatory moderation tests, only private benefit × perceived risk on the form axis reached nominal significance, and it did not survive family-wise correction; an exploratory screen of 72 further interactions yielded five effects that survived false-discovery-rate control, mainly distance × benefit interactions on the target axis. These findings suggest that compensation for HLW repository siting cannot be adequately represented as a single monetary variable. Distinguishing who receives compensation, how it is provided, and when its benefits accrue may provide a more informative basis for designing repository siting arrangements.",
+    "journal_name": "Journal of Nuclear Science and Technology",
+    "published_date": "2026-12-13",
+    "url": "https://doi.org/10.1080/00223131.2026.2778122",
+    "doi": "https://doi.org/10.1080/00223131.2026.2778122",
+    "cited_by_count": 0,
+    "keywords": [
+      "high-level radioactive waste",
+      "nuclear waste repository siting",
+      "compensation design",
+      "public preferences",
+      "non-financial compensation",
+      "future generations",
+      "risk perception",
+      "competence trust",
+      "social norms",
+      "social distance",
+      "stigma",
+      "ascription of responsibility",
+      "personal norms",
+      "objective knowledge",
+      "negative affect",
+      "spatial distance",
+      "South Korea"
+    ],
+    "authors": [
+      "Eunyoung Hong",
+      "Seoyong Kim",
+      "K N Lee"
+    ],
+    "category": "reactor-thermal"
+  },
+  {
+    "openalex_id": "W7251507826",
+    "title": "Design and optimization of an intersecting convergent-divergent network flow field for PEMFCs: A comprehensive investigation of mass transfer and reaction dynamics",
+    "abstract": "",
+    "journal_name": "International Journal of Heat and Mass Transfer",
+    "published_date": "2026-12-13",
+    "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130018",
+    "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130018",
+    "cited_by_count": 0,
+    "keywords": [
+      "proton exchange membrane fuel cells",
+      "flow field design",
+      "gas distribution",
+      "mass transfer",
+      "water management (fuel cells)",
+      "oxygen distribution",
+      "pressure drop",
+      "contact resistance",
+      "thermal resistance",
+      "liquid water saturation",
+      "hot spots",
+      "current density"
+    ],
+    "authors": [
+      "Ruihan Yang",
+      "Qingshuai Zhao",
+      "Meijuan Yang",
+      "Jiakun Si",
+      "Yunxi Shuai",
+      "Pei Fang Fu",
+      "Junfeng Wang",
+      "Qingshan Liu",
+      "Yong Zhang",
+      "Yisong Chen"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7251437112",
+    "title": "Numerical investigation into the effect of coolant properties and flow rates on suppressing thermal runaway propagation in immersion-cooled lithium-ion battery module",
+    "abstract": "",
+    "journal_name": "International Journal of Thermal Sciences",
+    "published_date": "2026-12-14",
+    "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111611",
+    "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111611",
+    "cited_by_count": 0,
+    "keywords": [
+      "thermal runaway propagation",
+      "immersion cooling",
+      "lithium-ion battery modules",
+      "coolant properties",
+      "coolant flow rate",
+      "thermal management"
+    ],
+    "authors": [
+      "Fangyu Hu",
+      "Rui Xie",
+      "Zhi Wang",
+      "Liuqian Zhu",
+      "Bobo Shi",
+      "Zhengbo Hou",
+      "Huailin Yan",
+      "Yuanxin Li"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7251003524",
+    "title": "Thermo-hydraulic performance enhancement in a corrugated tube using grooved open-cell metal-foam discs: Numerical and experimental investigation",
+    "abstract": "",
+    "journal_name": "International Journal of Thermal Sciences",
+    "published_date": "2026-12-13",
+    "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111605",
+    "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111605",
+    "cited_by_count": 0,
+    "keywords": [
+      "corrugated tubes",
+      "open-cell metal foam",
+      "turbulent forced convection",
+      "air cooling",
+      "heat transfer enhancement",
+      "pressure drop",
+      "thermal-hydraulic performance",
+      "local thermal non-equilibrium",
+      "Darcy-Forchheimer model",
+      "air-cooled heat exchangers",
+      "porous inserts"
+    ],
+    "authors": [
+      "Safaa Metaab Mahmood",
+      "Dhamyaa S. Khudhur"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7251186990",
+    "title": "Numerical study of semi-circular pin fins on thermo-hydraulic performance in straight and wavy microchannel heat sinks for electronic cooling applications",
+    "abstract": "",
+    "journal_name": "International Journal of Thermal Sciences",
+    "published_date": "2026-12-13",
+    "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111601",
+    "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111601",
+    "cited_by_count": 0,
+    "keywords": [
+      "microchannel heat sinks",
+      "thermal-hydraulic performance",
+      "wavy microchannels",
+      "electronics cooling",
+      "entropy production",
+      "fin orientation",
+      "pumping power",
+      "heat transfer enhancement",
+      "neural network prediction"
+    ],
+    "authors": [
+      "Mehwish Jan",
+      "Adnan Qayoum"
+    ],
+    "category": "heat-transfer"
+  },
+  {
+    "openalex_id": "W7251230910",
+    "title": "Experimental and numerical study of hybrid battery thermal management using liquid minichannels and ram-air cooling enhanced by bioinspired vortex generators",
+    "abstract": "",
+    "journal_name": "International Journal of Thermal Sciences",
+    "published_date": "2026-12-13",
+    "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111593",
+    "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111593",
+    "cited_by_count": 0,
+    "keywords": [
+      "battery thermal management",
+      "lithium-ion battery packs",
+      "electrochemical-thermal coupling model",
+      "temperature uniformity",
+      "high-rate discharge",
+      "ambient temperature effects",
+      "electric vehicles",
+      "electric aviation"
+    ],
+    "authors": [
+      "Abdeen Osman",
+      "Aghyad B. Al Tahhan",
+      "Mohamad Ramadan",
+      "Mohammed Asaad Ghazal",
+      "Mohammad A. AlKhedher"
+    ],
+    "category": "heat-transfer"
   }
 ]
