@@ -379224,23 +379224,677 @@
         "Mohammad A. AlKhedher"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7214802869",
+      "title": "Precipitation behavior of ruthenium during formic acid denitration of simulated high-level liquid waste in a two-step vitrification process",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115387",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115387",
+      "cited_by_count": 0,
+      "keywords": [
+        "ruthenium",
+        "high-level liquid waste",
+        "vitrification",
+        "precipitate formation",
+        "nitrate reduction",
+        "molybdenum",
+        "zirconium",
+        "lanthanum carbonate",
+        "radioactive waste treatment"
+      ],
+      "authors": [
+        "Yuxuan Cui",
+        "Changfu Wang",
+        "Tianyu Gao",
+        "Yusong Li",
+        "Li Wengzheng",
+        "Yan Liu",
+        "Huang Xi",
+        "谭盛恒",
+        "Shengdong Zhang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7251729994",
+      "title": "Investigation on hydrodynamic and mixing characteristics of precipitation reactor for spent nuclear fuel reprocessing through mechanistic CFD analysis",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106757",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106757",
+      "cited_by_count": 0,
+      "keywords": [
+        "nuclear fuel reprocessing",
+        "hydrodynamic mixing",
+        "free surface deformation",
+        "vortex flow",
+        "flow uniformity",
+        "turbulent kinetic energy"
+      ],
+      "authors": [
+        "Siwen Yuan",
+        "Yunhai Huang",
+        "Dehui Wu",
+        "Xuefeng Hou",
+        "Guanchen Zhou",
+        "Jing Ma",
+        "Lei Li",
+        "Xin Huang",
+        "Hongxun Hao"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7252121147",
+      "title": "Realization of predicting the fretting wear characteristics for three-petal fuel rods under long-term burnup",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106758",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106758",
+      "cited_by_count": 0,
+      "keywords": [
+        "fretting wear",
+        "Archard wear model",
+        "time scaling",
+        "flow-induced vibration",
+        "pellet swelling",
+        "wear depth",
+        "friction coefficient",
+        "stress concentration",
+        "creep",
+        "nuclear fuel cladding"
+      ],
+      "authors": [
+        "Shusong Qin",
+        "Liang Guan",
+        "Weijie Cai",
+        "Bingzheng Liu",
+        "Fang Chen",
+        "Jianchuang Sun",
+        "Wentao Wu",
+        "Weihua Cai"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7252293324",
+      "title": "Full-scale three-dimensional thermal-hydraulic analysis of the pressure vessel of a small pressurized water reactor",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106753",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106753",
+      "cited_by_count": 0,
+      "keywords": [
+        "small pressurized water reactor",
+        "3D CFD simulation",
+        "momentum source term"
+      ],
+      "authors": [
+        "Hanrui Qiu",
+        "王保年",
+        "Zhipeng Yang",
+        "Mingjun Wang",
+        "Wenxi Tian",
+        "G.H. Su"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7251775228",
+      "title": "Effectiveness of Variance Reduction Methods Incorporating Secondary Fission Neutrons for Neutron Shielding Problems Involving Fissionable Materials",
+      "abstract": "",
+      "journal_name": "Nuclear Science and Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1080/00295639.2026.2774587",
+      "doi": "https://doi.org/10.1080/00295639.2026.2774587",
+      "cited_by_count": 0,
+      "keywords": [
+        "variance reduction",
+        "neutron shielding",
+        "fission materials",
+        "Monte Carlo neutron transport"
+      ],
+      "authors": [
+        "Shuhei Maruyama",
+        "Tomohiro Endo",
+        "Akio Yamamoto"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7252075145",
+      "title": "Comparative Depletion/Burnup Analysis of Annular Fuel in a Heavy Water Lattice Cell",
+      "abstract": "Depletion calculations for an annular fuel cell of the heavy water RA research reactor are compared using VEGA-2/ORIGEN-2.2, MCNP5/MOCUP/ORIGEN-2.2, TRITON/SCALE-5.1, WIMSD-5B, and OpenMC, with MCNPX-2.7/CINDER’90 as the principal numerical reference. The study builds on reactor physics and spent-fuel analyses performed at Vinča and examines agreement among calculation schemes using different geometrical models, transport methods, and nuclear data libraries. Three-dimensional (3D) repeat cells represent the axial discontinuity of the fuel, while equivalent one-dimensional annular models preserve the fuel thickness and constituent material volumes. For WIMSD-5B, VEGA2DAN determines the effective Dancoff factor for the annular cell and the dimensions of an auxiliary slab reproducing that factor. The slab is used exclusively for resonance processing, while the main transport calculation retains the annular geometry. The comparison includes ENDF/B-VI.6 and ENDF/B-VII.0 nuclear data libraries and the decay and the fission product yield data associated with each depletion scheme. OpenMC uses the same 3D annular repeat cell model as the MCNPX-2.7/CINDER’90 reference. At the prescribed cell power, its reaction rates are normalized using depletion chain fission-q values scaled by a fixed factor, calibrated to the reference fuel-average neutron flux and retained throughout depletion. The infinite multiplication factor, 235U concentration, and 134Cs/137Cs atomic concentration ratio are evaluated over 0 to 14 GWd/ton (t). The calculations predict decreasing multiplication factors and similar overall 235U depletion trends. ENDF/B-VII.0 gives higher multiplication factors than ENDF/B-VI.6 for the compared states, with a burnup dependence that varies among the calculation schemes. At 14 GWd/t with ENDF/B-VII.0, the WIMSD-5B and OpenMC multiplication factors differ from the reference by −187 pcm and −334 pcm, respectively. The lower WIMSD-5B cesium ratios at intermediate and higher burnups are consistent with its lower effective 133Cs absorption cross sections, while 137Cs concentrations agree closely among the methods. This comparison identifies a possible contribution to the cesium ratio differences without isolating resonance interference from other modeling and data effects. The findings constitute a code-to-code assessment for the specified RA cell and irradiation conditions.",
+      "journal_name": "Nuclear Science and Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1080/00295639.2026.2770984",
+      "doi": "https://doi.org/10.1080/00295639.2026.2770984",
+      "cited_by_count": 0,
+      "keywords": [
+        "heavy water research reactor",
+        "annular fuel",
+        "fuel burnup",
+        "code comparison",
+        "OpenMC",
+        "MCNPX",
+        "ENDF/B-VII.0",
+        "nuclear data libraries",
+        "infinite multiplication factor",
+        "cesium isotopes",
+        "Dancoff factor"
+      ],
+      "authors": [
+        "Djordje Lazarević",
+        "Božidar Obradović",
+        "Miodrag Milošević"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7252149079",
+      "title": "Sustainable Management and Environmental Assessment of a NORM Waste Repository in Malaysia",
+      "abstract": "",
+      "journal_name": "Nuclear Science and Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1080/00295639.2026.2771029",
+      "doi": "https://doi.org/10.1080/00295639.2026.2771029",
+      "cited_by_count": 0,
+      "keywords": [
+        "naturally occurring radioactive materials",
+        "NORM waste",
+        "nuclear waste repository",
+        "waste management",
+        "environmental assessment",
+        "sustainable management",
+        "Malaysia"
+      ],
+      "authors": [
+        "Mohd Idzat Idris",
+        "Razali Harun",
+        "Fathyah Whba",
+        "Irman Abdul Rahman",
+        "Teng Iyu Lin"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7251795480",
+      "title": "Small Modular Reactors in Israel’s Isolated Electricity Grid: Institutional, Economic, and Technical Challenges",
+      "abstract": "Electrical isolation of the Israeli electricity grid, growing electricity demand, and dependence on natural gas are driving the evaluation of additional low-carbon generation technologies, including small modular reactors (SMRs). This study examines the institutional, economic, security, and grid integration issues associated with their potential deployment in Israel. Using a comparative institutional and techno-economic approach, it distinguishes between traditional large reactor programs in the Middle East and SMR technologies at different stages of development. The analysis considers reforms in the Israeli electricity sector, including the transfer of national grid management to Noga, and the coordination requirements arising from concentrated transmission grid ownership. A parametric levelized cost of electricity model evaluates three illustrative scenarios for SMRs, yielding values of $96.3 to $229.9/MWh under explicit financial and operational conditions. Preliminary capacity-based comparisons indicate that hypothetical generating plants of 50 to 470 MW would account for approximately 0.33% to 3.09% of Israel’s estimated 2024 peak electricity demand. These calculations do not establish project-specific electricity costs, sufficient capacity reserves, frequency stability, or compliance with N-1 requirements. The results do not demonstrate that the electricity market structure is the primary barrier to civil nuclear energy development or that SMRs are economically competitive under Israeli conditions. Instead, they point to the need for coordinated national feasibility studies addressing reactor safety, financing, grid compatibility, regulatory development, and institutional responsibility.",
+      "journal_name": "Nuclear Technology",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1080/00295450.2026.2769211",
+      "doi": "https://doi.org/10.1080/00295450.2026.2769211",
+      "cited_by_count": 0,
+      "keywords": [
+        "small modular reactors",
+        "nuclear power development",
+        "electricity market structure",
+        "levelized cost of electricity",
+        "grid integration",
+        "natural gas dependence",
+        "low-carbon generation",
+        "nuclear regulation",
+        "electricity sector reform",
+        "nuclear reactor safety"
+      ],
+      "authors": [
+        "Boris Michailovich Menin"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7251832567",
+      "title": "Evaluation of degree of isotropy in fine- and coarse- grained graphites by X-ray diffraction",
+      "abstract": "Graphite is widely used as a moderator and structural material in high temperature gas-cooled reactors, where directional variations in its properties are important. In this study, X-ray diffraction (XRD) measurements were employed to evaluate the isotropic and anisotropic characteristics of G347 and FE270 graphite. XRD patterns were obtained along three specimen orientations, and the diffraction characteristics were systematically analyzed. The graphitization values partially overlapped between the two graphite grades, whereas no consistent monotonic relationship with the physical and mechanical properties was observed. For the (002) plane, G347 exhibited peak intensity ratios of 0.95-1.15, close to unity, whereas FE270 exhibited a substantially wider range of 0.71-2.14. Similar trends were observed for the (004) and (006) planes. The comparatively uniform directional response of G347 and the pronounced variation in FE270 were consistent with their respective isotropic and anisotropic characteristics. These results demonstrate that the directional variation in the XRD peak intensity, particularly for the strong (002) plane, provides a practical approach for evaluating graphite isotropy and preferential crystallite orientation.",
+      "journal_name": "Journal of Nuclear Science and Technology",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1080/00223131.2026.2772628",
+      "doi": "https://doi.org/10.1080/00223131.2026.2772628",
+      "cited_by_count": 0,
+      "keywords": [
+        "fine-grained graphite",
+        "high-temperature gas-cooled reactor",
+        "graphite moderator",
+        "graphitization"
+      ],
+      "authors": [
+        "Masatoshi Kuroda",
+        "Bir Bahadur Sherpa",
+        "Shigeru Tanaka"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7252130826",
+      "title": "A Dual-Stage Decoupling Framework for Composite Transient Diagnosis in Nuclear Power Plants",
+      "abstract": "",
+      "journal_name": "International Journal of Advanced Nuclear Reactor Design and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.jandt.2026.12.003",
+      "doi": "https://doi.org/10.1016/j.jandt.2026.12.003",
+      "cited_by_count": 0,
+      "keywords": [
+        "nuclear power plant transients",
+        "fault diagnosis"
+      ],
+      "authors": [
+        "Li Junliang",
+        "Wang Bo"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7252132448",
+      "title": "Study on steam generator deposit and tube plugging effects on thermal performance",
+      "abstract": "Secondary-side deposit and tube plugging degrade the thermal performance of nuclear power plant steam generators (SG) and threaten their operational reliability and service life. To clarify the underlying mechanisms, this study combines accelerated deposit experiments with thermal-hydraulic numerical simulations to reveal the non-uniform deposit distribution and to quantify the coupled effect of tube plugging ratio and deposit thermal resistance on heat transfer performance. The results show that deposition in the boiling region is significantly greater than in the subcooled region, with the deposit consisting mainly of porous Fe 3 O 4 (thermal conductivity 1.0 W m −1 K −1 ), and its distribution is strongly correlated with the local heat load. The plugging ratio affects heat transfer through a trade-off between flow velocity and heat transfer area. In the one-dimensional model, a 10% plugging ratio alone reduces the heat transfer rate by about 2.8%, while a uniform 0.06 mm deposit applied over 60% of the tube surface reduces it by about 5.4%. Their combination reduces the heat transfer rate by about 8.5% at a 10% plugging ratio and 9.8% at a 13% plugging ratio. When the measured non-uniform eddy-current-testing (ECT) deposit distribution and the clustering of plugged tubes in the large-bend-radius region are taken into account, the three-dimensional model predicts a 6.64% reduction at the same 10% plugging ratio. This indicates that the spatial distribution of the deposit is important. The uniform-coverage assumption tends to overestimate the degradation, whereas the three-dimensional model with the measured non-uniform deposit distribution provides a lower estimate. The coupled evaluation model established in this study provides theoretical support for the optimization of SG operation and maintenance.",
+      "journal_name": "International Journal of Advanced Nuclear Reactor Design and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.jandt.2026.12.001",
+      "doi": "https://doi.org/10.1016/j.jandt.2026.12.001",
+      "cited_by_count": 0,
+      "keywords": [
+        "tube plugging",
+        "heat transfer deterioration",
+        "eddy current testing",
+        "operational reliability"
+      ],
+      "authors": [
+        "Tianyu Li",
+        "Jinna Mei",
+        "Yuhua Hang",
+        "Dong Li",
+        "Zhen Cai"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7252127172",
+      "title": "Numerical investigation on flow and heat transfer of supercritical CO2 in a horizontal tube under circumferentially non-uniform cooling conditions",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130036",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130036",
+      "cited_by_count": 0,
+      "keywords": [
+        "supercritical carbon dioxide",
+        "horizontal pipe flow",
+        "heat transfer",
+        "flow characteristics",
+        "natural circulation",
+        "numerical simulation"
+      ],
+      "authors": [
+        "Shurong Lei",
+        "Guanqun Zhang",
+        "Zhen Cui",
+        "Ziliang Zhao"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7196939637",
+      "title": "Closed-loop process arrangement for a desiccant-coated heat exchanger based atmospheric water generator",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-15",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134419",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134419",
+      "cited_by_count": 0,
+      "keywords": [
+        "atmospheric water generator",
+        "desiccant coated heat exchanger",
+        "specific energy consumption",
+        "air humidity",
+        "genetic algorithm optimization"
+      ],
+      "authors": [
+        "Lucas Lovis",
+        "Priscilla Tremain",
+        "Andrew R. Maddocks",
+        "Behdad Moghtaderi"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7251641738",
+      "title": "Cost-optimal dimensioning of a hybrid energy system integrating hydrogen production waste heat: comparative analysis in different Nordic buildings",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-15",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134401",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134401",
+      "cited_by_count": 0,
+      "keywords": [
+        "hybrid energy systems",
+        "hydrogen production",
+        "waste heat recovery",
+        "building energy systems",
+        "hydrogen fuel cells",
+        "comparative analysis"
+      ],
+      "authors": [
+        "Yuchen Ju",
+        "Jiayi Liu",
+        "Xiaolei Yuan",
+        "Juha Jokisalo",
+        "Risto Kosonen",
+        "Altti Meriläinen",
+        "Antti Kosonen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7169877436",
+      "title": "Synchrotron X-ray visualization of nucleation and liquid–vapor interface dynamics during saturated pool boiling of distilled water on microstructured silicon surfaces",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134417",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134417",
+      "cited_by_count": 0,
+      "keywords": [
+        "saturated pool boiling",
+        "nucleate boiling",
+        "critical heat flux",
+        "onset of nucleate boiling",
+        "bubble dynamics",
+        "liquid-vapor interface",
+        "boiling heat transfer enhancement",
+        "two-phase cooling",
+        "synchrotron X-ray radiography",
+        "bubble oscillation"
+      ],
+      "authors": [
+        "Su Cheng Park",
+        "Do Yeon Kim",
+        "Seon Ho Choi",
+        "Jong Hyun Kim",
+        "Ho Jae Kwak",
+        "Dong In Yu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7204235251",
+      "title": "Multi-hotspot thermal coupling mechanisms in embedded pin-fin microchannel cooling: experimental, numerical, and machine learning analysis",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134462",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134462",
+      "cited_by_count": 0,
+      "keywords": [
+        "chip thermal management",
+        "support vector regression",
+        "SHAP"
+      ],
+      "authors": [
+        "Linzheng Fu",
+        "Chuangwei Ma",
+        "Linwei Cao",
+        "Kun Liu",
+        "Yiou Qiu",
+        "Junze Li",
+        "Wenhui Zhu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7251634364",
+      "title": "Thermal design of commercial cylindrical lithium-ion batteries based on electrochemical-thermal modeling and parameter sensitivity",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134215",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134215",
+      "cited_by_count": 0,
+      "keywords": [
+        "lithium-ion batteries",
+        "thermal design",
+        "cylindrical batteries",
+        "electrochemical-thermal modeling",
+        "parameter sensitivity",
+        "battery thermal management",
+        "commercial batteries"
+      ],
+      "authors": [
+        "Jiyeon Choo",
+        "Sunwook Kim",
+        "Namkyu Lee"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7251664679",
+      "title": "Investigation of labyrinth and honeycomb seal leakage flow mechanism and its influence on the overall aerodynamic performance and rotor axial thrust of a high-pressure transcritical CO₂ radial-outflow turbine expander",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134432",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134432",
+      "cited_by_count": 0,
+      "keywords": [
+        "labyrinth seals",
+        "honeycomb seals",
+        "transcritical CO2",
+        "turbine expander",
+        "aerodynamic performance",
+        "high-pressure turbine"
+      ],
+      "authors": [
+        "Shengyuan Wang",
+        "Jinju Sun",
+        "Peng Song",
+        "Wanyou Sun"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7251749384",
+      "title": "Experimental and numerical study of a cascaded direct-contact mobilized thermal energy storage system",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134321",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134321",
+      "cited_by_count": 0,
+      "keywords": [
+        "thermal energy storage",
+        "direct contact heat exchanger",
+        "phase change materials",
+        "numerical simulation",
+        "experimental validation"
+      ],
+      "authors": [
+        "Li Zhang",
+        "Philip Eames",
+        "Ronald Muhumuza",
+        "Daniel Mahon",
+        "Miguel A. Pans",
+        "R.E. Critoph"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7252037526",
+      "title": "Experimental study of pressure-dependent bubble-base growth and microlayer formation in saturated pool boiling",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134288",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134288",
+      "cited_by_count": 0,
+      "keywords": [
+        "saturated pool boiling",
+        "pressure dependence",
+        "bubble dynamics",
+        "nucleate boiling",
+        "heat transfer enhancement"
+      ],
+      "authors": [
+        "Jonghwi Choi",
+        "Matteo Bucci",
+        "Hyungdae Kim"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7252132351",
+      "title": "Optimizing electromagnetic induction heating and de-icing of ultra-high performance concrete",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134346",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134346",
+      "cited_by_count": 0,
+      "keywords": [
+        "induction heating",
+        "de-icing",
+        "ultra-high performance concrete",
+        "concrete heating",
+        "ice melting",
+        "thermal energy storage"
+      ],
+      "authors": [
+        "Xinyu Ouyang",
+        "Sufen Dong",
+        "Yongwen Xiong",
+        "Zhen Li",
+        "Ga-Hyeon Eom",
+        "Sung‐Hwan Jang",
+        "Baoguo Han"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7252271656",
+      "title": "Condensate droplet dynamics and directional removal under synergistic regulation of surface structure and wettability on Laval nozzle-inspired surfaces",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134374",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134374",
+      "cited_by_count": 0,
+      "keywords": [
+        "wettability",
+        "surface structure",
+        "condensation",
+        "droplet sliding"
+      ],
+      "authors": [
+        "Guowei Xu",
+        "Jiajia Chen",
+        "Yuyao Zhu",
+        "Jiuhan Liu",
+        "Yao Li",
+        "Songyan Liu",
+        "Yucan Fu",
+        "Ning Qian",
+        "Chenwei Dai"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7251580433",
+      "title": "Three-dimensional instability of conducting fluid in a heated cylindrical container under a uniform vertical electric current",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111571",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111571",
+      "cited_by_count": 0,
+      "keywords": [
+        "three-dimensional instability",
+        "electrically conducting fluid",
+        "electrohydrodynamics",
+        "Rayleigh-Bénard convection",
+        "magnetohydrodynamics",
+        "onset of convection"
+      ],
+      "authors": [
+        "Jun Hu",
+        "Snehashish Sarkar",
+        "Baofang Song"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7251635584",
+      "title": "Inverse heat transfer problem for the thermal characterization of a layer of filamentous fungus",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111608",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111608",
+      "cited_by_count": 0,
+      "keywords": [
+        "inverse heat transfer problem",
+        "thermal characterization",
+        "filamentous fungi",
+        "bioheat transfer"
+      ],
+      "authors": [
+        "Luiz Ferreira",
+        "Thomas Pierre",
+        "Mayara G.C. Santos",
+        "Olivier Fudym",
+        "Leonardo Antonio Bermeo Varón",
+        "Helcio R. B. Orlande"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7251716449",
+      "title": "Three-dimensional multiphysics coupled analysis for large recession ablation of blunt bodies",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111534",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111534",
+      "cited_by_count": 0,
+      "keywords": [
+        "bluff body",
+        "multiphysics simulation",
+        "three-dimensional analysis",
+        "thermal protection",
+        "ablation modeling"
+      ],
+      "authors": [
+        "HaiLong Wu",
+        "Haitao Han",
+        "WenJun Liu",
+        "XueJun Zhang",
+        "Daiying Deng",
+        "Ketian Shi",
+        "PengHui Su",
+        "Xiaoguang Luo"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 14997,
+    "total": 15022,
     "journals": 277,
-    "last_update": "2026-12-14 13:42:53",
-    "reactor-thermal_count": 2577,
-    "heat-transfer_count": 4784,
+    "last_update": "2026-12-15 19:19:17",
+    "reactor-thermal_count": 2588,
+    "heat-transfer_count": 4798,
     "today": 2,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2815
+        "count": 2825
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1114
+        "count": 1115
       },
       {
         "name": "Annals of Nuclear Energy",
@@ -379248,7 +379902,7 @@
       },
       {
         "name": "International Journal of Thermal Sciences",
-        "count": 637
+        "count": 640
       },
       {
         "name": "Nuclear Engineering and Technology",
@@ -379256,23 +379910,23 @@
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 388
+        "count": 389
       },
       {
         "name": "Progress in Nuclear Energy",
-        "count": 306
+        "count": 309
       },
       {
         "name": "Nuclear Technology",
-        "count": 239
+        "count": 240
       },
       {
         "name": "Nuclear Science and Engineering",
-        "count": 203
+        "count": 206
       },
       {
         "name": "Journal of Nuclear Science and Technology",
-        "count": 117
+        "count": 118
       },
       {
         "name": "Experimental Thermal and Fluid Science",
@@ -379443,12 +380097,12 @@
         "count": 52
       },
       {
-        "name": "Small Business Economics",
-        "count": 49
+        "name": "International Journal of Advanced Nuclear Reactor Design and Technology",
+        "count": 50
       },
       {
-        "name": "International Journal of Advanced Nuclear Reactor Design and Technology",
-        "count": 48
+        "name": "Small Business Economics",
+        "count": 49
       },
       {
         "name": "Journal of Public Economics",
@@ -380345,10 +380999,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-15",
-        "count": 17
-      },
-      {
         "date": "2026-11-16",
         "count": 54
       },
@@ -380410,7 +381060,7 @@
       },
       {
         "date": "2026-12-01",
-        "count": 86
+        "count": 88
       },
       {
         "date": "2026-12-02",
@@ -380462,6 +381112,10 @@
       },
       {
         "date": "2026-12-14",
+        "count": 23
+      },
+      {
+        "date": "2026-12-15",
         "count": 2
       }
     ]
@@ -380680,5 +381334,5 @@
       }
     ]
   },
-  "export_time": "2026-12-14T13:42:53.427724"
+  "export_time": "2026-12-15T19:19:17.430536"
 }
