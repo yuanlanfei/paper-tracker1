@@ -380835,10 +380835,10 @@
   "stats": {
     "total": 15056,
     "journals": 277,
-    "last_update": "2026-12-16 11:37:56",
+    "last_update": "2026-12-17 05:32:58",
     "reactor-thermal_count": 2599,
     "heat-transfer_count": 4821,
-    "today": 1,
+    "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
@@ -381951,10 +381951,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-17",
-        "count": 38
-      },
-      {
         "date": "2026-11-18",
         "count": 25
       },
@@ -382069,6 +382065,10 @@
       {
         "date": "2026-12-16",
         "count": 1
+      },
+      {
+        "date": "2026-12-17",
+        "count": 0
       }
     ]
   },
@@ -382286,5 +382286,5 @@
       }
     ]
   },
-  "export_time": "2026-12-16T11:37:56.969727"
+  "export_time": "2026-12-17T05:32:58.572995"
 }
