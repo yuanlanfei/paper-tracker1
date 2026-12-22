@@ -385089,23 +385089,410 @@
         "Ye Zheng"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253339776",
+      "title": "Multi-position-constrained full-wave inverse design of a rotating capacitor for a 230 MeV superconducting synchrocyclotron",
+      "abstract": "The SSC230 superconducting synchrocyclotron under development at Lanzhou University for proton therapy has a 230 MeV design terminal energy and a first-harmonic RF system with a 1 ms modulation period. We present a multi-position-constrained inverse-design method that combines parametric computer-aided design with three-dimensional full-wave eigenmode calculations. Four core frequency nodes, the initial alignment angle, and geometric constraints are optimized together. A local-response model coordinates the blade profile, shorting-plane position, and rotor–stator gap, while direct control-angle recomputation and CST adaptive refinement assess numerical reliability. The final eight-blade geometry achieved a maximum node-frequency error of 0.088 MHz and a root-mean-square error of 0.062 MHz; all four nodes satisfied the beam-dynamics limits. The method provides a reusable route for multi-position full-wave design of rotating frequency-modulation resonators.",
+      "journal_name": "Journal of Nuclear Science and Technology",
+      "published_date": "2026-12-20",
+      "url": "https://doi.org/10.1080/00223131.2026.2780831",
+      "doi": "https://doi.org/10.1080/00223131.2026.2780831",
+      "cited_by_count": 0,
+      "keywords": [
+        "inverse design",
+        "frequency modulation",
+        "rotor-stator gap",
+        "proton therapy",
+        "beam dynamics"
+      ],
+      "authors": [
+        "Xin Huang",
+        "Wang YongQuan",
+        "Qijian Chen",
+        "Jinbiao Zhang",
+        "Long Gu",
+        "Xingkang Su",
+        "Guan Wang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253542241",
+      "title": "Decommissioning and regulatory release of the severance hospital medical cyclotron vault: survey unit specific derived concentration guideline levels based on reuse dose and final status survey",
+      "abstract": "This study evaluated the decommissioning and regulatory release of a hospital vault housing a non-self-shielded 18 MeV cyclotron. Following a previous characterization, concrete was removed from the left, right and front walls and the floor to a depth of 45 cm, whereas the ceiling was retained for structural and occupational safety. The vault was divided into two survey units according to decontamination history. Derived concentration guideline levels for a reuse dose criterion of 0.1 mSv y−1 were obtained using RESRAD-BUILD for nine receptor locations and three reuse scenarios. The guideline levels for 60Co and 152Eu were 0.081 and 0.176 Bq g−1 for the walls and floor and 0.403 and 0.870 Bq g−1 for the ceiling. In the final status survey of concrete cores from 20 locations, the sum of the upper confidence limits for the sum of fractions was 0.88, and the estimated reuse dose was 0.086 mSv y−1, of which the ceiling accounted for 26–34%. Applying separate guideline levels to each survey unit with a summation criterion demonstrated compliance for the partially decontaminated vault as a whole. The structurally feasible extent of removal and the number of samples for each survey unit should be established in advance.",
+      "journal_name": "Journal of Nuclear Science and Technology",
+      "published_date": "2026-12-20",
+      "url": "https://doi.org/10.1080/00223131.2026.2782861",
+      "doi": "https://doi.org/10.1080/00223131.2026.2782861",
+      "cited_by_count": 0,
+      "keywords": [
+        "decommissioning",
+        "medical cyclotron",
+        "concrete vaults",
+        "cobalt-60",
+        "europium-152",
+        "final status survey",
+        "concrete removal",
+        "decontamination"
+      ],
+      "authors": [
+        "Min Jun Kim",
+        "Seon Young Hwang",
+        "Jae Ryong Yoo",
+        "Kwang Pyo Kim"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253165367",
+      "title": "Shutdown dose rate experiments without a 14 MeV neutron source: a segmented mock-up at a compact neutron source",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104946",
+      "doi": "https://doi.org/10.1016/j.net.2026.104946",
+      "cited_by_count": 0,
+      "keywords": [
+        "shutdown dose rate",
+        "neutron source",
+        "14 MeV neutron source",
+        "compact neutron source",
+        "reactor shutdown",
+        "neutron dosimetry"
+      ],
+      "authors": [
+        "Pilsoo Lee",
+        "Dong Won LEE",
+        "Do Heon Kim",
+        "Jongchul LEE",
+        "Jeong Hoon PARK"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253655146",
+      "title": "Anisotropic TPMS field optimization for directional flow control in heat exchangers",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-20",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130005",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130005",
+      "cited_by_count": 0,
+      "keywords": [
+        "triply periodic minimal surfaces",
+        "heat exchangers",
+        "heat recovery",
+        "torsion"
+      ],
+      "authors": [
+        "Lingxin Cao",
+        "Xiaowei Duan",
+        "Xiangjun Wu",
+        "Xin Yan",
+        "Dechun Li",
+        "Lin Lu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7214048071",
+      "title": "Effects of ignition chamber geometric parameters on detonation initiation in a reverse ignition boosted detonation chamber",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134564",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134564",
+      "cited_by_count": 0,
+      "keywords": [
+        "detonation initiation",
+        "deflagration-to-detonation transition",
+        "flame acceleration",
+        "detonation propulsion"
+      ],
+      "authors": [
+        "Jingtao Xiao",
+        "Zhiwu Wang",
+        "Zixu Zhang",
+        "Xiaolong Zhao",
+        "Yaoyu Qin"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253215442",
+      "title": "Three-dimensional single-domain RANS–Brinkman modelling of coupled heat and mass transfer in a passive evaporative cooling tower",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134561",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134561",
+      "cited_by_count": 0,
+      "keywords": [
+        "coupled heat and mass transfer",
+        "three-dimensional flow",
+        "natural convection",
+        "evaporative cooling"
+      ],
+      "authors": [
+        "Mabrouka Abdellaoui",
+        "Naïma Fezzioui",
+        "Belkacem Draoui"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253290705",
+      "title": "Thermofluid characteristics of gas-pressurized dense-phase CO2 supply: Effects of injection mode and gas type",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134555",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134555",
+      "cited_by_count": 0,
+      "keywords": [
+        "dense phase CO2",
+        "injection mode",
+        "gas type",
+        "CO2 injection",
+        "supercritical carbon dioxide",
+        "CO2 sequestration"
+      ],
+      "authors": [
+        "Bin Qin",
+        "Tiancheng Yang",
+        "Jingran Zhao",
+        "Yufan He",
+        "Chengming Jin",
+        "Quan Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253430693",
+      "title": "A full-spectrum solar CCHP system integrated with spectral splitting and hydrogen storage: Design, analysis and multi-objective optimization",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134549",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134549",
+      "cited_by_count": 0,
+      "keywords": [
+        "concentrated solar power",
+        "spectral splitting",
+        "hydrogen storage",
+        "multi-objective optimization"
+      ],
+      "authors": [
+        "Yukai Zhai",
+        "ZhenYu Tian",
+        "Ruilin Wang",
+        "Jinbo Zhang",
+        "Jian Sun",
+        "Yafei Guo",
+        "Hongsheng Wang",
+        "Chuanwen Zhao",
+        "Hui Hong"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253491900",
+      "title": "The impact of atmospheric stabilities on wind turbine wakes",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134291",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134291",
+      "cited_by_count": 0,
+      "keywords": [
+        "atmospheric stability",
+        "wind turbine wakes",
+        "wake meandering",
+        "wind farm performance",
+        "atmospheric boundary layer"
+      ],
+      "authors": [
+        "Takanori Uchida"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253305479",
+      "title": "Transient thermal modeling of chilled and frozen meat delivery: Effects of packaging type and refrigerant placement",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-20",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134548",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134548",
+      "cited_by_count": 0,
+      "keywords": [
+        "chilled pork",
+        "frozen pork",
+        "modified atmosphere packaging",
+        "vacuum packaging",
+        "Icepack",
+        "dry ice",
+        "transient thermal model",
+        "lumped parameter model",
+        "ambient temperature effects",
+        "packaging design"
+      ],
+      "authors": [
+        "Sieun Lee",
+        "Jae Hwan Ahn",
+        "Dongchan Lee"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253330574",
+      "title": "A comprehensive review of compressed air energy storage focusing on technological advances, hybrid integrations, and engineering applications",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-20",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134465",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134465",
+      "cited_by_count": 0,
+      "keywords": [
+        "compressed air energy storage",
+        "hybrid energy storage",
+        "multi-energy coupling",
+        "organic Rankine cycle",
+        "combined heat and power",
+        "adiabatic compressed air energy storage",
+        "liquid air energy storage",
+        "steam injection",
+        "thermal energy storage",
+        "levelized cost of storage",
+        "levelized cost of electricity",
+        "off-design operation",
+        "renewable energy integration",
+        "capital costs"
+      ],
+      "authors": [
+        "Qingxing Shan",
+        "Xiandong Liu",
+        "T Ye",
+        "Yi Zhong",
+        "Yanghui Ye",
+        "Cong Dong"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253397562",
+      "title": "Heat transfer and flow performance of CO2-sCO2 heat exchanger with triply periodic minimal surfaces at low Reynolds number",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-20",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134474",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134474",
+      "cited_by_count": 0,
+      "keywords": [
+        "supercritical carbon dioxide",
+        "carbon dioxide",
+        "triply periodic minimal surfaces",
+        "compact heat exchangers",
+        "printed circuit heat exchanger",
+        "gyroid",
+        "primitive cell",
+        "laminar flow",
+        "Nusselt number correlation",
+        "friction factor",
+        "conjugate heat transfer",
+        "thermal energy storage",
+        "sCO2 power cycle",
+        "pressure drop",
+        "heat transfer enhancement"
+      ],
+      "authors": [
+        "Alexandre Guille",
+        "Sebastian Unger",
+        "Ricardo Chacartegui",
+        "Uwe Hampel"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253677551",
+      "title": "Biochar-enhanced phase change materials for thermal energy storage: Fundamentals, performance enhancement, techno-economic and environmental assessment-review",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-20",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134487",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134487",
+      "cited_by_count": 0,
+      "keywords": [
+        "biochar",
+        "phase change materials",
+        "thermal energy storage",
+        "latent heat storage",
+        "composite phase change materials",
+        "biomass-derived carbon",
+        "thermal conductivity enhancement",
+        "leakage resistance",
+        "shape stability",
+        "cycling durability",
+        "techno-economic analysis",
+        "life cycle assessment",
+        "circular economy",
+        "biomass valorization",
+        "agricultural residues",
+        "forestry waste",
+        "solar thermal energy storage",
+        "building energy storage"
+      ],
+      "authors": [
+        "Matthew Kong Sie Wei",
+        "Syed Awais Ali",
+        "A.S.M. Mannafi",
+        "Kamaruzzaman Sopian"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7204875484",
+      "title": "Long-wave infrared adaptive camouflage enabled by continuously programmable emissivity through localized phase transition",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-20",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111624",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111624",
+      "cited_by_count": 0,
+      "keywords": [
+        "adaptive camouflage",
+        "long-wave infrared",
+        "phase change materials",
+        "In3SbTe2",
+        "Fabry-Perot resonance",
+        "multilayer structures",
+        "impedance matching",
+        "energy dissipation",
+        "crystallization fraction"
+      ],
+      "authors": [
+        "Wen-wen Zhang",
+        "Qin Chen"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 15208,
+    "total": 15222,
     "journals": 277,
-    "last_update": "2026-12-21 05:08:40",
-    "reactor-thermal_count": 2650,
-    "heat-transfer_count": 4922,
+    "last_update": "2026-12-22 06:25:39",
+    "reactor-thermal_count": 2653,
+    "heat-transfer_count": 4933,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2906
+        "count": 2915
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1138
+        "count": 1139
       },
       {
         "name": "Annals of Nuclear Energy",
@@ -385113,11 +385500,11 @@
       },
       {
         "name": "International Journal of Thermal Sciences",
-        "count": 657
+        "count": 658
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 587
+        "count": 588
       },
       {
         "name": "Nuclear Engineering and Design",
@@ -385137,7 +385524,7 @@
       },
       {
         "name": "Journal of Nuclear Science and Technology",
-        "count": 120
+        "count": 122
       },
       {
         "name": "Experimental Thermal and Fluid Science",
@@ -386210,10 +386597,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-22",
-        "count": 16
-      },
-      {
         "date": "2026-11-23",
         "count": 19
       },
@@ -386247,7 +386630,7 @@
       },
       {
         "date": "2026-12-01",
-        "count": 107
+        "count": 108
       },
       {
         "date": "2026-12-02",
@@ -386323,10 +386706,14 @@
       },
       {
         "date": "2026-12-20",
-        "count": 0
+        "count": 8
       },
       {
         "date": "2026-12-21",
+        "count": 5
+      },
+      {
+        "date": "2026-12-22",
         "count": 0
       }
     ]
@@ -386545,5 +386932,5 @@
       }
     ]
   },
-  "export_time": "2026-12-21T05:08:40.999386"
+  "export_time": "2026-12-22T06:25:39.820578"
 }
