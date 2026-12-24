@@ -386808,43 +386808,638 @@
         "Qinglin Niu"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253975897",
+      "title": "Development of a coupled thermo-mechanical failure model for stainless steel cladding in fast reactor safety analysis",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115396",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115396",
+      "cited_by_count": 0,
+      "keywords": [
+        "stainless steel cladding",
+        "fuel cladding failure",
+        "thermal-mechanical interaction"
+      ],
+      "authors": [
+        "Yangli Chen",
+        "Xinhai zhao",
+        "Peng Chen",
+        "Chao Guo",
+        "Yong Ouyang",
+        "Yingwei Wu"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253943372",
+      "title": "Development and experimental assessment of the explosion-phase model in the three-dimensional fuel-coolant interaction code SEINA-3D",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115389",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115389",
+      "cited_by_count": 0,
+      "keywords": [
+        "steam explosion",
+        "fuel-coolant interaction",
+        "severe accidents",
+        "3D modeling"
+      ],
+      "authors": [
+        "Ruiyu Sun",
+        "Qianxi Xiao",
+        "Ronghua Chen",
+        "Kui Zhang",
+        "Wenxi Tian"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253972850",
+      "title": "A plate-corrected reduced-order model for rapid blast screening and pressure–impulse diagram generation of flat steel–concrete composite panels for safety-related nuclear structures",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115394",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115394",
+      "cited_by_count": 0,
+      "keywords": [
+        "blast loading",
+        "pressure-impulse diagrams",
+        "model reduction",
+        "AP1000",
+        "explicit dynamic analysis",
+        "residual correction",
+        "stud spacing"
+      ],
+      "authors": [
+        "任国鹏",
+        "Rong Pan",
+        "Feng Mei Sun",
+        "Guoliang Zhou"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7203463614",
+      "title": "A coupled neutronics–thermohydraulic–mechanical framework on deforming meshes within TRUST: Development and validation on the Godiva experiment",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113105",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113105",
+      "cited_by_count": 0,
+      "keywords": [
+        "deformable mesh",
+        "arbitrary Lagrangian-Eulerian method",
+        "pulsed reactor",
+        "multiphysics simulation",
+        "mass conservation",
+        "structural inertia",
+        "Newmark time integration"
+      ],
+      "authors": [
+        "Yannick Gorsse",
+        "Maria Adela Puscas",
+        "Antoine Gerschenfeld",
+        "Nathan J. Greiner"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7211970591",
+      "title": "Coupled scaling analysis of the passive residual heat removal system and primary loop based on DSS method",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113131",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113131",
+      "cited_by_count": 0,
+      "keywords": [
+        "passive decay heat removal",
+        "natural circulation",
+        "primary loop",
+        "steam generator",
+        "AP1000",
+        "RELAP5",
+        "flow resistance",
+        "similarity criteria",
+        "single-phase flow",
+        "nuclear reactor safety"
+      ],
+      "authors": [
+        "HongBo Li",
+        "冯伟才",
+        "WeiCai Feng",
+        "Mengsi Shen",
+        "Lei Yu",
+        "Jianli Hao",
+        "Pengcheng Zhao"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253955960",
+      "title": "Investigating elastic scattering sensitivity coefficients in Monte Carlo perturbation theory: Convergence, consistency, and accuracy",
+      "abstract": "Sensitivity coefficients calculated with Monte Carlo codes are widely used for nuclear data uncertainty quantification in the modeling and simulation of complex 3D reactor systems. This study systematically compares sensitivity coefficients and associated statistical uncertainties for the multiplication factor and fuel temperature reactivity across multiple Monte Carlo codes (SCALE/KENO, SCALE/Shift, MCNP, and Serpent) using simple models representing light-water reactors and advanced reactor concepts. For multiplication factor sensitivity coefficients, statistical uncertainties are generally acceptable, although scattering sensitivity coefficients show significantly larger statistical uncertainties than, for example, fission and capture reactions. Fuel temperature reactivity sensitivity coefficients show significantly larger statistical uncertainties compared to the corresponding multiplication factor sensitivity coefficients across all reactions. Elastic scattering sensitivity coefficients are the most problematic: All considered Monte Carlo codes fail to resolve energy-dependent coefficients, and they produce dramatically different energy group–collapsed values. The findings of this study show that new or enhanced methods are needed to improve Monte Carlo elastic scattering sensitivity calculations. Additionally, this study demonstrates the relevance of verifying sensitivity coefficients through direct perturbation calculations for individual nuclide reactions instead of only for total cross sections as commonly done.",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113143",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113143",
+      "cited_by_count": 0,
+      "keywords": [
+        "sensitivity coefficients",
+        "elastic scattering",
+        "nuclear data uncertainty",
+        "statistical uncertainty",
+        "multiplication factor",
+        "reactor physics codes",
+        "light water reactors",
+        "advanced nuclear reactors"
+      ],
+      "authors": [
+        "Friederike Bostelmann",
+        "Kürşat B. Bekar",
+        "Cihangir Çelik",
+        "Germina Ilas"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253986237",
+      "title": "First-principles study on the diffusion of tritium with different concentrations in FeO",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113158",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113158",
+      "cited_by_count": 0,
+      "keywords": [
+        "tritium diffusion",
+        "FeO",
+        "hydrogen concentration effects",
+        "high-temperature gas-cooled reactor",
+        "steam generator",
+        "heat transfer tubes",
+        "interstitial sites",
+        "minimum energy path",
+        "diffusion coefficient",
+        "tritium permeation barrier",
+        "iron oxide"
+      ],
+      "authors": [
+        "Lijing Huang",
+        "Wenyi Wang",
+        "Zhongyi Zou",
+        "Aixing Wang",
+        "Jianzhu Cao",
+        "Chuan Li"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253998434",
+      "title": "Parametric evaluation of power-cooling mismatch transients and load following for a molten chloride fast reactor based on publicly available information from TerraPower",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113138",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113138",
+      "cited_by_count": 0,
+      "keywords": [
+        "transient analysis",
+        "load following",
+        "parametric evaluation"
+      ],
+      "authors": [
+        "Emily V. Meilus",
+        "Caleb S. Brooks",
+        "Jamie B. Coble",
+        "Nicholas R. Brown"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253970328",
+      "title": "Assessment of tritium inventory in metallic piping systems of a PHWR nuclear power plant for decommissioning planning",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106773",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106773",
+      "cited_by_count": 0,
+      "keywords": [
+        "tritium inventory",
+        "pressurized heavy water reactor",
+        "nuclear power plant decommissioning",
+        "tritium release"
+      ],
+      "authors": [
+        "Daesik Yook",
+        "Jonghyun Kim",
+        "Yun Ji Lee",
+        "Minchul Song"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7253992020",
+      "title": "Modeling and simulation of ellipsoid packing dynamics for energy storage applications",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106763",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106763",
+      "cited_by_count": 0,
+      "keywords": [
+        "ellipsoidal particles",
+        "particle packing",
+        "thermal energy storage",
+        "packing ratio",
+        "discrete element method",
+        "contact modeling",
+        "pebble bed",
+        "volumetric energy density",
+        "void fraction"
+      ],
+      "authors": [
+        "Mahmoud Yaseen",
+        "Cory Stansbury",
+        "Richard F. Wright",
+        "Matthew Solmos",
+        "Joël Valentin",
+        "Emre Tatli",
+        "Elia Merzari"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254005665",
+      "title": "Deuteron production in proton-induced reactions on a wide range of targets at incident energies from 42 to 730 MeV",
+      "abstract": "We extend the intranuclear cascade model to describe continuous spectra of inclusive (p, dx) reactions for many targets and incident energies up to 730 MeV, where both knockout and p+N→π+d processes contribute significantly at forward angles. Building on our previous model, which reproduced (p, dx) spectra for 27Al below 400 MeV via knockout and direct/indirect pickup, this study extends the excitation-energy range of direct pickup to 120 MeV, introduces Coulomb and centrifugal barrier penetration of deuterons – essential for heavy targets – and incorporates the πd production process. Using data for targets from C to Bi at 42–392 MeV, parameters for the direct pickup and knockout processes were determined; the direct pickup probability, independent of target mass, vanished above 300 MeV. These parameters – including the energy-independent knockout probability – were held fixed and applied without adjustment to 670 MeV data, predicting the knockout peak, while the excess yield below it was used to constrain the target dependence of the πd process. The energy dependence of the πd process was instead fixed independently from an empirical formula for the p+N→π+d cross section on hydrogen targets. Applying the resulting πd parameters, again without adjustment, reproduced the knockout and πd contributions from 382 MeV – where πd emerges at forward angles despite falling within the pickup/knockout fitting energy range – up to 730 MeV. This indicates that the present framework provides a consistent description across a broad range of targets and incident energies.",
+      "journal_name": "Journal of Nuclear Science and Technology",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1080/00223131.2026.2773759",
+      "doi": "https://doi.org/10.1080/00223131.2026.2773759",
+      "cited_by_count": 0,
+      "keywords": [
+        "deuteron production",
+        "intranuclear cascade model",
+        "knockout reactions",
+        "centrifugal barrier",
+        "excitation energies",
+        "heavy targets",
+        "proton-nucleus collisions",
+        "deuteron-nucleus collisions"
+      ],
+      "authors": [
+        "Yusuke Uozumi",
+        "Daiki Nagata",
+        "Toshimasa Furuta",
+        "Yuji Yamaguchi",
+        "Masahiro Nakano"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254014141",
+      "title": "Systematic experimental evaluation of rhodium self-powered neutron detector for reactor power monitoring",
+      "abstract": "Reactor power monitoring with the use of in-core self-powered neutron detectors (SPNDs) is essential for efficient reactor operation and management. This study systematically evaluates the operational feasibility of a rhodium-103 ( 103 Rh) SPND equipped with a compensation wire across three distinct radiation environments comprising a pure γ-ray field at a 60 Co facility, a pure thermal neutron field at a neutron guide tube and a mixed neutron/γ-ray field at a research reactor. High-dose γ-ray irradiation tests up to 460 Gy.h -1 demonstrated stable and linear background responses, although the signal intensity and polarity varied with irradiation direction, yielding a maximum error current of approximately 20 pA at 172 Gy.h -1 . In pure neutron fields, the evaluated neutron sensitivity was approximately 9.6×10 -22 A / (cm -2 .s -1 ), which is consistent with reference values. Finally, mixed field experiments confirmed that the Rh SPND reliably monitors stable reactor power levels and transitions. Notably, while extrapolation from open-air experiments predicted background currents of hundreds to thousands of pA, the actual background in the mixed field (10 3 to 10 4 Gy.h -1 ) was remarkably small at 0.15 pA or less. This result experimentally demonstrates that γ-ray local isotropy and secondary electron equilibrium are readily achieved under realistic reactor conditions, both of which are essential prerequisites for effective background compensation by using the compensation wire.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104947",
+      "doi": "https://doi.org/10.1016/j.net.2026.104947",
+      "cited_by_count": 0,
+      "keywords": [
+        "self-powered neutron detectors",
+        "rhodium-103",
+        "reactor power monitoring",
+        "gamma-ray background",
+        "neutron sensitivity",
+        "mixed neutron-gamma fields",
+        "research reactor"
+      ],
+      "authors": [
+        "Tetsushi Azuma",
+        "Kenichi Watanabe",
+        "Makoto Sasano",
+        "Ryuki Tanaka",
+        "M. Hayashi",
+        "Ryo Okumura",
+        "Cheol Ho Pyeon"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7163880179",
+      "title": "Effects of mineral heterogeneity and water occurrence on the microscopic mechanisms of CO2-driven oil displacement in nanopores: A molecular dynamics simulation study",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130065",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130065",
+      "cited_by_count": 0,
+      "keywords": [
+        "CO2 flooding",
+        "nanopores",
+        "mineralogical heterogeneity",
+        "water film",
+        "competitive adsorption",
+        "heavy fuel oil",
+        "quartz",
+        "calcite",
+        "montmorillonite",
+        "slit pore model",
+        "interfacial confinement"
+      ],
+      "authors": [
+        "Yuhang Ren",
+        "Yangbin Zhu",
+        "Zhengbin Wu",
+        "Kun Shu",
+        "Shu Yan Jiang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7168181619",
+      "title": "A partitioned interface-tracking method for close-contact melting of unconstrained saturated solids",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130026",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130026",
+      "cited_by_count": 0,
+      "keywords": [
+        "close-contact melting",
+        "melting",
+        "partitioned coupling",
+        "thermo-mechanical coupling",
+        "rigid body motion",
+        "finned tubes",
+        "melt fraction"
+      ],
+      "authors": [
+        "Victor Van Riet",
+        "Wim Beyne",
+        "Joris Degroote"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253955775",
+      "title": "Influence of coalescence dynamics on dropwise condensation heat transfer: experimental investigation and numerical simulation",
+      "abstract": "Dropwise condensation (DWC) can enhance heat transfer coefficients by up to one order of magnitude compared to filmwise condensation. Despite its relevance, accurate modelling remains challenging due to the multiscale nature of the process. Individual-based models (IBMs) offer high accuracy by tracking each droplet's full lifecycle; however, they are computationally demanding and require some simplifying assumptions. A widely adopted hypothesis is instantaneous coalescence of droplets, but experimental evidence indicates that droplet merging can last several milliseconds and neglecting this finite duration may underpredict heat transfer performance. In the present study, high-speed visualizations of coalescence during DWC on surfaces of different wettability are analyzed and used to extend a previously developed IBM framework with a finite-time (dynamic) coalescence model, in which the newly formed droplet retracts from an enlarged footprint toward its equilibrium contact angle. The neighbor-search routine is improved, raising the computational efficiency up to 77× over the previous IBM with instantaneous coalescence and making the simulation of millions of droplets affordable. It is found that dynamic coalescence renews the condensing surface faster and repopulates it with small drops, increasing the average heat flux by up to 30% at high nucleation site density ( N s = 10 12 m −2 ) as compared to the instantaneous assumption. The IBM is validated against saturated steam DWC data on hybrid silica-based sol-gel coatings with varying equilibrium contact angles ( θ e = 61° 96°), reproducing the measured heat flux within about 6% on average and capturing the time evolution of the droplet population more accurately than the instantaneous model.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130035",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130035",
+      "cited_by_count": 0,
+      "keywords": [
+        "dropwise condensation",
+        "droplet coalescence",
+        "agent-based modeling",
+        "heat transfer enhancement",
+        "wettability",
+        "contact angle",
+        "nucleation site density",
+        "sol-gel coatings",
+        "high-speed imaging",
+        "neighbor search",
+        "computational efficiency"
+      ],
+      "authors": [
+        "Luca Fusina",
+        "Marco Tancon",
+        "Stefano Bortolin",
+        "Davide Del Col"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253977547",
+      "title": "Multi-loop coordinated thermal management system for fuel cell trucks with staged heat-source transition",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134503",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134503",
+      "cited_by_count": 0,
+      "keywords": [
+        "fuel cell trucks",
+        "thermal control system",
+        "fuel cell stack cooling"
+      ],
+      "authors": [
+        "Liyun Fan",
+        "Meng Qin",
+        "Wensheng Zhao",
+        "Kui Xu",
+        "Chen Chen",
+        "Jinwei Sun",
+        "Gan Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7161623328",
+      "title": "Pickering-stabilized oil-in-oil emulsions with enhanced cold-storage capability",
+      "abstract": "The increasing demand for refrigeration, air conditioning, and cold-chain logistics has stimulated the development of phase-change emulsions (PCEs) as flowable latent heat storage media. However, most reported PCEs employ water as the continuous phase, which may restrict their operation under sub-zero conditions because freezing can compromise fluidity and emulsion stability. In this study, anhydrous Pickering PCEs composed of PEG400, D -limonene, and surface-modified silica nanoparticles were formulated, and the influence of PEG400 volume fraction (0.007–0.744) on their thermal, microstructural, and rheological properties was systematically investigated. Increasing PEG400 content generally increased the Sauter mean droplet diameter before phase inversion and promoted droplet crowding and denser crystalline structures. Formulations containing approximately 20 wt% PEG400 or more exhibited comparatively consistent PEG400-normalized transition enthalpies, whereas lower concentrations showed larger shifts in phase-transition temperatures and reduced normalized enthalpies. Microstructural and rheological evidence located phase inversion between PEG400 volume fractions of 0.524 and 0.744. Increasing PEG400 content also enhanced the magnitude and duration of the temperature-buffering response during controlled cooling and heating, although the GLTS parameter represents comparative temperature–time behaviour rather than directly measured stored energy. Overall, the results establish composition–structure–property relationships for designing flowable, non-aqueous latent heat storage media. Such formulations could support temperature buffering in refrigeration and cold-chain systems operating near or below 0 °C, although extended cycling and dynamic-flow assessments are required before application-scale implementation.",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134531",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134531",
+      "cited_by_count": 0,
+      "keywords": [
+        "cold energy storage",
+        "oil-in-oil emulsions",
+        "Pickering stabilization",
+        "surface-modified silica nanoparticles",
+        "polyethylene glycol 400",
+        "D-limonene",
+        "phase inversion",
+        "Sauter mean diameter",
+        "crystal microstructure",
+        "rheological properties",
+        "thermal stability",
+        "energy storage capacity"
+      ],
+      "authors": [
+        "Adrián Tenorio‐Alfonso",
+        "P. Partal",
+        "Antonio F. Guerrero",
+        "F.J. Navarro"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253954478",
+      "title": "Fabrication and filler-loading optimization of a novel high-thermal-conductivity epoxy adhesive incorporating diamond and copper fillers",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134340",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134340",
+      "cited_by_count": 0,
+      "keywords": [
+        "filler surface modification",
+        "silanization",
+        "interfacial thermal resistance",
+        "thermal interface materials",
+        "electronics cooling",
+        "finite element thermal analysis",
+        "rheology"
+      ],
+      "authors": [
+        "Yuqi Wang",
+        "Qiyuan Chen",
+        "Yuanmao Lai",
+        "Weisen Chen",
+        "Sifan Chen",
+        "Jiangtao Huang",
+        "Liyu Lin",
+        "Junrong Zeng",
+        "Peigang Han",
+        "Bin He"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253955955",
+      "title": "Carbon dioxide-based hybrid refrigeration–power cycle for low-temperature waste heat utilization in data centers",
+      "abstract": "The rapid growth of artificial intelligence (AI) and high-performance computing (HPC) data centers has increased the demand for cooling and created large amounts of low-temperature waste heat (50–80 °C), which conventional power-generation technologies, such as organic Rankine cycles (ORCs), cannot efficiently utilize. This study proposes a CO₂-based hybrid refrigeration–power cycle (CHRP) that integrates refrigeration, energy storage, and power generation into a single thermodynamic system. Unlike conventional waste heat recovery systems that primarily focus on power generation or heat utilization, the CHRP stores compressed CO₂ as liquid CO₂, CO₂ hydrate, or supercritical CO₂ and subsequently uses stored condensation heat and low-temperature waste heat to generate electricity through expansion. A thermodynamic simulation model was developed for a 50 MW-class liquid-cooled AI/HPC data center, and its energy, environmental, and economic performance was evaluated under varying ambient temperatures. At a waste heat temperature of 70 °C, the estimated practical exergy efficiency of the CHRP was 26–30%, compared with 4–5% for a conventional ORC. The CHRP can also supply surplus electricity to the grid at ambient temperatures below 30 °C. Even at 35 °C, it covers approximately 67% of the data center's cooling power demand. The estimated capital cost payback period is approximately 5–6 years under typical global ambient temperature conditions. These results demonstrate that the CHRP can simultaneously recover low-temperature waste heat, reduce cooling-related electricity demand, and provide energy storage and power generation, offering a promising approach to improving the energy efficiency and renewable energy integration of large-scale AI/HPC data centers.",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134512",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134512",
+      "cited_by_count": 0,
+      "keywords": [
+        "carbon dioxide",
+        "low-grade heat recovery",
+        "data center cooling",
+        "supercritical carbon dioxide",
+        "CO2 hydrate",
+        "exergy efficiency",
+        "ambient temperature effects",
+        "payback period",
+        "renewable energy integration"
+      ],
+      "authors": [
+        "Shin’ya OBARA"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253992502",
+      "title": "A piezoelectric cryogenic heat switch with zero-power hold in the conducting state",
+      "abstract": "This paper presents the development and experimental characterisation of a piezoelectric cryogenic heat switch based on mechanical contact. The switch is designed for applications requiring dynamic thermal control in the temperature range of 60–180 K, where low parasitic heat loads, compactness, and long-term stability are important. The proposed design passively maintains thermal contact using a disc-spring preload, while the piezoelectric actuator is energised electrically only to transition the switch to the non-conducting state. A multilayer piezoelectric actuator is used to separate the thermal interface, enabling reversible transitions between conducting and non-conducting configurations. The performance of the switch was evaluated using a guarded-heater method. The measured thermal contact conductance in the conducting state reaches approximately 1.01 × 1 0 4 W m − 2 K − 1 at 60 K, while the non-conducting-state conductance is approximately 7.95 × 1 0 1 W m − 2 K − 1 , yielding a switching ratio of approximately 127 at 60 K. Measurements under controlled contact force revealed a non-monotonic temperature dependence, with conductance initially decreasing before increasing above approximately 100 K. The fitted force exponent increased from approximately 0.58 at 60 K to 0.86 at 180 K, indicating temperature-dependent sensitivity to contact force. In addition to its thermal performance, the switch offers a compact mechanical implementation with straightforward electrical actuation and requires no continuous actuator power in the conducting state. Comparison with a previously developed gas-gap heat switch from our research group shows substantially higher conducting-state conductance and a larger switching ratio, although with higher non-conducting-state conductance. These results demonstrate the potential of the proposed architecture as a cryogenic thermal-management component for systems requiring high conducting-state thermal conductance, electrical actuation, and no continuous actuator power in the conducting state.",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134499",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134499",
+      "cited_by_count": 0,
+      "keywords": [
+        "cryogenic thermal management",
+        "thermal contact conductance",
+        "piezoelectric stack",
+        "mechanical contact",
+        "switching ratio",
+        "gas-gap heat switch"
+      ],
+      "authors": [
+        "S. Khute",
+        "Srinivas Vanapalli"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7211889978",
+      "title": "Unsteadiness and acoustic characteristics of a planar vacuum ejector across the unstarted-to-started transition",
+      "abstract": "",
+      "journal_name": "Experimental Thermal and Fluid Science",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.expthermflusci.2026.111884",
+      "doi": "https://doi.org/10.1016/j.expthermflusci.2026.111884",
+      "cited_by_count": 0,
+      "keywords": [
+        "screech",
+        "Mach reflection",
+        "specular reflection",
+        "nozzle pressure ratio",
+        "shock dynamics"
+      ],
+      "authors": [
+        "U. S. Midhun",
+        "Martin Raju",
+        "D. Dilip",
+        "Aravind Vaidyanathan"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7253966389",
+      "title": "Nonlocal dual-phase-lag thermomechanical response of skin tissue under continuous laser irradiation: A semi-analytical solution with consistent initial and adiabatic boundary conditions",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-22",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111626",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111626",
+      "cited_by_count": 0,
+      "keywords": [
+        "skin",
+        "laser irradiation",
+        "thermomechanical behavior",
+        "semi-analytical solution",
+        "adiabatic boundary conditions",
+        "initial conditions",
+        "bioheat transfer"
+      ],
+      "authors": [
+        "Ahmed Elsayed Abouelregal",
+        "Ömer Civalek",
+        "Kareem Alanazi"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 15270,
+    "total": 15292,
     "journals": 277,
-    "last_update": "2026-12-23 05:44:30",
-    "reactor-thermal_count": 2671,
-    "heat-transfer_count": 4963,
+    "last_update": "2026-12-24 05:47:44",
+    "reactor-thermal_count": 2683,
+    "heat-transfer_count": 4973,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2935
+        "count": 2940
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1145
+        "count": 1148
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 728
+        "count": 733
       },
       {
         "name": "International Journal of Thermal Sciences",
-        "count": 661
+        "count": 662
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 593
+        "count": 594
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 392
+        "count": 395
       },
       {
         "name": "Progress in Nuclear Energy",
-        "count": 318
+        "count": 320
       },
       {
         "name": "Nuclear Technology",
@@ -386856,11 +387451,11 @@
       },
       {
         "name": "Journal of Nuclear Science and Technology",
-        "count": 124
+        "count": 125
       },
       {
         "name": "Experimental Thermal and Fluid Science",
-        "count": 110
+        "count": 111
       },
       {
         "name": "Science",
@@ -387929,10 +388524,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-24",
-        "count": 24
-      },
-      {
         "date": "2026-11-25",
         "count": 31
       },
@@ -387958,7 +388549,7 @@
       },
       {
         "date": "2026-12-01",
-        "count": 113
+        "count": 114
       },
       {
         "date": "2026-12-02",
@@ -388038,14 +388629,18 @@
       },
       {
         "date": "2026-12-21",
-        "count": 43
+        "count": 44
       },
       {
         "date": "2026-12-22",
-        "count": 3
+        "count": 21
       },
       {
         "date": "2026-12-23",
+        "count": 2
+      },
+      {
+        "date": "2026-12-24",
         "count": 0
       }
     ]
@@ -388264,5 +388859,5 @@
       }
     ]
   },
-  "export_time": "2026-12-23T05:44:30.849269"
+  "export_time": "2026-12-24T05:47:44.020031"
 }
