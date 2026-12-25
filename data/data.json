@@ -387403,39 +387403,1073 @@
         "Kareem Alanazi"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254203163",
+      "title": "PAR-induced ignition and the associated gas mixing and combustion behavior in severe accidents",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115392",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115392",
+      "cited_by_count": 0,
+      "keywords": [
+        "passive autocatalytic recombiners",
+        "hydrogen release",
+        "gas mixing",
+        "combustion",
+        "severe accidents",
+        "catalyst temperature"
+      ],
+      "authors": [
+        "Zhe Liang",
+        "Lee Gardner",
+        "Tony Clouthier"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7163572110",
+      "title": "Toward local hydrodynamic simulations of corium–concrete interaction with the VOF–PLIC method",
+      "abstract": "This work presents an Eulerian multiphase CFD approach implemented in the CIMAC package and applied to the simulation of a simplified corium-pool system. The model considers a two-dimensional isothermal configuration in which gas bubbles and metal drops are dispersed in a molten oxide phase, intended to represent the early hydrodynamic stage of a corium–concrete interaction. The numerical framework is based on a three-phase VOF–PLIC. Capillary forces are computed using a density-scaled Continuum Surface Force model extended to three phases, while interface normals and curvatures are evaluated with second-order accuracy using a height-function method. A dedicated color-function monotonicity treatment is also introduced to limit numerical artifacts. The method is verified on three benchmark problems addressing interface advection, hydrodynamic coupling, and three-phase capillary equilibrium. They show satisfactory interface reconstruction and convergence. The influence of the initial metal distribution and volume fraction is investigated over twelve configurations. Bubbles and drops are tracked through interfacial ratios, object counts, and phase-averaged velocities, from which the transient regimes are identified. Within the tested two-dimensional and isothermal configurations, the selected transition-time observables show limited sensitivity to the initial metal location after the early transient. The calculations are interpreted as a feasibility and sensitivity study using MCCI-relevant properties, rather than as a validation or direct representation of real experiments. Finally, the limitations of the present work are discussed, along with the extensions required to handle non-isothermal, reactive, and ablation-coupled simulations. All these extensions involve coupling the current framework to heat transfer, chemical kinetics, and the moving boundaries induced by ablation.",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113125",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113125",
+      "cited_by_count": 0,
+      "keywords": [
+        "molten corium-concrete interaction",
+        "three-phase flow",
+        "volume of fluid method",
+        "piecewise linear interface calculation",
+        "continuum surface force model",
+        "capillary forces",
+        "Rayleigh-Taylor instability",
+        "transient regime",
+        "metal volume fraction",
+        "nuclear reactor safety"
+      ],
+      "authors": [
+        "S. Semenov",
+        "Mohamed Laaziri",
+        "Rémi Chauvin",
+        "Mickaël Antoni",
+        "Mickaël Antoni"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254157418",
+      "title": "Radial basis function reconstruction of gamma radiation fields from limited samples: relocating versus adding measurement points and the role of shielding",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113177",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113177",
+      "cited_by_count": 0,
+      "keywords": [
+        "local refinement",
+        "radial basis function interpolation",
+        "nuclear decommissioning",
+        "Geant4 simulation"
+      ],
+      "authors": [
+        "Jian Huang",
+        "Jinjia Cao",
+        "Yadong Zhang",
+        "Yanjun Wang",
+        "Muhammad Asif Iqbal"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254169906",
+      "title": "Machine learning-based early warning system for PRHRS failure prediction during SBO: Random forest approach with uncertainty quantification",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113164",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113164",
+      "cited_by_count": 0,
+      "keywords": [
+        "station blackout",
+        "passive residual heat removal system",
+        "integral pressurized water reactor",
+        "early warning systems",
+        "failure prediction",
+        "random forest",
+        "uncertainty quantification",
+        "RELAP5 simulation",
+        "class imbalance",
+        "SMOTE",
+        "false positive rate"
+      ],
+      "authors": [
+        "Shamsuddeen Lawal",
+        "Chenyang Wang",
+        "Minjun Peng",
+        "Ali Hosin naseri",
+        "Joseph Daniel"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254217090",
+      "title": "Experimental and numerical investigation of pressure pulsations and hydraulic loads in a horizontal reactor coolant pump under non-uniform inflow",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113155",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113155",
+      "cited_by_count": 0,
+      "keywords": [
+        "reactor coolant pump",
+        "pressure oscillations",
+        "non-uniform inflow",
+        "hydraulic loading rate",
+        "blade passing frequency",
+        "volute",
+        "diffuser",
+        "pump head",
+        "transient simulation"
+      ],
+      "authors": [
+        "Xiaohang Chen",
+        "Wensheng Ma",
+        "Xingfa Liu",
+        "Danrong Song",
+        "Rui Xu",
+        "Junlian Yin",
+        "Dezhong Wang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254176960",
+      "title": "Special Issue in Honor of Professor Barry D. Ganapol: Contributions to Particle Transport Theory, Methods, Benchmarking, and Applications",
+      "abstract": "",
+      "journal_name": "Nuclear Science and Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1080/00295639.2026.2782440",
+      "doi": "https://doi.org/10.1080/00295639.2026.2782440",
+      "cited_by_count": 0,
+      "keywords": [
+        "neutron transport",
+        "benchmarking",
+        "transport methods"
+      ],
+      "authors": [
+        "Alireza Haghighat",
+        "Farzad Rahnema"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254196093",
+      "title": "Cooperative Path Planning for Gantry-Mounted Dual-Arm Robots in Radioactive Environments Based on RRT*-RL",
+      "abstract": "",
+      "journal_name": "Nuclear Technology",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1080/00295450.2026.2778195",
+      "doi": "https://doi.org/10.1080/00295450.2026.2778195",
+      "cited_by_count": 0,
+      "keywords": [
+        "cooperative path planning",
+        "dual-arm robot",
+        "radioactive environments",
+        "RRT*",
+        "reinforcement learning",
+        "multi-robot coordination",
+        "nuclear decommissioning"
+      ],
+      "authors": [
+        "Chenyu Fan",
+        "Ruili Du",
+        "Qiang Gu",
+        "Wanyi Tian",
+        "Junwen Yin",
+        "Chao Jiang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254207108",
+      "title": "Depth-Dependent 222 Rn Activity in Underground Water and Associated Radiological Health Risk: A Case Study from Northern Iraq",
+      "abstract": "",
+      "journal_name": "Nuclear Technology",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1080/00295450.2026.2782348",
+      "doi": "https://doi.org/10.1080/00295450.2026.2782348",
+      "cited_by_count": 0,
+      "keywords": [
+        "radon-222",
+        "groundwater",
+        "groundwater radon",
+        "radiological health risk",
+        "drinking water contamination",
+        "northern Iraq"
+      ],
+      "authors": [
+        "Akam A. Hama",
+        "Ramiar A. Ismail",
+        "Hiwa Mohammad Qadr"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254142696",
+      "title": "Application of extra-long spatial TDR as a level meter: waveform processing methods and a laboratory validation",
+      "abstract": "For demonstrating tunnel sealing using sand-bentonite blocks, the spatial time domain reflectometry (TDR) method is being considered as the level meter to determine the groundwater level during the tunnel flooding phase in the arch-shaped gaps between the blocks and tunnel wall. Two intermediate-scale arch-shaped gaps were simulated using vinyl tubing. Inside each tubing, a 4.56 m-long parallel wire cable was installed as the TDR electrode. Water was injected in steps from the bottom of the tubing, and TDR waveforms were obtained. To identify the air-water interface along the electrode, three waveform processing methods: 1) second-derivative, 2) bounded mean oscillation (BMO) and 3) Akaike information criterion (AIC) were evaluated. The results showed that the average error between the groundwater level derived from the TDR measurement and the visual observation was about ±2.5 cm for the AIC method and ±2.5 cm for the other two, respectively. An additional experiment where cement paste was injected showed similar results. These experiments demonstrated the effectiveness of the spatial TDR method as a level meter. The flexible extra-long electrodes allow the monitoring targets to have a more complex shape than when using conventional electrodes such as metal rods. Thus, the method holds great potential for level monitoring applications across a wide range of engineering fields.",
+      "journal_name": "Journal of Nuclear Science and Technology",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1080/00223131.2026.2773754",
+      "doi": "https://doi.org/10.1080/00223131.2026.2773754",
+      "cited_by_count": 0,
+      "keywords": [
+        "groundwater level measurement",
+        "level meter",
+        "tunnel flooding",
+        "tunnel sealing",
+        "waveform processing",
+        "second derivative method",
+        "bounded mean oscillation",
+        "Akaike information criterion",
+        "level monitoring"
+      ],
+      "authors": [
+        "Hirokazu Fujii",
+        "Toshihiro Sakaki",
+        "Maso Uyama",
+        "Hisayuki Watanabe",
+        "Sumio Niunoya"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254163713",
+      "title": "Reactor size and host system eligibility in regional small modular reactor screening for Greece after lignite",
+      "abstract": "Greece is retiring lignite capacity and deepening island interconnections, which reopens the question of where a planning authority might consider small modular reactors. This study screens five Greek regions across three reference tiers of about 300, 30 and 5 MWe through a two-stage framework. Stage 1 applies rule-based exclusions for protected areas, archaeological constraints, tsunami exposure, fault proximity, exposed population, heat sink adequacy and host system absorption. Stage 2 applies a weighted sum over seismic hazard, population, heat sink, grid readiness and strategic transition, tested with Dirichlet sampling, PROMETHEE II, equal weights, monotone rescaling and seismic recoding. Eastern Macedonia and Thrace leads at every tier, scoring 4.23, 4.36 and 4.49 with a first-rank probability of one, ahead of Central Macedonia and Western Macedonia. The ranking is not size-neutral, because Stage 1 eligibility shifts with reactor size while the Stage 2 order holds, so island cases enter only as the unit contracts. First place survives every seismic map but not an equal weighting, which brings Western Macedonia level at 3.8, 4.0 and 4.2. This is a regional screening exercise and not a site-specific assessment, so reactor size should be treated as an upstream planning variable.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104950",
+      "doi": "https://doi.org/10.1016/j.net.2026.104950",
+      "cited_by_count": 0,
+      "keywords": [
+        "small modular reactors",
+        "reactor size",
+        "Greece",
+        "seismic hazard",
+        "PROMETHEE II",
+        "regional energy planning"
+      ],
+      "authors": [
+        "Ioanna Ananiadou",
+        "Demetrios Papacostas"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254163844",
+      "title": "Development of HPGe-based wound monitoring system with contamination depth estimation",
+      "abstract": "Among the various pathways of internal contamination, wound contamination presents substantial challenges for accurate internal dose assessment. This is primarily attributable to uncertainties in estimating radionuclide activity associated with contamination depth. This study aims to develop a high-purity germanium (HPGe)-based measurement system and a depth-estimation algorithm for wound contamination assessment. Contamination depths (0–16 mm) were simulated using a tissue-equivalent phantom developed by the ASNR (French Authority for Nuclear Safety and Radiation Protection) to establish depth-dependent counting efficiencies. A regression model (R 2 > 0.99) was derived to estimate contamination depth from the net peak area ratio (81 keV/356 keV) of Ba-133, which reflects the differential attenuation of the two energies in the phantom. A 10-min measurement time was selected considering practical applicability and detection sensitivity, with a minimum detectable activity (MDA) of 29.5 Bq for Am-241. The methodology was tested through the European Radiation Dosimetry Group intercomparison program using blind samples. The system correctly estimated the unknown contamination depth (10 mm), and the activity results satisfied the ISO 28218 and ISO 13528 criteria. The depth estimation is currently limited to multi-gamma emitters. The HPGe-based system can reduce uncertainties associated with contamination depths and support domestic emergency medical response.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104954",
+      "doi": "https://doi.org/10.1016/j.net.2026.104954",
+      "cited_by_count": 0,
+      "keywords": [
+        "wound contamination",
+        "HPGe gamma spectrometry",
+        "internal contamination",
+        "internal dosimetry",
+        "tissue-equivalent phantom",
+        "Ba-133",
+        "americium-241",
+        "regression models",
+        "minimum detectable activity",
+        "emergency medical response",
+        "ISO 13528"
+      ],
+      "authors": [
+        "Kihoon Kim",
+        "Minsub Kim",
+        "HyungWoo Nam",
+        "Minsu Cho",
+        "Min Seok Park"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254164827",
+      "title": "Binder screening and secondary activation synergistically enhance the radon adsorption of bamboo activated carbon granules",
+      "abstract": ": To develop high-performance granular radon (Rn) adsorbents from powdered bamboo activated carbon, four cylindrical carbon granules were prepared using attapulgite, bentonite, phenolic resin, and calcium lignosulfonate as binders. N 2 carbonization followed by CO 2 activation tailored pore structure. Mechanical strength, Rn adsorption coefficient (K, L/g), microstructure, and surface chemistry were characterized. Organic-binder granules (calcium lignosulfonate, phenolic resin) showed superior tensile strength, drop strength, and attrition resistance to inorganic-binder ones (attapulgite, bentonite). After N 2 carbonization, inorganic-binder granules had higher K than organic-binder granules; subsequent CO 2 activation enhanced adsorption of organic-binder granules. After CO 2 activation, BC-based granules showed K order: phenolic resin > bentonite > calcium lignosulfonate > attapulgite. Granules with 5 wt% phenolic resin via the BC route (800 °C carbonization + 1 h CO 2 activation) and BCK route (KOH pre-activation + granulation + 800 °C carbonization + 1 h secondary CO 2 activation), denoted P5-BC-800-1 and P5-BCK-800-1, reached 5.59±0.06 and 8.12 ± 0.13 L/g, with tensile strengths (1.115 and 1.126 MPa); after five adsorption–desorption cycles (regeneration at 120 °C for 5 h under N 2 ), they retained 89.36 % and 90.27 % of initial K, respectively. These granules suit practical Rn-removal systems; the granulation-pore-regulation strategy guides shaping optimization of other biomass-carbon Rn adsorbents.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104953",
+      "doi": "https://doi.org/10.1016/j.net.2026.104953",
+      "cited_by_count": 0,
+      "keywords": [
+        "radon adsorption",
+        "bamboo activated carbon",
+        "phenolic resin binder",
+        "calcium lignosulfonate",
+        "attapulgite",
+        "bentonite",
+        "CO2 activation",
+        "adsorption coefficient",
+        "adsorbent regeneration",
+        "tensile strength",
+        "attrition resistance",
+        "pore structure",
+        "biomass-derived carbon"
+      ],
+      "authors": [
+        "Huali Zuo",
+        "Yongjun Ye",
+        "Xin Wen",
+        "Boshen Liang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7204079736",
+      "title": "High-speed temperature-sensitive paint thermography for phase change studies: Droplet impact and pool boiling of a dielectric fluid",
+      "abstract": "Accurate, time-resolved temperature measurement at the near wall remains a pivotal challenge in understanding phase-change heat transfer. This study develops a high-speed high resolution temperature-sensitive paints (TSP) thermography platform for localized surface temperature measurement for phase-change studies. The platform integrates a transparent ITO/sapphire heater with a TSP coating, and a thin gold film that prevents signal contamination from bubbles. The method achieves 4000 Hz with an image sampling of 15.5 µm/pixel and an effective spatial resolution of approximately 45 μm, enabling transient local temperature and heat flux variations to be resolved during rapid phase-change processes. The platform is validated using Novec 649, a dielectric fluid of increasing importance for immersion cooling, whose small bubble diameter, high nucleation frequency, and weak thermal signatures make detailed surface temperature measurements particularly challenging. For droplet impact, TSP resolves early-stage cooling, contact-line temperature gradients, and the onset of boiling-induced heat transfer under higher heat-flux conditions. For pool boiling, TSP resolves weak (~0.5 ℃) but repeatable temperature oscillations, distinguishes evaporation-induced cooling from rewetting-induced cooling, and reveals an 87% local heat flux increase during bubble coalescence: direct thermal evidence of coalescence-enhanced heat transfer. These high-resolution, spatially and temporally resolved thermal measurements demonstrate that high-speed TSP thermography is a powerful tool for investigating fast, weak, and localized thermal events in phase-change systems.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129942",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129942",
+      "cited_by_count": 0,
+      "keywords": [
+        "phase change heat transfer",
+        "droplet impact",
+        "pool boiling",
+        "Novec 649",
+        "dielectric fluid",
+        "immersion cooling",
+        "high-speed temperature measurement",
+        "bubble coalescence",
+        "rewetting",
+        "nucleate boiling"
+      ],
+      "authors": [
+        "Zhongqi Liu",
+        "Yan Yan",
+        "Wenxuan Pu",
+        "Xiaolong Ma",
+        "Dongsheng Wen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7212126399",
+      "title": "Macroscale vortex impingement at a porous-fluid interface induces local heat-transfer enhancement",
+      "abstract": "Externally generated wakes can impinge on porous layers in practical heat-transfer applications, but the downstream extent of their additional thermal transport remains insufficiently understood. Two-dimensional pore-resolved simulations are used to examine a square-bluff-body wake entering an in-line array of heated square obstacles at Reynolds numbers Re = 500–4000, Prandtl numbers Pr = 0.7 and 7.0 , and porosities ϕ = 0.75, 0.85, and 0.95. The primary finding is a consistent wake-associated macroscale thermal entrance scale: for cases meeting the sustained 5% decay criterion, the impingement/non-impingement difference in turbulent heat-flux redistribution diminishes approximately 3–4 pore pitches downstream of the porous interface. This scale describes the transition toward predominantly local pore-scale thermal transport and is distinct from the distance over which the Nusselt-number contrast remains positive. Direct impingement increases the interfacial Nusselt number, with a maximum relative enhancement of approximately 18% at ϕ = 0.85 , Pr = 7.0 , and Re = 1000 . For the investigated Re ≥ 1000 cases, the entrance enhancement is followed by a downstream reversal of the heat-transfer contrast while a mean-velocity deficit persists. Pore-scale fluctuations remain substantial after the additional wake-associated thermal contribution has diminished. These results show that the magnitude of entrance enhancement and the downstream extent of the wake-associated thermal transport are distinct aspects of the response.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130052",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130052",
+      "cited_by_count": 0,
+      "keywords": [
+        "vortex impingement",
+        "fluid-porous interface",
+        "heat transfer enhancement",
+        "wake impingement",
+        "Nusselt number",
+        "porous media",
+        "square obstacle",
+        "turbulent heat flux",
+        "velocity deficit",
+        "high porosity"
+      ],
+      "authors": [
+        "Thibaut K Kemayo",
+        "Vishal Srikanth",
+        "Justin Courter",
+        "Rodrigo Ruíz Caballero",
+        "Andrey V. Kuznetsov"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7220700797",
+      "title": "A bubble-agent framework for nucleate pool boiling with a traceable chain from individual bubble events to the wall heat flux",
+      "abstract": "The wall heat flux in nucleate pool boiling is a sum over discrete bubble events. Existing descriptions, however, reach it either without the individual bubble or by resolving the interface on a grid so fine that the calculation is confined to a few bubbles over short physical times. Agent-Based Boiling Analytics (ABBA) is a scalable framework in which bubbles are instead advanced as individual agents, each occupying a place on the heated wall and passing through nucleation, growth and departure, while its contribution to the wall heat flux is evaluated from constitutive relations on its own geometry. The wall heat-flux response follows from the single-bubble lifecycle, from the interaction between neighbors, and from accumulation over time, over area and over repeated calculations. Three constitutive relations are introduced here: the growth partition between microlayer and superheated liquid, the attenuation in time of the liquid-side contribution to bubble growth as the surrounding liquid is depleted, and the wall-area allocation among mechanisms. Four model constants are calibrated against single-bubble growth, departure frequency and the level of the pool-boiling curve, all for saturated water on copper at atmospheric pressure. Neither the shape of that curve nor the microlayer contribution to the wall heat flux is calibrated. The shape is close to that given by the Rohsenow correlation and hardly changes when the calibrated constants are varied, and the microlayer contribution agrees with a CFD reference. Because each bubble is an object, the chain from an individual nucleation site to the wall heat flux is traceable throughout, so what each site contributes to that flux can be interpreted physically: which sites nucleate and when, how each bubble cycle ends, the instantaneous flux resolved by mechanism, and the averages and run-to-run spread derived from that instantaneous flux. The calculations require modest resources: on a single desktop computer, a run at one wall superheat between 5.0 and 18.0 K took 5.0 to 16.4 min, and since the runs are independent of one another, they can be executed in parallel.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130028",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130028",
+      "cited_by_count": 1,
+      "keywords": [
+        "nucleate pool boiling",
+        "wall heat flux",
+        "agent-based modeling",
+        "bubble growth",
+        "bubble detachment",
+        "microlayer",
+        "superheat",
+        "departure frequency",
+        "boiling curve",
+        "wall superheat",
+        "nucleation sites",
+        "heat transfer mechanisms"
+      ],
+      "authors": [
+        "Jiajun Wang",
+        "Masahiro Iwai",
+        "Akiko KANEKO",
+        "Biao Shen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7223563034",
+      "title": "Bayesian optimization-guided experimental design of biphilic surfaces for enhanced pool boiling heat transfer",
+      "abstract": "Biphilic surfaces with hydrophobic spots on a hydrophilic background can enhance nucleate boiling, but their performance depends on coupled geometric parameters, and every candidate pattern must be fabricated and tested. This study aimed to identify high-performance combinations of the spot diameter D and pitch P with a few targeted experiments. Circular polytetrafluoroethylene (PTFE) spots were deposited on smooth copper and tested in saturated water at atmospheric pressure, with the average heat transfer coefficient (HTC) at 100– 400 kW m − 2 as the objective. A Gaussian-process-based Bayesian optimization (BO) framework selected new configurations by expected improvement (EI), and differences between surfaces were judged against the measurement uncertainty. Unlike previous data-driven boiling studies based on existing datasets, the recommended patterns were fabricated and tested in a closed experimental loop. Starting from 20 initial configurations, 11 additional experiments, seven of them EI-guided, raised the highest average HTC to 27.37 kW m − 2 K − 1 , 10.5% above the best initial configuration and 50.8% above smooth copper, both beyond the measurement uncertainty, while only 31 of 2847 feasible candidates were tested. All five configurations with D = 0.8 –1.1 mm and P = 1.5 –1.7 mm exceeded the best initial configuration, defining a high-performance region rather than a single optimum; the same five configurations ranked within the top six when the HTC at 200, 300, or 400 kW m − 2 was used instead of the average. The pitch dominated the response: patterns with P ≤ 2.5 mm (the capillary length of water) yielded a 27.0% higher mean HTC than those with larger pitches.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130043",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130043",
+      "cited_by_count": 0,
+      "keywords": [
+        "biphilic surfaces",
+        "pool boiling",
+        "nucleate boiling",
+        "heat transfer enhancement",
+        "Bayesian optimization",
+        "expected improvement",
+        "heat transfer coefficient",
+        "copper substrate",
+        "surrogate models",
+        "experimental design"
+      ],
+      "authors": [
+        "Shengwei Zhao",
+        "Akiko KANEKO",
+        "Yasuyuki Takata",
+        "Biao Shen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254152040",
+      "title": "Artificial neural network-assisted thermal prediction and multi-objective optimization of an ultra-thin heat pipe with a microchannel–nanoporous composite wick",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129984",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.129984",
+      "cited_by_count": 0,
+      "keywords": [
+        "thermal prediction",
+        "multi-objective optimization",
+        "artificial neural networks",
+        "heat transfer enhancement"
+      ],
+      "authors": [
+        "Narinderjit Singh Sawaran Singh",
+        "Fadhl H. Faraj",
+        "Soheil Salahshour",
+        "Mustafa Bayram",
+        "Seyfettin Arda Ozturkcan",
+        "Belgacem Bouallègue",
+        "J.E. Gutierrez"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254155574",
+      "title": "Explainable deep learning for the assessment of turbulent structures in simplified urban flows",
+      "abstract": "The evolution of turbulent flows remains a challenging problem due to the high dimensionality and multiscale nature of their dynamics. In this work, an explainable deep learning framework based on SHapley Additive exPlanations (SHAP), a game-theoretic approach for feature attribution in machine learning, is employed to identify the most dynamically relevant flow regions around two wall-mounted square cylinders. The flow field dataset is generated using a high-resolution large eddy simulation, in which SHAP values quantifying the contribution of each spatial location to the model predictions are calculated, enabling the extraction of coherent SHAP structures that effectively highlight the system dynamics. The results show that these structures consistently highlight the shear layers, the inter-building region, the wake, and the near-wall zone. A comparison with classical coherent structures, including Q -events, streaks, and vortices, reveals strong agreement with Q -events and streaks, more than half of the SHAP structures, while vortical regions tend to be located in areas of high SHAP intensity without instantaneous coincidence. These findings identify the flow regions that most strongly influence system evolution, providing physical insight into flow evolution in urban environments.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130025",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130025",
+      "cited_by_count": 0,
+      "keywords": [
+        "explainable deep learning",
+        "SHAP",
+        "turbulent coherent structures",
+        "urban flows",
+        "large eddy simulation",
+        "vortices",
+        "shear layer",
+        "building wake",
+        "feature attribution",
+        "urban turbulence"
+      ],
+      "authors": [
+        "Andrés Cremades",
+        "Sergio Pérez-Morillas",
+        "Ricardo Vinuesa",
+        "Sergio Hoyas"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254167984",
+      "title": "Effect of a criss-cross structure on local heat/mass transfer in impingement/effusion double-wall cooling",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130071",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130071",
+      "cited_by_count": 0,
+      "keywords": [
+        "double-wall cooling",
+        "Sherwood number",
+        "naphthalene sublimation",
+        "additive manufacturing",
+        "thermal performance factor",
+        "perforated plates",
+        "flow resistance"
+      ],
+      "authors": [
+        "Jangsoo Kim",
+        "Wonil Choi",
+        "Minho Bang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254168411",
+      "title": "Characterisation of bubble formation in high-inertia gas injection regime",
+      "abstract": "Bubble-size correlations for periodic detachment lose validity when high gas momentum induces pairing, wake capture and coalescence at the orifice. We define the globule as the largest coherent gas structure completed after this sequence, at its definitive detachment. Air was injected into water in the TYFON facility (depth 1 m, 25 °C) through orifices of 2, 5, 10 and 20 mm. High-speed imaging gave the globule volume V G and frequency f G , which close the gas balance within 12%. For We 0 > 1 the additional gas is accommodated mainly by larger globules rather than by more frequent ones. Combining gas conservation with the gravity-controlled limiting frequency f g r = g / ( 2 d G ) gives d G / D 0 = ( 2.12 Fr ) 2 / 5 , the Froude-number form of the van Krevelen–Hoftijzer relation, with no fitted parameter. It predicts the completed-globule diameter with a mean absolute error of 5.8% (18 conditions, 1 < We 0 ≤ 100 ), against 10.4% for the Davidson–Schüler relation, and the measured diameters approach it as the globules grow. Above the analysed range identifiable globules are lost.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130049",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130049",
+      "cited_by_count": 0,
+      "keywords": [
+        "bubble formation",
+        "gas injection",
+        "globule size",
+        "bubble coalescence",
+        "wake capture",
+        "Froude number",
+        "gas balance",
+        "air-water flow",
+        "high-speed imaging",
+        "orifice diameter",
+        "bubble detachment frequency"
+      ],
+      "authors": [
+        "Mohamad Farhat",
+        "Maxime Chinaud",
+        "Olivier Vauquelin",
+        "Mohammad Hammoud",
+        "Abbas Aldor",
+        "Laurent Cantrel",
+        "Philippe Nérisson"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254206304",
+      "title": "Particle-shape effects on granular rheology, flow, and heat transfer in moving-bed heat exchangers",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130067",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130067",
+      "cited_by_count": 0,
+      "keywords": [
+        "moving bed heat exchanger",
+        "particle shape",
+        "granular rheology",
+        "granular flow",
+        "heat transfer",
+        "non-spherical particles",
+        "internal friction angle",
+        "wall friction angle",
+        "thermal resistance",
+        "contact resistance",
+        "stagnation region",
+        "void regions",
+        "oval tubes"
+      ],
+      "authors": [
+        "Xing Tian",
+        "Menghao Jia",
+        "Yang Zhao",
+        "Jian Yang",
+        "Saranmanduh Borjigin",
+        "Zhimin Wang",
+        "Hexi Baoyin"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254208230",
+      "title": "Pore-size-regulated interfacial CO2 transport and hydrate growth in hydrophilic SiO2 nanopores: A molecular dynamics study",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130074",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130074",
+      "cited_by_count": 0,
+      "keywords": [
+        "CO2 hydrate",
+        "hydrate growth",
+        "pore size effects",
+        "hydrophilic interfaces",
+        "water availability",
+        "nanoconfinement"
+      ],
+      "authors": [
+        "Xuemin Zhang",
+        "Yetao Zhang",
+        "Yang Cao",
+        "Yuyan Guo",
+        "Jinping Li",
+        "Lulu Li",
+        "Xuemei Hu",
+        "Qingbai Wu",
+        "Peng Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254213209",
+      "title": "Radiative transport modeling and optical parameter inversion for interfacial temperature evaluation in thermal barrier coatings",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130048",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130048",
+      "cited_by_count": 0,
+      "keywords": [
+        "thermal barrier coatings",
+        "thermally grown oxide",
+        "interfacial temperature",
+        "radiative transfer",
+        "four-flux model",
+        "P1 approximation",
+        "oxidation kinetics",
+        "bond coat"
+      ],
+      "authors": [
+        "Zhibin Li",
+        "Xueyang Jing",
+        "Yanming Guo",
+        "Qing Ai",
+        "Yong Shuai"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254213219",
+      "title": "A coupled thermo-hygro-mechanical peridynamic framework for modeling fire-induced failure in 3D printed concrete",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130068",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130068",
+      "cited_by_count": 0,
+      "keywords": [
+        "3D-printed concrete",
+        "peridynamics",
+        "moisture transport",
+        "heat conduction",
+        "pore pressure",
+        "interlaminar delamination",
+        "interfacial bonding",
+        "spalling",
+        "mass conservation"
+      ],
+      "authors": [
+        "Tianyang Chu",
+        "Jiasheng Huang",
+        "Binbin Yin",
+        "Kim Meow Liew"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7166532653",
+      "title": "Evaluation of binary working fluid mixtures for a process-integrated ultra-high-temperature heat pump",
+      "abstract": "Decarbonizing industrial heat supply requires technologies that can deliver cost-effective heat at high temperatures without the use of fossil fuels. Ultra-high-temperature heat pumps offer that potential. However, most studies on ultra-high-temperature heat pumps have focused on pure working fluids or transcritical CO 2 cycles, while the potential of zeotropic mixtures at such high sink temperatures and under process-relevant conditions remains insufficiently explored. This study addresses this gap by systematically screening binary zeotropic mixtures for sink temperatures of up to 215 °C and a wide range of source temperatures. Binary combinations of seven candidate components are evaluated using REFPROP thermodynamic property data in a modified cycle with a partially parallel internal heat exchanger and a subcooler with the objective of optimizing efficiency of the heat pump with temperature glide matching. Increasing the coefficient of performance (COP) of these heat pumps plays a major role in competing against conventional combustion of fossil fuels. This study shows that the largest potential to improve efficiency lies in processes with a substantial temperature decrease on the source side. COP improvements compared to the best pure fluid of up to 44% can be achieved. The identified trends are further demonstrated for the industry-relevant case of air heating from 10 °C to 215 °C in a spray-drying application, where the optimized Cyclopentane/Isobutane (0.4/0.6 mol/mol) mixture achieves a higher COP than the investigated transcritical CO 2 cascade cycle. These findings demonstrate that effective integration of heat pumps with working fluid mixtures requires careful consideration of process-dependent boundary conditions, particularly the heat source which is typically given by the recovered exhaust air. Working fluid mixtures allow for flexible adaptation to these conditions to ensure a highly efficient heat transfer, especially in the evaporator. Due to this flexibility, working fluid mixtures can yield significant COP improvements for heat pumps.",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134505",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134505",
+      "cited_by_count": 0,
+      "keywords": [
+        "coefficient of performance",
+        "hot air heating",
+        "internal heat exchanger",
+        "subcooler",
+        "evaporator heat transfer"
+      ],
+      "authors": [
+        "Julius Schütze",
+        "Thorsten Windmann",
+        "Florian Schlosser",
+        "Timothy Gordon Walmsley",
+        "Jadran Vrabec"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7223572812",
+      "title": "Study on performance and mechanisms of a paste grouting material for coal spontaneous combustion",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134527",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134527",
+      "cited_by_count": 0,
+      "keywords": [
+        "coal spontaneous combustion",
+        "calcium sulfoaluminate cement",
+        "gypsum",
+        "coal oxidation inhibition",
+        "ettringite",
+        "calcium silicate hydrate",
+        "pore connectivity",
+        "oxygen diffusion",
+        "long-flame coal",
+        "lignite",
+        "anthracite"
+      ],
+      "authors": [
+        "Lina Qu",
+        "Han Jingwen",
+        "Liyang Gao"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254146908",
+      "title": "Simultaneous multi-temperature optimization of louvered fin-tube heat exchangers for integrated battery and cabin thermal management in PHEVs under driving cycles",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134455",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134455",
+      "cited_by_count": 0,
+      "keywords": [
+        "battery thermal management",
+        "cabin thermal management",
+        "plug-in hybrid electric vehicles",
+        "hybrid physics-machine learning",
+        "surrogate models",
+        "XGBoost",
+        "NSGA-II",
+        "WLTC driving cycle",
+        "ambient temperature effects",
+        "heat exchanger geometry optimization"
+      ],
+      "authors": [
+        "Amir-Hasan Kakaee",
+        "Behrooz Mashhadi",
+        "Seyed Abdullah Mousavi",
+        "Navid Madani"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254150882",
+      "title": "Tracking-model predictive control for cabin thermal comfort and energy optimization",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134493",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134493",
+      "cited_by_count": 0,
+      "keywords": [
+        "cabin thermal comfort",
+        "air conditioning energy consumption",
+        "Kalman filter",
+        "solar irradiance forecasting",
+        "PMV index",
+        "compressor speed control",
+        "multi-objective optimization"
+      ],
+      "authors": [
+        "Ruizhuo Zhou",
+        "Yingchao Zhang",
+        "Xuehui Wang",
+        "Shuai Zong",
+        "唐清文",
+        "Guohua Wang",
+        "Xiaowen Zang",
+        "Zhe Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254166119",
+      "title": "Numerical investigation on the combustion and emission characteristics of toluene-blended HEFA fuels",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134541",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134541",
+      "cited_by_count": 0,
+      "keywords": [
+        "hydroprocessed esters and fatty acids",
+        "sustainable aviation fuel",
+        "aromatic content",
+        "ignition delay",
+        "flame structure",
+        "Damköhler number",
+        "NOx emissions",
+        "unburned hydrocarbon emissions",
+        "benzyl radical",
+        "combustion efficiency",
+        "drop-in fuels"
+      ],
+      "authors": [
+        "Mingyue Yuan",
+        "Yilun Liang",
+        "Yuyang Zhang",
+        "Wenjun Wu",
+        "Junfeng Chang",
+        "Juan Wang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254168181",
+      "title": "Performance analysis of a marine methanol hybrid power system with reformer reflux: mitigating reactor performance decline under off-design conditions",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134323",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134323",
+      "cited_by_count": 0,
+      "keywords": [
+        "hybrid energy systems",
+        "ship propulsion",
+        "off-design operation",
+        "power density",
+        "shipboard power systems"
+      ],
+      "authors": [
+        "Shuang Leng",
+        "Shiyi Xu",
+        "Sibo Wang",
+        "Chengjie Li",
+        "Chan Ha",
+        "Yongbin Ji",
+        "Cong Wang",
+        "Chengwei Deng",
+        "Feng Ji",
+        "Penghao Duan",
+        "Jiang Qin"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254178562",
+      "title": "Mechanisms of combustion instability suppression through dual reaction zones in a low-Mach-number RBCC combustor",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134472",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134472",
+      "cited_by_count": 0,
+      "keywords": [
+        "rocket-based combined cycle",
+        "combustion instability",
+        "instability suppression",
+        "OH planar laser-induced fluorescence",
+        "CH* chemiluminescence",
+        "Rayleigh index",
+        "total pressure recovery",
+        "combustion efficiency",
+        "flow blockage"
+      ],
+      "authors": [
+        "Kai Yang",
+        "Bin An",
+        "Decong Zhang",
+        "Peibo Li",
+        "Mingbo Sun",
+        "Taiyu Wang",
+        "Wanwu Xu",
+        "Changhai Liang",
+        "Qi Liu",
+        "Jiangbo Peng"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254195936",
+      "title": "Development of an analytical approach for predicting the temperature and rise time of buoyant plumes in stairwells induced by adjacent compartment fires",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134498",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134498",
+      "cited_by_count": 0,
+      "keywords": [
+        "buoyant plumes",
+        "stairwells",
+        "compartment fire",
+        "plume temperature",
+        "heat release rate",
+        "opening location",
+        "ambient temperature",
+        "mass flow rate",
+        "Nusselt number correlation",
+        "convective heat transfer coefficient",
+        "fire safety assessment",
+        "performance-based building design",
+        "building fires"
+      ],
+      "authors": [
+        "Yun Young Kim",
+        "Chi Young Lee"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254210178",
+      "title": "Mechanistic insights into condition-dependent nucleate pool boiling of refrigerant-lubricant mixtures",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134514",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134514",
+      "cited_by_count": 0,
+      "keywords": [
+        "nucleate pool boiling",
+        "refrigerant-lubricant mixtures",
+        "nucleation activity",
+        "bubble dynamics",
+        "foaming",
+        "lubricant adsorption",
+        "refrigerant-lubricant compatibility"
+      ],
+      "authors": [
+        "Uzair Sajjad",
+        "Qadir Nawaz Shafiq",
+        "Ghulam Abbas Gohar",
+        "Hafız Muhammad Ali",
+        "Muhammad Abid Sultan",
+        "Najaf Rubab",
+        "Naseem Abbas"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7218983103",
+      "title": "Flow instabilities for an edgewise flow over hollow cylindrical cavities",
+      "abstract": "Shrouded rotors in rotorcraft and vertical take-off and landing vehicles experience complex unsteady inflow when edgewise freestream flow dominates axial rotor ingestion, such as during forward flight and cruise. A parametric study was conducted to isolate the aerodynamic influence of the shroud independent of the rotor, with the shroud modeled as a hollow cylindrical cavity open at both ends and subjected to edgewise flow. Wind tunnel experiments were conducted on cavities with depth-to-diameter ratios ranging from 0.1 to 0.6, representative of rotor shrouds in practical applications. Flow dynamics induced by cavity geometry and inflow conditions were characterized using spectral analyses of cavity wall pressure and freestream velocity near the cavity opening. For cavities with depth-to-diameter ratios between 0.1 and 0.3, the internal flow is dominated by an alternating vortex-shedding instability that is spatially coherent and approximately 180 degrees out of phase between the two cavity edges. These shallow cavities also exhibit strong pressure asymmetry and elevated cavity drag. For deeper cavities with depth-to-diameter ratios greater than or equal to 0.4, the vortex shedding near the cavity opening gradually weakens as the ratio increases, while coherent oscillations disappear from the internal cavity pressure measurements. These changes are accompanied by significantly lower pressure drag. The results demonstrate that edgewise flow over hollow cylindrical cavities is governed primarily by cavity geometry. Low depth-to-diameter ratio rotor shrouds may introduce elevated drag and strong inflow fluctuations, whereas higher depth-to-diameter ratio shrouds appear less susceptible to these flow instabilities.",
+      "journal_name": "Experimental Thermal and Fluid Science",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.expthermflusci.2026.111887",
+      "doi": "https://doi.org/10.1016/j.expthermflusci.2026.111887",
+      "cited_by_count": 0,
+      "keywords": [
+        "flow instability",
+        "vortex shedding",
+        "depth-to-diameter ratio",
+        "pressure asymmetry",
+        "unsteady inflow",
+        "rotorcraft",
+        "vertical takeoff and landing vehicles"
+      ],
+      "authors": [
+        "Yilan Lu",
+        "Jovan Nedić"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254171054",
+      "title": "An experimental study on cross-edge droplet dynamics and frost layer evolution on intersecting cold surfaces",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111592",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111592",
+      "cited_by_count": 0,
+      "keywords": [
+        "droplet coalescence",
+        "surface roughness evolution",
+        "surface temperature effects",
+        "crystal growth",
+        "multi-view imaging"
+      ],
+      "authors": [
+        "Longping Wu",
+        "Long Zhang",
+        "Xing Zhao",
+        "Bin Sun",
+        "Mengjie Song",
+        "Xuan Zhang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254175333",
+      "title": "Experimental study on heat storage and release performance of composite phase change materials enhanced by metal foam and nanofillers",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-23",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111630",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111630",
+      "cited_by_count": 0,
+      "keywords": [
+        "latent heat storage",
+        "phase change materials",
+        "copper foam",
+        "nanofillers",
+        "multi-walled carbon nanotubes",
+        "hexagonal boron nitride",
+        "expanded graphite",
+        "alkanes",
+        "heat transfer enhancement",
+        "heat storage capacity",
+        "composite phase change materials"
+      ],
+      "authors": [
+        "Xiaojing Ma",
+        "Jiawen Li",
+        "Shenhua Hu",
+        "Wei Zhang",
+        "Zhe Wang",
+        "Shuaijie Bian",
+        "Yiran Wei",
+        "Qixuan Liu"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 15292,
+    "total": 15328,
     "journals": 277,
-    "last_update": "2026-12-24 05:47:44",
-    "reactor-thermal_count": 2683,
-    "heat-transfer_count": 4973,
+    "last_update": "2026-12-25 05:38:34",
+    "reactor-thermal_count": 2695,
+    "heat-transfer_count": 4997,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2940
+        "count": 2949
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1148
+        "count": 1160
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 733
+        "count": 737
       },
       {
         "name": "International Journal of Thermal Sciences",
-        "count": 662
+        "count": 664
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 594
+        "count": 597
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 395
+        "count": 396
       },
       {
         "name": "Progress in Nuclear Energy",
@@ -387443,19 +388477,19 @@
       },
       {
         "name": "Nuclear Technology",
-        "count": 242
+        "count": 244
       },
       {
         "name": "Nuclear Science and Engineering",
-        "count": 223
+        "count": 224
       },
       {
         "name": "Journal of Nuclear Science and Technology",
-        "count": 125
+        "count": 126
       },
       {
         "name": "Experimental Thermal and Fluid Science",
-        "count": 111
+        "count": 112
       },
       {
         "name": "Science",
@@ -388524,10 +389558,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-25",
-        "count": 31
-      },
-      {
         "date": "2026-11-26",
         "count": 28
       },
@@ -388549,7 +389579,7 @@
       },
       {
         "date": "2026-12-01",
-        "count": 114
+        "count": 117
       },
       {
         "date": "2026-12-02",
@@ -388637,10 +389667,14 @@
       },
       {
         "date": "2026-12-23",
-        "count": 2
+        "count": 35
       },
       {
         "date": "2026-12-24",
+        "count": 0
+      },
+      {
+        "date": "2026-12-25",
         "count": 0
       }
     ]
@@ -388859,5 +389893,5 @@
       }
     ]
   },
-  "export_time": "2026-12-24T05:47:44.020031"
+  "export_time": "2026-12-25T05:38:34.530743"
 }
