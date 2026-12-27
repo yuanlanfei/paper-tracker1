@@ -389148,27 +389148,463 @@
         "Deqi Chen"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7214537064",
+      "title": "Comparative assessment of transient heat pipe models and the influence of active condenser length",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115404",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115404",
+      "cited_by_count": 0,
+      "keywords": [
+        "heat pipes",
+        "two-fluid model",
+        "small modular reactors",
+        "microreactors",
+        "Dowtherm A",
+        "water heat pipe",
+        "working fluid",
+        "dryout",
+        "thermal hysteresis",
+        "boundary conditions"
+      ],
+      "authors": [
+        "Chris Mendez",
+        "Uğur KARAKURT",
+        "Joseph Seo",
+        "Yassin A. Hassan"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254423290",
+      "title": "A review on the coupling of direct air capture with nuclear reactors",
+      "abstract": "The integration of Direct Air Capture (DAC) systems with nuclear energy can be a potential pathway to scalable atmospheric CO 2 removal. Nuclear-assisted DAC can offer multiple advantages like high reliability and capacity factor, minimal land footprint, credit support, and potential to accelerate advanced nuclear reactor deployment from First-of-a-Kind (FOAK) to Nth-of-a-Kind (NOAK) status. DAC technologies, while essential for meeting climate goals, remain energy-intensive and costly. Current reliance on fossil or renewable energy sources, each with its own limitations, further obstructs DAC’s true net-negative potential. Nuclear reactors, by contrast, offer continuous, high-temperature, and low-carbon energy, which makes them well suited to support DAC operations. This review synthesizes the nuclear–DAC coupling research, ranging from technology types to early conceptual proposals to recent techno-economic studies, highlighting the thermodynamic, economic, and system-level synergies achievable through such integration. Substantial progress has been made in coupling solid-sorbent DAC (S-DAC) systems with large pressurized water reactors (PWRs) and SMRs to provide both electricity and heat. Heat is provided using low to intermediate grade steam (100–150 °C) for sorbent regeneration. Studies demonstrate that S-DAC–nuclear configurations can reduce the levelized cost of CO 2 removal. However, research on coupling of liquid solvent DAC (L-DAC) and Advanced Nuclear Reactors (ANRs) is limited to either providing the electrical power needs of L-DAC, which comprises only 20% of total energy demands, or thermal energy using electric heaters. Studies on direct thermal coupling of L-DAC and Advanced Nuclear Reactors (ANRs) remain limited due to the technological challenges of supplying high-temperature heat of approximately 900 °C required for calcination in L-DAC processes. Significant research gaps persist in studies on tight nuclear–DAC coupling, especially those that explicitly incorporate detailed heat transfer mechanisms and fully integrated thermoeconomic optimization.",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115366",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115366",
+      "cited_by_count": 0,
+      "keywords": [
+        "direct air capture",
+        "carbon dioxide removal",
+        "pressurized water reactor",
+        "small modular reactors",
+        "advanced nuclear reactors",
+        "thermoeconomic optimization",
+        "heat transfer mechanisms"
+      ],
+      "authors": [
+        "Md Akhlak Bin Aziz",
+        "Timothy P. Grunloh",
+        "Jiajun He",
+        "Kevin P. O’Brien",
+        "Caleb S. Brooks"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W4416970659",
+      "title": "Noise-robust siamese network with dual-parameter attention for few-shot fault diagnosis in nuclear power plants",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113154",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113154",
+      "cited_by_count": 0,
+      "keywords": [
+        "nuclear power plant fault diagnosis",
+        "few-shot learning",
+        "Siamese network",
+        "noise robustness",
+        "spectral attention",
+        "metric learning",
+        "electromagnetic interference",
+        "limited labeled data",
+        "k-nearest neighbors classification",
+        "full-scope simulator"
+      ],
+      "authors": [
+        "Qiao Liu",
+        "sun xiang",
+        "Zhao  xin wen",
+        "jiang  li zhi"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254423590",
+      "title": "Assessment of natural radioactivity and monte carlo-based organ doses among sand and clay quarry workers in Al-Najaf, Iraq",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113174",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113174",
+      "cited_by_count": 0,
+      "keywords": [
+        "natural radioactivity",
+        "naturally occurring radioactive materials",
+        "occupational radiation exposure",
+        "organ dose",
+        "annual effective dose",
+        "uranium-238",
+        "thorium-232",
+        "potassium-40",
+        "radionuclide mapping",
+        "radiation protection"
+      ],
+      "authors": [
+        "Ruaa R. Muneam",
+        "Ali Abid Abojassim",
+        "Hussien Abid Ali Mraity"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254502542",
+      "title": "Numerical investigations on reverse flow in parallel tube bundles of passive residual heat removal heat exchanger",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106779",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106779",
+      "cited_by_count": 0,
+      "keywords": [
+        "flow reversal",
+        "passive decay heat removal",
+        "heat exchangers",
+        "nuclear reactor safety",
+        "natural circulation"
+      ],
+      "authors": [
+        "Houqi Lv",
+        "Jianli Hao",
+        "Xinwen Zhao",
+        "Lei Yu",
+        "Wenzhen Chen"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254486070",
+      "title": "Cesium penetration and intraparticle retention in compacted Ca-bentonite under combined CO2-bearing gas and hydraulic pressures",
+      "abstract": "Radionuclides released after disposal-canister failure may migrate through bentonite buffers by diffusion and interact with heterogeneous clay retention environments. This study examined Cs penetration in compacted WRK Ca-bentonite using a custom gas–hydraulic cell, μ-XRF, STEM–EDS, XRD, HRTEM, conditional thermodynamic calculations, and exploratory grand-canonical Monte Carlo–molecular dynamics (GCMC–MD) simulations. High-pressure exposures used 4 vol.% CO 2 /96 vol.% N 2 with nominal gas-side and hydraulic pressure setpoints of 5 MPa, with one specimen per pressure–duration condition. At 30 days, the Cs-weighted mean depth was 6.6 mm in the atmospheric specimen and 3.4 mm in the high-pressure specimen, with normalized inlet-layer fractions of 21.4% and 71.9%, respectively. Image-derived core/rim enrichment indices for selected Cs-map pixels were 0.52–0.53 and 2.69–3.29, respectively. Selected HRTEM images showed different local margin spacings. In thermodynamic scenarios, assumed acidification substantially reduced edge-complexed Cs without increasing exchange-associated Cs. GCMC–MD trajectories indicated changes in local Cs–water coordination even when the basal repeat distance changed little. These observations characterize Cs penetration and projected retention patterns under combined gas–hydraulic exposure and motivate consideration of hydration-sensitive clay retention processes in compacted bentonite.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104960",
+      "doi": "https://doi.org/10.1016/j.net.2026.104960",
+      "cited_by_count": 0,
+      "keywords": [
+        "compacted bentonite",
+        "Ca-bentonite",
+        "hydraulic pressure",
+        "radionuclide transport",
+        "acidification"
+      ],
+      "authors": [
+        "Jin‐Seok Kim",
+        "Ja-Young Goo",
+        "이주현",
+        "Sang-Ho Lee",
+        "Daehyun Shin",
+        "Seung Yeop Lee",
+        "Jang-Soon Kwon"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254528834",
+      "title": "An investigation of 63Ni adsorption on Granite",
+      "abstract": ": Granite is a candidate host rock for the deep geological disposal of radioactive waste, yet adsorption data for the long-lived radionuclide 63 Ni on granite remain scarce. In this work, the adsorption and desorption behavior of 63 Ni on granite was investigated by batch adsorption experiments. Adsorption reached equilibrium within 30 days, with an adsorption capacity of 6.78 × 10 2 Bq/g and a distribution coefficient (K d ) of 22 mL/g. Both pseudo-first-order and pseudo-second-order models describe the kinetic data adequately. Adsorption and desorption isotherms were linear over 100-1000 Bq/mL, and pronounced hysteresis (desorption K d = 1.37 × 10 2 mL/g) indicated largely irreversible, inner-sphere binding. Adsorption increased with rising pH (3-11) and decreasing particle size (0.15-0.425 mm), whereas it decreased with increasing ionic strength and with coexisting cations (Na + , K + , Ca 2+ , Mg 2+ ) and anions (Cl - , NO 3 - , HCO 3 - , SO 4 2- ). Post-adsorption surface analyses showed that Ni remained as Ni(II) and was enriched only on the external granite surface. The adsorption of Ni onto granite is a rather complex process in which electrostatic attraction, ion exchange and surface complexation jointly govern 63 Ni retention on granite, providing essential parameters for the safety assessment of radioactive waste repositories.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104961",
+      "doi": "https://doi.org/10.1016/j.net.2026.104961",
+      "cited_by_count": 0,
+      "keywords": [
+        "63Ni",
+        "nickel adsorption",
+        "granite",
+        "deep geological disposal",
+        "radioactive waste",
+        "distribution coefficient",
+        "adsorption kinetics",
+        "desorption hysteresis",
+        "pH effect",
+        "ionic strength",
+        "cation and anion effects",
+        "surface complexation",
+        "ion exchange",
+        "electrostatic attraction",
+        "radionuclide retention",
+        "repository safety assessment"
+      ],
+      "authors": [
+        "Chenglong Xu",
+        "Jun Zhu",
+        "Chao Chen",
+        "Tianwei Qian",
+        "Pengliang Liang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254572772",
+      "title": "Technical Note: Dependency-aware sequencing and vision-guided robotic retrieval of graphite blocks for reactor core dismantling",
+      "abstract": "Dismantling graphite-moderated reactor cores requires retrieving tens of thousands of irradiated graphite blocks, some cracked or with obstructed channels, and brick-by-brick teleoperation is slow and demanding. This technical note presents MrGRABS, a pipeline that computes and executes a removal order satisfying condition-dependent precedence constraints. An overhead camera locates the block channels through ArUco-based homography and the Hough circle transform. Block conditions (free, cracked along x or y , obstructed), currently supplied as input, are translated by a rule set into the edges of a directed acyclic graph, and Kahn’s topological sort returns the removal order. Joint targets are obtained by numerical inverse kinematics and executed as lines-and-parabola trajectories. In a single demonstration run on a 3D-printed mock-up holding six blocks, one obstructed and one cracked, a low-cost six-servo arm removed all blocks in the computed order in about 70 s. Detected channel positions agreed with manual measurements to within 1 mm, with standard deviations of 0.2 mm ( x ) and 0.5 mm ( y ) over 20 frames, and graph construction and sorting took 0.1–0.7 ms. The run demonstrates feasibility; operational benefits remain to be quantified. The sequencing layer is manipulator-independent and can be transferred to industrial, radiation-tolerant platforms.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104951",
+      "doi": "https://doi.org/10.1016/j.net.2026.104951",
+      "cited_by_count": 0,
+      "keywords": [
+        "precedence constraints",
+        "directed acyclic graphs",
+        "robotic manipulation",
+        "circular Hough transform",
+        "inverse kinematics",
+        "teleoperation"
+      ],
+      "authors": [
+        "Fabio Vanoni",
+        "Riccardo Chebac",
+        "Simone Cinquemani",
+        "Alessandro Antonio Porta",
+        "Fabrizio Campi",
+        "Zouhair El Abbadi"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254624980",
+      "title": "Geometry-matched lookup-table correction using MLC slit scans for large-area XY-strip ionization chambers",
+      "abstract": "Purpose Large-field coverage with high spatial resolution is essential for contemporary radiotherapy quality assurance (QA), but large-area detector arrays often exhibit channel-dependent response nonuniformities. This study proposes a geometry-matched lookup table (LUT) correction in which the irradiation geometry of multileaf collimator (MLC) slit fields is directly matched to the orthogonal strip geometry of a large-area XY-strip ionization chamber. The feasibility of this geometry-based calibration approach for routine radiotherapy QA was evaluated. Methods A clinical linear accelerator generated 2 × 30 cm 2 slit fields using an MLC. The long axis of each slit was aligned parallel to one strip direction, while the narrow slit width sequentially irradiated individual detector channels in the perpendicular direction. Step-and-shoot scans were performed separately along the X and Y axes so that each scan geometry corresponded directly to one of the detector’s orthogonal strip arrays. After pedestal estimation and beam-on stability gating, valid irradiation segments were summed to generate one-dimensional profiles. Channel-wise LUT coefficients were derived using the detector-center response as the reference. LUT reproducibility was evaluated using a null test, a same-day repeat measurement, and a cross-day measurement. The LUT was subsequently applied to QA-like measurements of seven beams, including 6 MV, 6 MV flattening-filter-free (FFF), 10 MV, 10 MV FFF, and 6, 9, and 12 MeV electron beams. In addition, we used different field sizes including 5 × 5 cm 2 , 10 × 10 cm 2 , 20x20 cm 2 , 22 × 22 cm 2 for performance evaluations. Results Before correction, channel-dependent nonuniformities were observed, with response deviations of approximately ±2.7% and an edge-to-edge variation of up to approximately 15%. Restricting LUT construction to the central geometry-valid scan region reduced the spatial variation of the calibration map to approximately 2.0%. The same-day and cross-day LUT tests showed corrected response variations within approximately 0.42%–0.45%. After geometry-matched LUT correction, the reduced χ 2 values improved for all seven beam conditions. The largest improvement was observed for the X profile of the 10 MV FFF beam, for which the reduced χ 2 decreased from approximately 1.10 × 10 4 to 0.82 × 10 3 . Conclusion By directly matching the MLC slit geometry to the orthogonal readout geometry of the XY-strip detector, the proposed LUT method enabled channel-specific calibration without requiring a separate point-by-point irradiation setup. The geometry-matched correction effectively compensated for channel-dependent response nonuniformities, demonstrated sub-percent short-term repeatability and cross-day reproducibility, and improved beam-profile consistency across multiple photon and electron energies. These results support its potential application in routine radiotherapy QA.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104956",
+      "doi": "https://doi.org/10.1016/j.net.2026.104956",
+      "cited_by_count": 0,
+      "keywords": [
+        "radiotherapy quality assurance",
+        "flattening filter free beams",
+        "electron beam",
+        "detector calibration",
+        "spatial resolution",
+        "field size dependence",
+        "linear accelerator dosimetry"
+      ],
+      "authors": [
+        "Chi-Wen Hsieh",
+        "Yong-Xian Chen",
+        "Miao-Ci Wang",
+        "Yu-Jen Wang",
+        "Lu-Chun Chen",
+        "E. A. Chen",
+        "Tung-Lin Yu",
+        "Tzu-Fang Chang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254474092",
+      "title": "A deep-learning-assisted generative optimization framework for improving thermal–hydraulic performance of heat exchanger based on TPMS metamaterials",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130064",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130064",
+      "cited_by_count": 0,
+      "keywords": [
+        "triply periodic minimal surfaces",
+        "heat exchangers",
+        "metamaterials",
+        "generative design",
+        "variational autoencoder",
+        "tabu search",
+        "inverse design",
+        "surrogate models",
+        "thermal-hydraulic performance",
+        "pressure drop",
+        "heat transfer coefficient",
+        "latent manifold"
+      ],
+      "authors": [
+        "Mingran Zhang",
+        "Pin Wen",
+        "Xin Xue",
+        "Sen Liu",
+        "Zhifeng Huang",
+        "Fei Chen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254423803",
+      "title": "A thin plate elastocaloric cooling system: Thermomechanical modeling and performance analysis",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134530",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134530",
+      "cited_by_count": 0,
+      "keywords": [
+        "elastocaloric cooling",
+        "NiTi",
+        "thin plates",
+        "refrigerant-free cooling",
+        "thermomechanical modeling",
+        "stress-induced phase transformation",
+        "latent heat",
+        "specific cooling power",
+        "coefficient of performance",
+        "clamped plates",
+        "heat exchange",
+        "finite element model"
+      ],
+      "authors": [
+        "Enze Shi",
+        "Xiangjun Jiang",
+        "Yingmei Chen",
+        "Bobo Qi",
+        "Zhiming Zhao"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254551497",
+      "title": "Thermal performance and fire response of palm kernel shell biochar-modified rigid polyurethane foam for building-envelope insulation",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134533",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134533",
+      "cited_by_count": 0,
+      "keywords": [
+        "rigid polyurethane foam",
+        "building envelope insulation",
+        "flame retardancy",
+        "thermal conductivity",
+        "char residue",
+        "heat release rate",
+        "thermal insulation"
+      ],
+      "authors": [
+        "Sangwoo Han",
+        "Keonwoo Park",
+        "Seunghwan Wi"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254626551",
+      "title": "Effect of evaporator-coupled phase change material on the heat transfer and temperature regulation of a pulsating heat pipe",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134398",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134398",
+      "cited_by_count": 0,
+      "keywords": [
+        "pulsating heat pipe",
+        "phase change materials",
+        "alkanes",
+        "heat transfer enhancement factor",
+        "electronics cooling",
+        "high power density electronics",
+        "pore density"
+      ],
+      "authors": [
+        "Yi Wang",
+        "Fengkai Guo",
+        "Jiaming Xing",
+        "Xiangxiu Huang",
+        "Yuxiang Hong",
+        "Juan Du"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254645243",
+      "title": "Numerical investigation of hydrogen cloud deflagration and water mist suppression on a hydrogen-powered ship",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134535",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134535",
+      "cited_by_count": 0,
+      "keywords": [
+        "flame speed",
+        "flame acceleration",
+        "overpressure",
+        "droplet size",
+        "hydrogen concentration"
+      ],
+      "authors": [
+        "Yuanchen Xia",
+        "Bin Zhang",
+        "Siqi Zhang",
+        "Jingwen Hua",
+        "Boqiao Wang",
+        "Jinnan Zhang",
+        "Lijian Chen",
+        "Xiu Feng Xiao",
+        "Yulong Ji"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254619830",
+      "title": "Surfactants, viscosifiers and viscoelastic additives influence thermocavitation bubbles, jetting and droplet size distributions",
+      "abstract": "We use a continuous-wave laser to generate a cavitation bubble inside a hydrophilic microchannel. As the bubble expands, the liquid meniscus forms a focused microjet. By systematically varying the filling volume and cavitation bubble size, we construct a regime map identifying four distinct jetting behaviours: corrugated jets, jets with lateral instabilities, slender jets, and droplet trains. We focus on the slender jet regime, which exhibits the most reproducible jet velocities and breakup characteristics, and investigate the effects of surfactants, viscosifiers, and polymers on the resulting jet dynamics. Under these conditions, bubble growth rates and jet-tip velocities remain largely unaffected by the additives, except for the most viscous glycerol solution, where thicker boundary layers reduce the effective bubble cross-sectional area. Glycerol solutions require approximately 30% more deposited laser energy to generate bubbles of comparable size because of their lower thermal diffusivity. Analysis of the droplet size distributions shows that increasing either the liquid viscosity or the relaxation time decreases the Sauter mean diameter, while the addition of surfactants increases the Sauter mean diameter. These results demonstrate that the droplet size distribution produced by thermocavitation microjets can be tailored through the choice of liquid additives, providing practical guidelines for applications including needle-free drug delivery, high-resolution printing, precision material deposition, and spray generation.",
+      "journal_name": "Experimental Thermal and Fluid Science",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1016/j.expthermflusci.2026.111889",
+      "doi": "https://doi.org/10.1016/j.expthermflusci.2026.111889",
+      "cited_by_count": 0,
+      "keywords": [
+        "cavitation bubbles",
+        "droplet size distribution",
+        "surfactants",
+        "viscosifiers",
+        "polymer additives",
+        "microchannel flow",
+        "jet breakup",
+        "Sauter mean diameter",
+        "glycerol solutions",
+        "liquid viscosity",
+        "relaxation time",
+        "needle-free drug delivery"
+      ],
+      "authors": [
+        "Keerthana Mohan",
+        "Gareth H. McKinley",
+        "David Fernández Rivas",
+        "Miguel A. Quetzeri-Santiago"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 15353,
+    "total": 15368,
     "journals": 277,
-    "last_update": "2026-12-26 05:33:25",
-    "reactor-thermal_count": 2708,
-    "heat-transfer_count": 5009,
+    "last_update": "2026-12-27 05:24:03",
+    "reactor-thermal_count": 2717,
+    "heat-transfer_count": 5015,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2955
+        "count": 2959
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1162
+        "count": 1163
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 743
+        "count": 745
       },
       {
         "name": "International Journal of Thermal Sciences",
@@ -389176,15 +389612,15 @@
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 603
+        "count": 607
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 396
+        "count": 398
       },
       {
         "name": "Progress in Nuclear Energy",
-        "count": 321
+        "count": 322
       },
       {
         "name": "Nuclear Technology",
@@ -389200,7 +389636,7 @@
       },
       {
         "name": "Experimental Thermal and Fluid Science",
-        "count": 112
+        "count": 113
       },
       {
         "name": "Science",
@@ -390269,10 +390705,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-27",
-        "count": 24
-      },
-      {
         "date": "2026-11-28",
         "count": 31
       },
@@ -390286,7 +390718,7 @@
       },
       {
         "date": "2026-12-01",
-        "count": 123
+        "count": 127
       },
       {
         "date": "2026-12-02",
@@ -390382,10 +390814,14 @@
       },
       {
         "date": "2026-12-25",
-        "count": 1
+        "count": 12
       },
       {
         "date": "2026-12-26",
+        "count": 0
+      },
+      {
+        "date": "2026-12-27",
         "count": 0
       }
     ]
@@ -390604,5 +391040,5 @@
       }
     ]
   },
-  "export_time": "2026-12-26T05:33:25.190868"
+  "export_time": "2026-12-27T05:24:03.514487"
 }
