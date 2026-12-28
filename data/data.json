@@ -389584,43 +389584,869 @@
         "Miguel A. Quetzeri-Santiago"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254784123",
+      "title": "The development of Monte Carlo simulation for particle transport at CEA: A historical overview",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115393",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115393",
+      "cited_by_count": 0,
+      "keywords": [
+        "Monte Carlo simulation",
+        "particle transport",
+        "radiative transfer",
+        "radiation shielding",
+        "reactor physics",
+        "criticality safety",
+        "nuclear instrumentation",
+        "CEA",
+        "nuclear industry"
+      ],
+      "authors": [
+        "J.C. Nimal",
+        "Cheikh M. Diop",
+        "Andrea Zoia"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254794117",
+      "title": "Neutronic and thermal design of SHYMR, a 3.0 MWt solid-state, heat pipe cooled, yttrium hydride moderated microreactor with in-core control rods",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115416",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115416",
+      "cited_by_count": 0,
+      "keywords": [
+        "microreactors",
+        "heat pipe cooling",
+        "uranium nitride fuel",
+        "moderator temperature coefficient",
+        "hydride decomposition",
+        "radiation damage",
+        "displacement per atom",
+        "core lifetime"
+      ],
+      "authors": [
+        "Tunahan Recep Torun",
+        "Büşra Aydın",
+        "Hasan Ogul"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254809525",
+      "title": "Transportation shielding and dosimetry implications of reduced activation ferritic-martensitic pressure vessels in defueled nuclear microreactors",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115415",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115415",
+      "cited_by_count": 0,
+      "keywords": [
+        "nuclear microreactors",
+        "reactor pressure vessel steel",
+        "reduced activation ferritic/martensitic steel",
+        "EUROFER97",
+        "radioactive decay",
+        "gamma dose",
+        "neutron shielding",
+        "fast reactors",
+        "heat pipe reactor"
+      ],
+      "authors": [
+        "Hikaru Hiruta",
+        "Ishita Trivedi",
+        "Jordan Andrew Evans",
+        "Nicolas E. Woolstenhulme"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7204147371",
+      "title": "E-biofuels emergence via thermodynamics and process assessment: the visionary legacy of Jean-Marie Seiler",
+      "abstract": "Jean-Marie Seiler was a key contributor to advanced synthetic fuel development at CEA, pioneering thermodynamic calculations and techno-economic process assessments. He also made notable contributions to the understanding of gasification, ash behaviour and reactor technology. Although many innovations remained in internal notes, his scientific legacy is highly significant. This article reviews his foundational contributions, focusing on how thermodynamics and process assessment shaped the innovative concept of e-biofuels. First, the thermodynamic method drastically improved the accuracy of process mass and energy balances, leading to several breakthroughs such as optimal conversion parameters (1000–1500 °C and 20–30 bar). Second, he leveraged these findings to introduce the e-biofuel concept in 2003. To overcome the biomass hydrogen deficit, he proposed injecting carbon-free electrolytic hydrogen, which initial assessments showed could increase carbon yield by a factor of 2 to 3. This article demonstrates how his rigorous methodology revealed the superior efficiency of e-biofuel pathways.",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113161",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113161",
+      "cited_by_count": 0,
+      "keywords": [
+        "biomass gasification",
+        "energy balance",
+        "mass balance",
+        "hydrogen injection",
+        "water electrolysis",
+        "nuclear reactor technology",
+        "process evaluation",
+        "CEA"
+      ],
+      "authors": [
+        "Guillaume Boissonnet"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254807865",
+      "title": "Startup optimization of a medium-temperature heat-pipe-cooled reactor coupled with a closed Brayton cycle using state-triggered stepwise reactivity control",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113179",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113179",
+      "cited_by_count": 0,
+      "keywords": [
+        "closed Brayton cycle",
+        "reactor start-up",
+        "point kinetics model",
+        "power oscillation suppression"
+      ],
+      "authors": [
+        "Zenghao Liu",
+        "Laishun Wang",
+        "Binghuo Yan"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254779378",
+      "title": "Sensitivity-informed data assimilation for turbulence model calibration in rod-bundle fuel assembly",
+      "abstract": "",
+      "journal_name": "Progress in Nuclear Energy",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.pnucene.2026.106778",
+      "doi": "https://doi.org/10.1016/j.pnucene.2026.106778",
+      "cited_by_count": 0,
+      "keywords": [
+        "sensitivity analysis",
+        "data assimilation",
+        "turbulence model calibration",
+        "rod bundles",
+        "fuel assembly",
+        "turbulent flow",
+        "nuclear reactor thermal hydraulics"
+      ],
+      "authors": [
+        "Yi Li",
+        "Hanwen Luo",
+        "Sen Li",
+        "Yingzheng Liu",
+        "Jinbiao Xiong"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254786376",
+      "title": "Field validation of VRDose-based occupational dose prediction for steam generator manway operations in pressurized water reactors: Derivation of correction factors from decadal measured dose data",
+      "abstract": "This study evaluated the field applicability of VRDose-based computational dose prediction for steam generator manway operations in Korean pressurized water reactors and derived measured-data-based correction factors. Manway operations are representative close-contact, high-radiation-exposure tasks performed during planned maintenance, with external exposure varying by worker position, working time, and local radiation field distribution. A VRDose scenario was constructed using documented practitioner-interview summaries, focusing on major close-contact tasks. Measured dose and worker-time data for 2013–2022 were used to derive correction factors. The normalized VRDose prediction was 0.03628 mSv h -1 , approximately 10.3% higher than the measured annual mean of 0.03288 mSv h -1 . Under the stated statistical assumptions, the nominal 95% confidence interval for the difference was −0.00201 to 0.00881 mSv h -1 , and the exploratory t-test gave p = 0.189. Annual correction factors ranged from 0.66147 to 1.23636, with a mean of 0.90627 and a sample standard deviation of 0.20853. The study demonstrates a manway-specific application of a correction-factor procedure that can be implemented for other maintenance tasks using corresponding measured data and computational scenarios. The numerical correction factors are specific to the analyzed manway scenario and dataset, and their transfer to other tasks or work conditions requires separate evaluation and validation.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104963",
+      "doi": "https://doi.org/10.1016/j.net.2026.104963",
+      "cited_by_count": 0,
+      "keywords": [
+        "pressurized water reactor",
+        "correction factors",
+        "external radiation exposure",
+        "field validation",
+        "Korean nuclear power plants"
+      ],
+      "authors": [
+        "Changju Song",
+        "Tae Young Kong",
+        "Jaeok Park",
+        "Jiung Kim",
+        "Hoyeon Lee",
+        "Jiyeon Jun",
+        "Jihee Yang",
+        "장한"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254787550",
+      "title": "Propagation of iron-data uncertainty to VVER-440 vessel fluence and ex-vessel dosimetry: covariance sampling of nuclear data libraries and total Monte Carlo",
+      "abstract": "Reactor pressure vessel integrity assessment requires fast-neutron fluence with a defensible uncertainty. The contribution of iron transport data has not been quantified for VVER-440 ex-vessel dosimetry. We propagated random iron data through a pin-wise MCNP6.3 model of Dukovany Unit 3. We used 300 TENDL random evaluations of the four stable iron isotopes (total Monte Carlo) and 100 cross-section samples from the covariances of each of ENDF/B-VII.1, ENDF/B-VIII.1, JEFF-4.0 and JENDL-5. For fluence above 0.5 and 1.0 MeV, iron data give a moderate relative standard deviation at the inner vessel surface: 2.19–2.42% with TENDL and 3.00–5.19% with the library covariances. Across the vessel wall, it grows 1.53–3.08 times, to 4.42–12.70% at the outer surface. The six ex-vessel monitors show 4.72–20.81%. In units of their own iron-data standard deviations, the four libraries span only 0.50–1.59. With a Pu-239 source, the TENDL mean fluence lies 10–32% below ENDF/B-VII.1. The TENDL-2021 Fe-56 evaluation accounts for 35–62% of the logarithmic difference between the central TENDL calculation and ENDF/B-VII.1. Inferring fluence above 0.5 MeV from the Nb-93(n,n') monitor halves the iron-data uncertainty at the monitor position. At the inner surface, no single monitor reduces it.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104962",
+      "doi": "https://doi.org/10.1016/j.net.2026.104962",
+      "cited_by_count": 0,
+      "keywords": [
+        "VVER-440 reactor",
+        "reactor pressure vessel",
+        "fast neutron fluence",
+        "nuclear data libraries",
+        "TENDL",
+        "ENDF/B-VIII.1",
+        "JENDL-5"
+      ],
+      "authors": [
+        "Martin Lovecký",
+        "O Bůžek",
+        "Jiří Závorka",
+        "Radek Škoda"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254805819",
+      "title": "S-values for the radon-222 decay chain in the ICRP-145 reference adult male phantom: GATE/Geant4 Monte Carlo simulations",
+      "abstract": "222 Rn and its decay products are the main source of public exposure to natural ionising radiation and represent one of the leading causes of lung cancer after smoking. The assessment of the associated doses is based on dosimetric coefficients, the determination of which depends, in particular, on the geometric models used to represent the respiratory tract. This study presents a Monte Carlo assessment of the S-values associated with the 222 Rn decay chain, using the voxelised version of the ICRP 145 reference adult male phantom. The simulations were carried out using the GATE/Geant4 platform, taking into account the transport of alpha, beta and gamma emissions generated by the RadioactiveDecay module. A total activity of 1 Bq was distributed amongst the various respiratory source regions in accordance with the adopted deposition profile. The S-values were determined in each target region using the DoseByRegions actor, in accordance with the MIRD formalism. For each target region, the value obtained represents the cumulative contribution of all respiratory source regions. The results highlight a varied regional distribution of S-values within the respiratory tract and also enable the quantification of cross-irradiation of organs and tissues containing no source activity. The coefficients obtained provide a basis for estimating the regional absorbed doses associated with the inhalation of radon and its decay products, provided that the time integrated activities corresponding to the exposure scenario under study are known and that a regional distribution consistent with the deposition profile used in the simulations is maintained.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104955",
+      "doi": "https://doi.org/10.1016/j.net.2026.104955",
+      "cited_by_count": 0,
+      "keywords": [
+        "S-values",
+        "respiratory tract dosimetry",
+        "inhalation exposure",
+        "lung cancer",
+        "MIRD formalism",
+        "GATE/Geant4",
+        "deposition profile"
+      ],
+      "authors": [
+        "N. Kayouh",
+        "K. Laazouzi",
+        "Catherine C.O. Silva",
+        "Y. El Attaoui",
+        "R. Rabi",
+        "Hamid Boukhal",
+        "Lhoucine Oufni"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7223226689",
+      "title": "Finite-contact CO2 uptake in amine droplets: Predicting reduced-model errors from diffusion",
+      "abstract": "Most spray-absorber models treat droplets as well mixed. In aqueous monoethanolamine (MEA), CO 2 reacts much faster than the carbamate product diffuses, so the surface loading exceeds the mean by a surface excess. A linear-driving-force (LDF) model adds the developed excess, its long-contact value, to the mean loading from the start. The feedback number β measures how strongly this developed excess suppresses the uptake. Because CO 2 reacts in a thin layer, the reaction can be placed at the surface. With the uptake rate also linear in the surface loading, carbamate diffusion becomes heat conduction in a sphere with Biot number B i = 5 β . Its exact solution predicts the errors of the well-mixed model and this LDF model from the well-mixed calculation alone. These errors were predicted for 106 radially resolved simulations of stagnant MEA droplets in constant conditions, 14 before they were run. Predicted and resolved errors differed by medians of 0.16 (well-mixed) and 0.11 (LDF) percentage points. These differences reached 9.9 percentage points when β rose strongly. Below a crossover contact time, where the two errors are equal in size, the LDF model is worse than keeping the well-mixed model. In units of the carbamate diffusion time over the radius, it approaches 0.0284 at weak feedback and 1.54 / B i 2 beyond the MEA range. Eighteen further droplets registered in advance confirmed that the crossover moves with β as predicted. A closure whose excess grows with two time constants kept all 124 end-of-contact uptake errors within 2.2 % at the run time of the well-mixed model.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130033",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130033",
+      "cited_by_count": 0,
+      "keywords": [
+        "CO2 absorption",
+        "monoethanolamine",
+        "surface excess",
+        "Biot number",
+        "contact time",
+        "CO2 capture"
+      ],
+      "authors": [
+        "Ali M. Sefidan",
+        "Ata Sojoudi"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254777839",
+      "title": "Heat exchanger fouling: Thermofluid mechanisms, prediction, control, and maintenance",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130095",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130095",
+      "cited_by_count": 0,
+      "keywords": [
+        "heat exchanger fouling",
+        "fouling mechanisms",
+        "fouling prediction",
+        "antifouling",
+        "fouling removal",
+        "crystallization fouling",
+        "particulate fouling",
+        "biofouling",
+        "multiphysics simulation",
+        "uncertainty quantification",
+        "remaining useful life prediction",
+        "fouling resistance",
+        "thermal transmittance",
+        "pressure drop"
+      ],
+      "authors": [
+        "Pan Wang",
+        "Donghai Xu",
+        "Longhao Xiao",
+        "Feng Liu",
+        "Wenshan Peng",
+        "Jian Hou"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254778496",
+      "title": "Macrolayer and dry-patch dynamics during the transition to boiling crisis",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130093",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130093",
+      "cited_by_count": 0,
+      "keywords": [
+        "boiling crisis",
+        "dry patch",
+        "critical heat flux",
+        "saturated pool boiling",
+        "bubble coalescence",
+        "bubble detachment",
+        "nucleation sites",
+        "dewetting",
+        "near-wall heat transfer",
+        "high-speed infrared thermography"
+      ],
+      "authors": [
+        "Ryota Tamura",
+        "Tomohide Yabuki"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254781263",
+      "title": "Surface-morphology-regulated confined bubble dynamics and heat transfer in microchannel flow boiling on electrodeposited hierarchical surfaces",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130086",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130086",
+      "cited_by_count": 0,
+      "keywords": [
+        "microchannel flow boiling",
+        "hierarchical surface structures",
+        "surface morphology",
+        "bubble coalescence",
+        "capillary wicking",
+        "ethanol",
+        "heat transfer enhancement",
+        "two-phase flow",
+        "bubble tracking",
+        "surface roughness"
+      ],
+      "authors": [
+        "Yanhong Sun",
+        "Chang Liu",
+        "Quanquan Cheng",
+        "Tengfei Xiang",
+        "Guotao Zhang",
+        "Qian Xie"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254795242",
+      "title": "Data-driven prediction of effective thermal conductivity in composite materials with complex microstructures and interfacial conditions",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130096",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130096",
+      "cited_by_count": 0,
+      "keywords": [
+        "effective thermal conductivity",
+        "two-phase composites",
+        "microstructure-property relationship",
+        "debonding",
+        "heat transport",
+        "convolutional neural networks",
+        "kernel ridge regression",
+        "support vector regression",
+        "Gaussian process regression",
+        "feature descriptors",
+        "SHAP analysis",
+        "occlusion analysis",
+        "network connectivity",
+        "image-based machine learning"
+      ],
+      "authors": [
+        "唐政璜",
+        "Yanyan Shao",
+        "Yao Liu",
+        "Guoqiang Luo",
+        "Feng Xu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7202181687",
+      "title": "Genetic algorithm optimisation of a combined-cycle gas turbine under tropical ambient conditions: Base-load derating and the limits of cycle re-optimisation",
+      "abstract": "Combined-cycle gas turbine (CCGT) plants in equatorial climates deliver well below their ISO rating, and re-optimising the cycle for hot and humid conditions is one option for recovering the lost capacity. This paper quantifies that recovery using a genetic algorithm coupled to an OpenModelica and ThermoPower model of an M701F-class plant. To reproduce base-load operation, the firing temperature is held at 1680 K and the fuel flow is solved for each candidate, which avoids over-firing at high ambient temperature. Five design variables are optimised at each ambient temperature with the condenser pressure set by a wet cooling tower, and the re-optimised design is compared against a reference optimised for ISO. A plant optimised for ISO loses 54.6 MW (10.3%) at 32 °C and 81% relative humidity, where temperature costs 56.5 MW and humidity returns only 2.0 MW. Re-optimising for the tropical climate returns 3.8 to 5.5 MW between 30 and 38 °C. The four steam-side variables settle at the same limits in every climate, and a steam cycle built to documented plant practice shows no steam-side gain. Every design stays within the compressor outlet, turbine outlet and shaft-power limits. A constant-efficiency sweep shows that the remaining pressure-ratio optimum is the efficiency peak of the generic compressor map, while a component exergy analysis traces the evaporator loss to the boiling pressure and superheat. Inlet chilling to 20 °C returns 26.1 MW net, five times the re-optimisation gain, which makes inlet air cooling the more effective measure.",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134569",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134569",
+      "cited_by_count": 0,
+      "keywords": [
+        "combined cycle gas turbine",
+        "genetic algorithm optimization",
+        "exergy analysis",
+        "condenser pressure",
+        "compressor pressure ratio",
+        "superheat",
+        "F-class gas turbine"
+      ],
+      "authors": [
+        "Chong Hong Ling",
+        "Kiing Ing Wong"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254772342",
+      "title": "Numerical modeling of a stratified and axially staged ammonia swirl flame powered by a dynamic hybrid deep-learning/tabulated FGM approach",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134546",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134546",
+      "cited_by_count": 0,
+      "keywords": [
+        "ammonia combustion",
+        "swirling flames",
+        "stratified combustion",
+        "flamelet generated manifold",
+        "deep neural network surrogate model",
+        "NOx emissions",
+        "gas turbines",
+        "large eddy simulation",
+        "particle image velocimetry"
+      ],
+      "authors": [
+        "Liqing Lu",
+        "Meng Zhang",
+        "Rongyuan Ju",
+        "Weijie Zhang",
+        "Jinhua Wang",
+        "Zuohua Huang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254775853",
+      "title": "Thermo-hydraulic performance of hybrid nanofluid in open micro heat sink with periodic secondary channels and droplet fins: Experimental and numerical investigation",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134524",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134524",
+      "cited_by_count": 0,
+      "keywords": [
+        "hybrid nanofluid",
+        "micro heat sinks",
+        "thermal-hydraulic performance",
+        "heat transfer enhancement",
+        "chip cooling",
+        "Taguchi method",
+        "thermal resistance",
+        "microchannel geometry"
+      ],
+      "authors": [
+        "Yifan Li",
+        "Yahui Sun",
+        "Rong Gang Gao",
+        "Biyuan Wu",
+        "Hongwei Liu",
+        "Bin Yang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254780679",
+      "title": "Effect of PCM chamber geometry on performance of a battery thermal management system",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134559",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134559",
+      "cited_by_count": 0,
+      "keywords": [
+        "phase change materials",
+        "battery thermal management",
+        "lithium-ion batteries",
+        "ionic wind",
+        "hybrid cooling system",
+        "PCM melting",
+        "forced convection",
+        "heat of fusion",
+        "thermal conductivity",
+        "dynamic viscosity"
+      ],
+      "authors": [
+        "Rishav Kumar",
+        "Dontireddy Hari Hara",
+        "Pradipta Kumar Panigrahi"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254783210",
+      "title": "Thermal and electrical effects of uniform and non-uniform pollen deposition on photovoltaic modules: A three-dimensional CFD study",
+      "abstract": "Pollen deposition reduces photovoltaic power production through optical attenuation while modifying the module temperature field. Previous studies have largely focused on optical and energy-yield losses, leaving the local thermal effects of non-uniform pollen deposition insufficiently characterised. This study develops a three-dimensional conjugate heat-transfer model combining multilayer conduction, turbulent external airflow with buoyancy effects, surface-to-surface radiation, and local temperature-dependent electrical efficiency. Simulations examined irradiances of 600–1000 W m −2 , wind velocities of 0.5–4 m s −1 , and different pollen optical severities. At 800 W m −2 and 1 m s −1 , heavy uniform pollen reduced the average cell temperature by 2.222 K but decreased electrical power by 19.13 % relative to the clean module. Increasing the wind velocity from 0.5 to 4 m s −1 reduced the clean-module average cell temperature by 15.262 K and increased electrical power by 7.65 %. For the prescribed lower-edge-heavy pollen distribution at G = 800 W m −2 and U ∞ = 1 m s −1 , increasing the non-uniformity parameter from 0 to 0.80 changed the average cell temperature by less than 0.06 K and model-estimated electrical power by less than 0.07 % on both grids. Meanwhile, the maximum cell temperature increased by approximately 1.7 K and temperature non-uniformity by approximately 50 %. The predicted peak-temperature increase changed by only 0.044 K under mesh refinement. Within the prescribed optical distribution and local-efficiency formulation, pollen redistribution primarily modifies local thermal behaviour while having little effect on module-averaged performance.",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134552",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134552",
+      "cited_by_count": 0,
+      "keywords": [
+        "pollen deposition",
+        "photovoltaic modules",
+        "electrical efficiency",
+        "conjugate heat transfer",
+        "3D CFD simulation",
+        "wind speed effects",
+        "surface-to-surface radiation",
+        "cell temperature"
+      ],
+      "authors": [
+        "Samer Ali",
+        "Omar Hamad",
+        "Omar Rahal",
+        "Ahmed Mohsin Alsayah",
+        "Dunia Houalla",
+        "Hassan Moussa Nahim",
+        "Jalal Faraj",
+        "Mahmoud Khaled",
+        "Talib Dbouk"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254788911",
+      "title": "Thermal resistance matching and enhancement-priority transitions in thermal interface material–microchannel cooling of high-heat-flux chips",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134576",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134576",
+      "cited_by_count": 0,
+      "keywords": [
+        "thermal interface materials",
+        "microchannel cooling",
+        "microchannel aspect ratio",
+        "Reynolds number",
+        "junction temperature",
+        "conjugate heat transfer",
+        "design maps"
+      ],
+      "authors": [
+        "Shuangqing Tian",
+        "Kun Du",
+        "Cunliang Liu",
+        "Wanyue Zhang",
+        "Huiwei Song",
+        "Bengt Ake Sunden"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254793531",
+      "title": "RESTAR-HF: Development and application of a refined subchannel code for transient thermal-hydraulic safety analysis of reactor cores with helical fuel",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134489",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134489",
+      "cited_by_count": 0,
+      "keywords": [
+        "small modular reactors",
+        "transient thermal-hydraulics",
+        "dNBR",
+        "unprotected loss of flow",
+        "swirling flow",
+        "cladding temperature",
+        "fuel assembly thermal-hydraulics"
+      ],
+      "authors": [
+        "Junsen Fu",
+        "Yao Xiao",
+        "Jiaming Shang",
+        "Hui Guo",
+        "Qufei Song",
+        "Ruixiang Wang",
+        "Hanyang Gu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254795841",
+      "title": "Thermal resistance evaluation and application validation of indium-based thermal interface materials for single-phase immersion cooling of high-power AI servers",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134558",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134558",
+      "cited_by_count": 0,
+      "keywords": [
+        "thermal interface materials",
+        "indium",
+        "immersion cooling",
+        "single-phase immersion cooling",
+        "interfacial thermal resistance",
+        "contact pressure",
+        "heat flux",
+        "surface modification",
+        "thermal grease"
+      ],
+      "authors": [
+        "Bo Liu",
+        "Daoguang Yu",
+        "一飞 刘",
+        "Man Wang",
+        "Gongming Xin"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254798515",
+      "title": "A feedback-driven configuration-topology coupled optimization framework for liquid cooling plate design of lithium-ion batteries",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134591",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134591",
+      "cited_by_count": 0,
+      "keywords": [
+        "lithium-ion battery thermal management",
+        "liquid cooling plate",
+        "topology optimization",
+        "feedback-driven optimization",
+        "thermal-hydraulic performance",
+        "coolant flow distribution",
+        "channel morphology",
+        "pressure drop",
+        "battery pack cooling"
+      ],
+      "authors": [
+        "Wenhao Zhu",
+        "Hanlin Li",
+        "Peng Liu",
+        "Yongjie Liu",
+        "Lei Jiang",
+        "Gang Wu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254806450",
+      "title": "Quantitative assessment of dielectric coolants for suppressing cascading thermal runaway in lithium-ion batteries under immersion cooling",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134518",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134518",
+      "cited_by_count": 0,
+      "keywords": [
+        "thermal runaway",
+        "lithium-ion batteries",
+        "immersion cooling",
+        "dielectric coolant",
+        "thermal runaway suppression",
+        "polydimethylsiloxane",
+        "transformer oil",
+        "mineral oil",
+        "silicone oil",
+        "battery modules",
+        "thermal safety",
+        "electric vehicles",
+        "energy storage systems",
+        "thermal management",
+        "state of charge"
+      ],
+      "authors": [
+        "Peizhao Lyu",
+        "Ya Jiang",
+        "Yuxiao Tian",
+        "Xinjiang Fan",
+        "Zhenhua An",
+        "Zonghao Wang",
+        "Jingyi Zhao",
+        "Zhonghao Rao"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254788653",
+      "title": "Nonsingular Fractional Kernels in the Single‐Relaxation Pennes Bioheat Equation: High‐Frequency Diffusion and the Absence of Finite‐Speed Propagation",
+      "abstract": "Modeling heat transfer in tissue is important for evaluating and treating hyperthermia, cryosurgery, and thermal injuries. Nonsingular fractional kernels have been introduced into Pennes bioheat models, and several studies associate them with finite‐speed, non‐Fourier transport. We examine the single‐relaxation fractional Pennes equation in which Jumarie's derivative is replaced by the Atangana–Baleanu–Caputo (ABC) operator. The relaxation factor inherited from Jumarie's fractional Taylor expansion has no corresponding derivation in the ABC framework, so the constitutive law is postulated rather than derived. The formulation used in the literature is dimensionally inconsistent for fractional orders below one, so its predictions depend on the unit of time. We derive a dimensionally consistent operator, the ABC derivative with respect to t/τ, and use it for all results. For fractional orders below one, we prove that the step response is strictly positive at every depth for every positive time, and we bound its early‐time magnitude. A wavefront requires the wavenumber to grow linearly with frequency, which happens only at order one, recovering the classical speed (k / ρCτ) 1/2. The argument extends to completely monotone nonsingular kernels, including Caputo–Fabrizio. Jumarie's formulation also lacks a true wavefront, but its high‐frequency exponent varies continuously with fractional order, whereas the ABC exponent remains fixed at the Fourier value. Numerical inversion, verified independently, confirms smooth, front‐free temperature fields. Thus, nonsingular kernels are better suited to graded thermal memory and attenuation than to finite‐speed bioheat transport. These conclusions concern the model's mathematical structure, not experimental evidence of thermal waves in tissue.",
+      "journal_name": "ASME Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1002/jhmt.70023",
+      "doi": "https://doi.org/10.1002/jhmt.70023",
+      "cited_by_count": 0,
+      "keywords": [
+        "Pennes bioheat equation",
+        "Atangana-Baleanu-Caputo derivative",
+        "Caputo-Fabrizio derivative",
+        "finite speed of propagation",
+        "thermal waves",
+        "step response",
+        "constitutive equations",
+        "hyperthermia"
+      ],
+      "authors": [
+        "Md. Ashraful Karim Robin",
+        "M.Z.A. Rahman",
+        "Rakib Hasan"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254788658",
+      "title": "A Generalized Thermal Circuit Model for Extended Surfaces With Arbitrary Boundary Conditions",
+      "abstract": "Thermal resistance networks provide a practical reduced‐order approach for one‐dimensional heat‐transfer analysis. Although classical fin theory provides analytical solutions for various boundary conditions, incorporating an extended surface with independently prescribed temperatures at both ends into a larger thermal network requires an appropriate equivalent circuit representation. Building on established Pi‐network and thermal quadrupole methods, the present work develops an analytical three‐port Tee‐network formulation for steady‐state heat transfer in extended surfaces with prescribed temperatures at both ends and distributed convection along the exposed perimeter. The governing steady‐state heat equation is solved analytically, and the equivalent network resistances are derived in closed form for constant‐property, uniform‐cross‐section geometries. The proposed Tee‐network is compared with established Pi‐network and thermal quadrupole approaches to demonstrate the relationships and distinctions among these representations. The formulation recovers classical conductive resistance in the absence of convection and conventional steady‐state fin solutions under appropriate boundary conditions. Predictions are validated against three‐dimensional ANSYS CFX steady‐state simulations, with fin temperatures generally agreeing within 3% of numerical results. An extension to convective‐tip boundary conditions is also demonstrated, recovering the corresponding classical analytical solution. The proposed formulation provides a compact reduced‐order representation for incorporating extended surfaces into coupled steady‐state thermal resistance networks.",
+      "journal_name": "ASME Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-25",
+      "url": "https://doi.org/10.1002/jhmt.70022",
+      "doi": "https://doi.org/10.1002/jhmt.70022",
+      "cited_by_count": 0,
+      "keywords": [
+        "thermal resistance network",
+        "extended surfaces",
+        "fins",
+        "π-network",
+        "steady-state heat transfer",
+        "model reduction",
+        "equivalent circuit model"
+      ],
+      "authors": [
+        "Christopher McNamara",
+        "Genesis Ponce",
+        "Kevin R. Andeson"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254778826",
+      "title": "Thermal performance of aluminum–water vapor chambers with a hierarchical perforated mesh wick for high heat flux electronics",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111637",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111637",
+      "cited_by_count": 0,
+      "keywords": [
+        "vapor chamber",
+        "high heat flux electronics",
+        "thermal management",
+        "aluminum passivation",
+        "interfacial corrosion",
+        "filling factor",
+        "effective thermal conductivity",
+        "thermal resistance",
+        "laser perforation",
+        "water cooling"
+      ],
+      "authors": [
+        "Zhiwen Zhou",
+        "Yong Tang",
+        "Runxing Cai",
+        "Shiwei Zhang",
+        "Jianguo Lei",
+        "Heng Tang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254795024",
+      "title": "Thermal sensitivity of droplet evaporation, mixing and ignition in dilute methanol sprays issuing into a hot vitiated coflow",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111620",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111620",
+      "cited_by_count": 0,
+      "keywords": [
+        "droplet evaporation",
+        "spray ignition",
+        "methanol spray",
+        "interphase heat and mass transfer",
+        "turbulent mixing",
+        "Damköhler number",
+        "lift-off distance",
+        "film theory",
+        "mixing time",
+        "large eddy simulation"
+      ],
+      "authors": [
+        "Zafar Alam",
+        "Ashoke De",
+        "Assaad Rachid Masri"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254802101",
+      "title": "Current-controlled near-field radiative heat transfer (NFRHT) enhancement in HTS superconducting thin films based on two-fluid model and free energy theory",
+      "abstract": "",
+      "journal_name": "International Journal of Thermal Sciences",
+      "published_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111631",
+      "doi": "https://doi.org/10.1016/j.ijthermalsci.2026.111631",
+      "cited_by_count": 0,
+      "keywords": [
+        "near-field radiative heat transfer",
+        "high-temperature superconductors",
+        "current modulation",
+        "two-fluid model",
+        "fluctuational electrodynamics",
+        "dielectric function"
+      ],
+      "authors": [
+        "Bixi Li",
+        "Fuzhi Shen",
+        "Hengcheng Zhang",
+        "Chuanjun Huang",
+        "Liancheng Xie",
+        "Zichun Huang",
+        "Linjie Zhang",
+        "Hao Zhang",
+        "Xu Li",
+        "Laifeng Li",
+        "Yuan Zhou"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 15368,
+    "total": 15397,
     "journals": 277,
-    "last_update": "2026-12-27 05:24:03",
-    "reactor-thermal_count": 2717,
-    "heat-transfer_count": 5015,
+    "last_update": "2026-12-28 05:53:12",
+    "reactor-thermal_count": 2726,
+    "heat-transfer_count": 5035,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2959
+        "count": 2969
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1163
+        "count": 1168
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 745
+        "count": 747
       },
       {
         "name": "International Journal of Thermal Sciences",
-        "count": 668
+        "count": 671
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 607
+        "count": 610
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 398
+        "count": 401
       },
       {
         "name": "Progress in Nuclear Energy",
-        "count": 322
+        "count": 323
       },
       {
         "name": "Nuclear Technology",
@@ -389967,6 +390793,10 @@
         "count": 29
       },
       {
+        "name": "ASME Journal of Heat and Mass Transfer",
+        "count": 29
+      },
+      {
         "name": "Review of Financial Studies",
         "count": 28
       },
@@ -390012,10 +390842,6 @@
       },
       {
         "name": "Strategic Management Journal",
-        "count": 27
-      },
-      {
-        "name": "ASME Journal of Heat and Mass Transfer",
         "count": 27
       },
       {
@@ -390705,10 +391531,6 @@
     ],
     "trend": [
       {
-        "date": "2026-11-28",
-        "count": 31
-      },
-      {
         "date": "2026-11-29",
         "count": 0
       },
@@ -390718,7 +391540,7 @@
       },
       {
         "date": "2026-12-01",
-        "count": 127
+        "count": 130
       },
       {
         "date": "2026-12-02",
@@ -390814,14 +391636,18 @@
       },
       {
         "date": "2026-12-25",
-        "count": 12
+        "count": 13
       },
       {
         "date": "2026-12-26",
-        "count": 0
+        "count": 25
       },
       {
         "date": "2026-12-27",
+        "count": 0
+      },
+      {
+        "date": "2026-12-28",
         "count": 0
       }
     ]
@@ -391040,5 +391866,5 @@
       }
     ]
   },
-  "export_time": "2026-12-27T05:24:03.514487"
+  "export_time": "2026-12-28T05:53:12.886282"
 }
