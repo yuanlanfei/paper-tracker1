@@ -390410,19 +390410,240 @@
         "Yuan Zhou"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254841114",
+      "title": "Effect of chemical reaction on gas–liquid interphase mass transfer",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-27",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115413",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115413",
+      "cited_by_count": 0,
+      "keywords": [
+        "iodine uptake",
+        "chemical absorption",
+        "bubble rise",
+        "wet scrubbing",
+        "iodine retention",
+        "sodium hydroxide",
+        "interfacial flux",
+        "temperature dependence of diffusion"
+      ],
+      "authors": [
+        "Yibin Wang",
+        "Lin Li",
+        "Yangyang Wang",
+        "Ruifeng Tian",
+        "Sichao Tan",
+        "Jiming Wen"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7213268545",
+      "title": "High-fidelity OpenMC neutronic verification of the gFHR benchmark with double-heterogeneity representations and HPC scalability",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113204",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113204",
+      "cited_by_count": 0,
+      "keywords": [
+        "OpenMC",
+        "TRISO fuel",
+        "pebble bed reactor",
+        "hexagonal close-packed structure",
+        "hexagonal lattice",
+        "effective multiplication factor",
+        "power distribution",
+        "neutron flux distribution"
+      ],
+      "authors": [
+        "Muhammad Aqib Yasin",
+        "Awais Zahur",
+        "Amjad Nawaz",
+        "Anwar Hussain",
+        "Muhammad Rizwan Ali"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254839097",
+      "title": "Thermal-hydraulic analysis of helical cruciform fuel assemblies in lead–bismuth-cooled reactors under blockage conditions",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113194",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113194",
+      "cited_by_count": 0,
+      "keywords": [
+        "lead-bismuth coolant",
+        "flow blockage",
+        "corrosion product deposition",
+        "thermal-hydraulics",
+        "heat transfer deterioration",
+        "particle deposition",
+        "lead-cooled fast reactor"
+      ],
+      "authors": [
+        "Lv Hao",
+        "Huang Mei",
+        "Zhang Shuai"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254847364",
+      "title": "Fission product release analysis for micro-scale Indonesian PeLUIt-10 reactor",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-27",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113171",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113171",
+      "cited_by_count": 0,
+      "keywords": [
+        "fission product release",
+        "pebble-bed high-temperature gas-cooled reactor",
+        "TRISO fuel",
+        "radiological source term",
+        "fuel temperature",
+        "silver-110m",
+        "cesium-137",
+        "strontium-90",
+        "iodine-131"
+      ],
+      "authors": [
+        "Walid Ramdhani",
+        "Yustus Chrisanto",
+        "Fitria Miftasani",
+        "Dany Mulyana",
+        "Fungky Iqlima Nasyidiah",
+        "Dwi Irwanto",
+        "Topan Setiadipura",
+        "Zaki Su’ud"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254840825",
+      "title": "Radiation Shielding Design Methodology for the Reactor Core of a 15,000 TEU Molten Salt Reactor–Powered Container Ship",
+      "abstract": "The drive toward net-zero greenhouse gas emissions in international shipping has renewed interest in nuclear propulsion for large container vessels, which highlights the need for ship-specific radiation shielding criteria that reflect modern radiological protection practice. This study presents a radiation shielding design methodology for a 15,000 TEU container ship powered by two molten salt reactors. In this methodology, compartment-wise effective dose rate limits are derived from current International Commission on Radiological Protection (ICRP) occupational and public dose recommendations using conservative annual occupancy times, instead of relying on the outdated criteria in International Maritime Organization (IMO) Resolution A.491. Using the MCNP6 code, a three-dimensional model of the ship and two molten salt fast reactor modules is combined with a two-step source treatment that transfers an angular- and energy-dependent source from the reactor scale to the ship scale. Neutron and gamma fluxes are converted to effective dose rates using ICRP 116 coefficients to evaluate both controlled and uncontrolled areas and construct full-ship radiation maps. The proposed shielding configuration limits the combined primary and secondary shielding to about 3,980 ton, satisfying the 5,000 ton design target, while all assessed compartments meet the derived radiation protection criteria. Results show that by following the proposed methodology, calculated effective dose rates in accommodation spaces and on the navigation bridge, which represent the main occupied areas for embarked personnel, are orders of magnitude below typical natural background levels, and the upper deck dose rate does not exceed the background.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104967",
+      "doi": "https://doi.org/10.1016/j.net.2026.104967",
+      "cited_by_count": 0,
+      "keywords": [
+        "radiation shielding design",
+        "molten salt reactors",
+        "effective dose rate",
+        "radiation protection",
+        "radiation maps"
+      ],
+      "authors": [
+        "Seungjae Jo",
+        "Dongwook Kim",
+        "Hyoeun Lee",
+        "Jaehyun Cho"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254832468",
+      "title": "Heat transfer enhancement of topology-optimized mini/micro-channel heat sinks using acoustic streaming",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134583",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134583",
+      "cited_by_count": 0,
+      "keywords": [
+        "acoustic streaming",
+        "topology optimization",
+        "convective heat transfer enhancement",
+        "flow maldistribution",
+        "thermal-hydraulic performance",
+        "thermal boundary layer",
+        "Nusselt number",
+        "high heat flux cooling",
+        "density-based topology optimization",
+        "geometric reconstruction",
+        "acoustic actuation"
+      ],
+      "authors": [
+        "Jiajie Zhang",
+        "Luotong Fu",
+        "Erhui Jiang",
+        "Dongwei Zhang",
+        "Zhuantao He",
+        "Lei Cao"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254836767",
+      "title": "Energy performance and hydraulic feasibility of deep high-temperature aquifer thermal energy storage: A wellbore–reservoir coupled rapid assessment framework",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134589",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134589",
+      "cited_by_count": 0,
+      "keywords": [
+        "aquifer thermal energy storage",
+        "energy performance",
+        "wellbore-reservoir coupling",
+        "geothermal energy storage"
+      ],
+      "authors": [
+        "Wenbin Zhao",
+        "Xiaohui Quan",
+        "Xiujuan Liang",
+        "Weifei Yang",
+        "Changlai Xiao",
+        "Xiaoya Feng",
+        "Jiaqi Chen",
+        "Jinfeng Zhou"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254838457",
+      "title": "Carbon monoxide transport and isolation by double-jet air curtains in mine refuge chambers",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-27",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134596",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134596",
+      "cited_by_count": 0,
+      "keywords": [
+        "carbon monoxide transport",
+        "underground mining safety",
+        "temperature difference"
+      ],
+      "authors": [
+        "Mao Lou",
+        "Liang Ge",
+        "Jiri Zhou",
+        "Hongwei Wu",
+        "Ruiyong Mao",
+        "Zujing Zhang"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 15397,
+    "total": 15405,
     "journals": 277,
-    "last_update": "2026-12-28 05:53:12",
-    "reactor-thermal_count": 2726,
-    "heat-transfer_count": 5035,
+    "last_update": "2026-12-29 06:52:20",
+    "reactor-thermal_count": 2731,
+    "heat-transfer_count": 5038,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2969
+        "count": 2972
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
@@ -390430,7 +390651,7 @@
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 747
+        "count": 750
       },
       {
         "name": "International Journal of Thermal Sciences",
@@ -390438,11 +390659,11 @@
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 610
+        "count": 611
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 401
+        "count": 402
       },
       {
         "name": "Progress in Nuclear Energy",
@@ -391531,16 +391752,12 @@
     ],
     "trend": [
       {
-        "date": "2026-11-29",
-        "count": 0
-      },
-      {
         "date": "2026-11-30",
         "count": 65
       },
       {
         "date": "2026-12-01",
-        "count": 130
+        "count": 131
       },
       {
         "date": "2026-12-02",
@@ -391644,10 +391861,14 @@
       },
       {
         "date": "2026-12-27",
-        "count": 0
+        "count": 7
       },
       {
         "date": "2026-12-28",
+        "count": 0
+      },
+      {
+        "date": "2026-12-29",
         "count": 0
       }
     ]
@@ -391866,5 +392087,5 @@
       }
     ]
   },
-  "export_time": "2026-12-28T05:53:12.886282"
+  "export_time": "2026-12-29T06:52:20.758728"
 }
