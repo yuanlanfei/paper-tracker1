@@ -390631,27 +390631,690 @@
         "Zujing Zhang"
       ],
       "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7156289120",
+      "title": "An FMI-based modelling framework coupling OpenFOAM and Modelica for the assessment of MSR safety-related transients",
+      "abstract": "In the context of numerical modelling, coupling frameworks integrating system codes and high-fidelity multiphysics multidimensional simulations are emerging as promising tools for the analysis of advanced reactor concepts such as Molten Salt Reactors (MSRs). The analysis of MSRs requires modelling approaches capturing the strong coupling between neutronics and thermal-hydraulics and flow-related phenomena arising from the circulating fuel concept. Multidimensional multiphysics simulations are therefore required to resolve the complex flow and transport phenomena that govern reactor steady state and dynamic behaviour, particularly in homogeneous MSRs, which are characterised by the absence of internal structures and by fully three-dimensional configurations. However, the high computational cost and the limited representation of external systems hinder their direct application to plant-scale safety analyses. Conversely, system codes are well suited to represent the global plant dynamics and to support uncertainty quantification, sensitivity analyses, and model calibration based on experimental data, of great relevance in supporting safety assessment and licensing processes, but they cannot accurately describe multidimensional flow-related phenomena. In this work, a modelling framework coupling system codes and high-fidelity multiphysics simulations is developed to integrate different levels of detail within a unique environment. The modelling framework couples OpenFOAM and Modelica through the Functional Mock-up Interface (FMI) standard, which enables the exchange of dynamic simulation models through a standardised container and interface. This approach allows a multidimensional multiphysics representation of the MSR core to be coupled with a system-level description of the overall plant. This work aims to present the coupling methodology and evaluate the benefits and capabilities of the OpenFOAM–Modelica modelling framework, emphasising its added value in capturing more realistic transient behaviour. To this end, coupled simulations are performed for a transient scenario, namely, an Unprotected Loss of Heat Sink. The case study integrates a symmetric portion of the Molten Salt Fast Reactor primary loop with a simplified representation of the intermediate salt circuit and Balance of Plant. The results demonstrate that the coupled OpenFOAM–Modelica approach enables more realistic transient behaviour by capturing dynamic interactions with external loops, highlighting its added value for multiphysics analysis of the primary system.",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115385",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115385",
+      "cited_by_count": 1,
+      "keywords": [
+        "molten salt reactors",
+        "molten salt fast reactor",
+        "reactor transients",
+        "OpenFOAM",
+        "Modelica",
+        "Functional Mock-up Interface",
+        "multiphysics simulation",
+        "neutronics-thermal-hydraulics coupling",
+        "primary loop",
+        "balance of plant",
+        "reactor safety analysis"
+      ],
+      "authors": [
+        "Sophie Deanesi",
+        "Stefano Lorenzi"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254887679",
+      "title": "Reliability assessment of control rod drive line drop time under misalignment conditions based on the Weibull distribution",
+      "abstract": "",
+      "journal_name": "Nuclear Engineering and Design",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.nucengdes.2026.115399",
+      "doi": "https://doi.org/10.1016/j.nucengdes.2026.115399",
+      "cited_by_count": 0,
+      "keywords": [
+        "drop time",
+        "misalignment",
+        "reliability analysis",
+        "Weibull distribution",
+        "nuclear reactor safety",
+        "control rod drive mechanism"
+      ],
+      "authors": [
+        "Mingshen Cheng",
+        "Yizhou Zhu",
+        "Yanfeng Qin",
+        "Chang Liu",
+        "Kai Zhang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254878712",
+      "title": "Flow-induced vibration and grid-to-rod fretting wear of full-length pressurized water reactor fuel rods",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113167",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113167",
+      "cited_by_count": 0,
+      "keywords": [
+        "flow-induced vibration",
+        "turbulent flow",
+        "Archard wear model",
+        "transfer matrix method",
+        "modal superposition"
+      ],
+      "authors": [
+        "Guangyun Min",
+        "Min Lai",
+        "Yilong Li",
+        "Yan Guo",
+        "Xiaopeng Sun",
+        "Naibin Jiang"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254886776",
+      "title": "Derivation of operational intervention levels for items and non-food commodities contaminated in reactor emergencies",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113176",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113176",
+      "cited_by_count": 0,
+      "keywords": [
+        "international trade",
+        "ambient dose equivalent",
+        "spent nuclear fuel",
+        "fuel damage",
+        "Chernobyl accident",
+        "Fukushima Daiichi nuclear accident",
+        "radionuclide mixtures",
+        "disaster preparedness",
+        "emergency response",
+        "Monte Carlo dose calculation"
+      ],
+      "authors": [
+        "Gürdal Gökeri"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254894478",
+      "title": "Experimental and predictive study on reflooding heat transfer in a 5 × 5 dual-cooled annular rod bundle",
+      "abstract": "",
+      "journal_name": "Annals of Nuclear Energy",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.anucene.2026.113199",
+      "doi": "https://doi.org/10.1016/j.anucene.2026.113199",
+      "cited_by_count": 0,
+      "keywords": [
+        "annular fuel",
+        "loss of coolant accident",
+        "pressurized water reactor",
+        "inlet subcooling"
+      ],
+      "authors": [
+        "Baolei Shi",
+        "Jianqiang Shan",
+        "Songtao Ji",
+        "Xiaojun He",
+        "Zhijie Han",
+        "Siyuan Li",
+        "Miao Gui"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254872136",
+      "title": "Radiation-monitoring digital-twins in nuclear decommissioning: A systematic scoping review of architectures, evidence maturity and deployment gaps",
+      "abstract": "Digital-twins are increasingly proposed as a means of coupling physical measurements, digital representations, and decision-support functions in complex nuclear environments. This systematic scoping review maps the reported architectures, sensing pipelines, radiological functions, validation approaches, and evidence maturity of digital-twins relevant to fission nuclear-power-plant decommissioning. Scopus, Web of Science Core Collection, and IEEE Xplore were searched for English-language publications from 2012 to March 2026. The review was reported using PRISMA-ScR and PRISMA-S, and the study characteristics were charted using an ISO 23247-derived architecture supplemented by NIST guidance. Of 131 database records, 55 duplicates were removed, 76 titles and 44 abstracts were screened, 19 full texts were assessed, and 10 sources were included. Four sources addressed robotic inspection, one addressed direct dose mapping, and one provided a hotspot-identification proxy; none directly focused on contamination mapping, ALARA planning, waste characterisation, or final-status survey. Under the review’s coding rubric, sensing and workflow/interface functions were reported in nine of ten sources, 3D/BIM representation and synchronisation in eight, and explicit radiological models in five. There was some evidence of predictive modelling and validation at the component level, but evidence of forecasting and validation at the integrated twin level was limited. The maturity of the evidence consisted of four simulated systems, three prototypes, and three field-tested systems. The evidence therefore supports technical feasibility and finding early applications in situational awareness, but its routine, validated use to inform decisions in regulated decommissioning workflows remains to be established.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104949",
+      "doi": "https://doi.org/10.1016/j.net.2026.104949",
+      "cited_by_count": 0,
+      "keywords": [
+        "digital twin",
+        "nuclear decommissioning",
+        "radiation monitoring",
+        "validation",
+        "evidence maturity",
+        "situational awareness",
+        "pollution mapping",
+        "robotic inspection",
+        "dose mapping",
+        "waste characterization",
+        "final status survey"
+      ],
+      "authors": [
+        "Emmanuel Leo",
+        "Kelum A. A. Gamage",
+        "Olaoluwa Popoola"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254905189",
+      "title": "Numerical investigation on flow-induced vibration and fretting wear of wire-wrapped fuel rod bundle",
+      "abstract": "Liquid metal-cooled fast reactors (LMFRs) are Generation IV candidates featuring wire-wrapped fuel assemblies. Under axial coolant flow, the wire-wrapped fuel rods are susceptible to flow-induced vibration (FIV), which may further lead to fretting wear and threaten cladding integrity. In this study, a one-way coupled numerical framework based on large eddy simulation (LES) and nonlinear structural dynamics is established to investigate the FIV response and fretting wear of the wire-wrapped fuel rod bundle. The results demonstrate that the one-way and two-way coupling predictions are in close agreement, thereby validating the rationality of the one-way coupling approach. The RMS lateral displacement at the lower end of the corner rod is approximately 1.2 times that of the central rod. Intermittent contact events were observed between adjacent rods and between the rods and the wall, with inter-rod contact occurring more frequently. Based on the Archard wear model, the maximum wear depth between the central rod and adjacent rods after 1000 hours of operation was estimated to be approximately 3.2×10 -11 m, which is about five times higher than that between the corner rod and the wall, indicating that inter-rod wear is the dominant concern in the wear assessment of the wire-wrapped fuel bundle.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104970",
+      "doi": "https://doi.org/10.1016/j.net.2026.104970",
+      "cited_by_count": 0,
+      "keywords": [
+        "flow-induced vibration",
+        "fretting wear",
+        "liquid metal fast reactor",
+        "large eddy simulation",
+        "nonlinear structural dynamics",
+        "Archard wear model",
+        "cladding integrity"
+      ],
+      "authors": [
+        "Yan Guo",
+        "Guoliang Zhang",
+        "CHEN Minli",
+        "Junyong Liu",
+        "Naibin Jiang",
+        "Guangyun Min",
+        "Xianghui Lu"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254910629",
+      "title": "Cross-Gated Multi-Scale Translation Network for CeBr3 gamma-ray spectrum reconstruction from complementary NaI(Tl) and LaBr3 measurements",
+      "abstract": "High-resolution gamma-ray spectroscopy supports radionuclide identification and radiation measurement. Scintillation detectors differ in energy resolution, background, and spectral response. NaI(Tl) provides global count trends and continuum information but broadens peaks, whereas LaBr 3 preserves local peak shapes but may exhibit intrinsic background and response deviations. To exploit these responses, a Cross-Gated Multi-Scale Translation Network (CGMT-Net) is proposed to reconstruct CeBr 3 spectra channel by channel from synchronized NaI(Tl) and LaBr 3 measurements. It combines multiscale feature extraction, asymmetric cross-gating, adaptive multiscale fusion, and nonnegative output constraints. Evaluation uses 5234 radioactive model-pad spectra: 4186 for training and 1048 for testing. The method achieves a mean squared error (MSE) of 0.004035, a root mean square error (RMSE) of 0.028966, and a multi-scale structural similarity (MSSIM) of 0.993655. Its RMSE is 68.17%, 71.83%, 27.89%, and 49.98% lower than those of dual-input random forest, dual-input multilayer perceptron, NaI(Tl)-only U-Net, and LaBr 3 -only U-Net baselines, respectively. Transfer evaluation uses 5768 airborne spectra: 2019 for fine-tuning and 3749 for independent testing. On this test set, MSE, RMSE, and MSSIM are 0.019891, 0.135307, and 0.970373, respectively. RMSE is reduced by 64.18%, 66.09%, 24.00%, and 62.78% against the same baselines. Overall, dual-detector learning reduces response discrepancies and improves spectral accuracy and consistency.",
+      "journal_name": "Nuclear Engineering and Technology",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.1016/j.net.2026.104939",
+      "doi": "https://doi.org/10.1016/j.net.2026.104939",
+      "cited_by_count": 0,
+      "keywords": [
+        "NaI(Tl) detector",
+        "LaBr3 detector",
+        "multi-scale feature extraction",
+        "multi-scale feature fusion",
+        "radionuclide identification"
+      ],
+      "authors": [
+        "Ding Yang",
+        "Chuanhao Hu",
+        "Hao Wen",
+        "Wenjun Hu",
+        "Haibei Sun",
+        "Tianpeng Wu",
+        "Jian Yang",
+        "Ju Huang",
+        "Guoqiang Zeng"
+      ],
+      "category": "reactor-thermal"
+    },
+    {
+      "openalex_id": "W7254859597",
+      "title": "Cross-scale prediction of structure evolution and thermal insulation degradation in nanoporous aerogels under long-term thermal aging",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130114",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130114",
+      "cited_by_count": 0,
+      "keywords": [
+        "silica aerogel",
+        "thermal aging",
+        "insulation degradation",
+        "thermal conductivity",
+        "neck growth",
+        "kinetic Monte Carlo",
+        "activation energy",
+        "in situ heating TEM",
+        "multiscale modeling",
+        "porosity",
+        "solid conduction",
+        "radiative transfer"
+      ],
+      "authors": [
+        "Chunlei Sun",
+        "Rui Xue Yang",
+        "Yichao Geng",
+        "Qihao Dai",
+        "G.H. Tang",
+        "Ruoxiang Qiu",
+        "Luo Bai"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254868274",
+      "title": "Enhanced refrigerant flow condensation heat transfer on copper wick structures",
+      "abstract": "The increasing power densities of modern technologies have intensified the demand for high-performance two-phase thermal management solutions. Among these technologies, flow condensation plays a critical role in rejecting heat via phase change. However, its enhancement remains challenging because of the unregulated condensate liquid film formation and growth that serves as the dominant thermal resistance. Unlike flow boiling, flow condensation is governed by transport processes at the free liquid-vapor interface, as opposed to bubble formation at the solid-liquid interface in flow boiling. Thus, liquid inundation of the condensing surface by condensate prevents nano- and microstructures from providing an equivalent performance increase to that observed with flow boiling on structured surfaces. In this study, flow condensation of the low global warming potential (GWP) refrigerants R1233zd(E) and R513A was experimentally investigated in a copper tube with a 4.6 mm inner diameter incorporating 500 μ m -thick sintered copper wick structures, assuming capillary-driven motion within the wick enhances condensate management. The structured surface increased the refrigerant heat transfer coefficient by up to 150% for R513A and 50% for R1233zd(E) at a mass flux of 100 kg m⁻² s⁻¹ . Although the enhancement decreased with increasing mass flux, the wick structure consistently improved overall thermal performance. To identify the enhancement mechanisms, the enhancement factor was examined alongside flow regimes, liquid-film thickness, pressure drop, and single-phase heat transfer. The dominant mechanism depends on refrigerant properties and flow conditions, involving increased surface area, near-wall turbulence, vapor-wick interaction, and capillary-driven liquid redistribution.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130088",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130088",
+      "cited_by_count": 0,
+      "keywords": [
+        "flow condensation",
+        "condensation heat transfer enhancement",
+        "low-GWP refrigerants",
+        "R1233zd(E)",
+        "R513A",
+        "liquid film thickness",
+        "structured surfaces",
+        "near-wall turbulence",
+        "pressure drop"
+      ],
+      "authors": [
+        "Parsa Faghihi",
+        "B. Singh",
+        "Sujan Dewanjee",
+        "Jiazheng Liu",
+        "Vishwanath Ganesan",
+        "Md Rakibul Hasan Roni",
+        "Ali Salehi",
+        "Chengyan Li",
+        "Evgeny Shatskiy",
+        "L. Winston Zhang",
+        "Paul V. Braun",
+        "Nenad Miljkovic"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254868417",
+      "title": "Dimensionless pressure-decay identification of adsorber mass-transfer dynamics",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130091",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130091",
+      "cited_by_count": 0,
+      "keywords": [
+        "adsorbers",
+        "mass transfer",
+        "pressure decay",
+        "dimensionless analysis",
+        "adsorption kinetics"
+      ],
+      "authors": [
+        "Amir Zivariravan",
+        "Giulio Santori",
+        "Alessia Arteconi"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254874807",
+      "title": "A composite microchannel heat sink with triangular ribs for flow disturbance and deflected flow enhanced heat transfer for high-power electronic chip cooling",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130109",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130109",
+      "cited_by_count": 0,
+      "keywords": [
+        "microchannel heat sinks",
+        "triangular ribs",
+        "flow disturbance",
+        "heat transfer enhancement",
+        "electronic packaging thermal management"
+      ],
+      "authors": [
+        "Zhengchang Yuan",
+        "Jin Chen",
+        "Xiwei Huang",
+        "Lingling Sun"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254895986",
+      "title": "Optimisation of vapor-compression cooling systems for eVTOL batteries under varying ambient and power-hungry demands",
+      "abstract": "Effective thermal management of lithium-ion batteries is essential for electric vertical take-off and landing aircraft, where high heat generation during hover and elevated ambient temperatures pose critical challenges. Building on a vapour-compression-based thermal management system (TMS), this work develops a multi-fidelity modelling and optimisation framework that concurrently captures battery thermal and aging behaviour, TMS power consumption and mass, and couples the TMS with an eVTOL sizing environment to account for mission power demand and ambient-temperature dependence. System performance is evaluated across ambient temperatures of 15–45 °C and hover durations of 1–7 min for both design (sizing) and off-design (rating) analyses. The results show that, with a mass of 120 kg (about 13% of the battery pack), the cooling system maintains the battery temperature below 50 °C and enables between 2802 and 3315 feasible flights. Compared with a thermoelectric cooler of the same mass (350–2200 flights) or passive cooling without refrigeration (effective only below 25 °C) (Zhao et al., 2025), the proposed vapor compression cycle demonstrates substantially greater endurance and robustness. The results indicate that higher ambient temperatures reduce the number of feasible flights by increasing compressor power demand and lowering system efficiency. Under the adopted fixed-SOC mission definition, longer hover durations can increase the predicted number of flights because the associated reduction in cruise distance shortens the mission and reduces cumulative BTMS energy consumption. This increase in flight count should not be interpreted as improved endurance for missions of equal range. These findings establish the vapor compression cycle as a scalable and weight-efficient cooling solution for future electric vertical take-off and landing vehicles.",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130079",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130079",
+      "cited_by_count": 0,
+      "keywords": [
+        "vapor compression refrigeration",
+        "battery thermal management",
+        "eVTOL aircraft",
+        "lithium-ion batteries",
+        "battery degradation",
+        "multi-fidelity modeling",
+        "ambient temperature effects",
+        "compressor power consumption",
+        "battery life"
+      ],
+      "authors": [
+        "Chunrong Zhao",
+        "Conrado Ermel",
+        "Marcus V. A. Bianchi",
+        "Dries Verstraete"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254910106",
+      "title": "Physics-informed ensemble learning for predicting interfacial thermal conductance in semiconductor trilayer heterostructures",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130129",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130129",
+      "cited_by_count": 0,
+      "keywords": [
+        "interfacial thermal conductance",
+        "physics-informed machine learning",
+        "ensemble learning",
+        "interlayer thickness dependence",
+        "acoustic mismatch",
+        "gallium oxide",
+        "amorphous interfacial layer",
+        "substrate selection"
+      ],
+      "authors": [
+        "Wei Liu",
+        "Junjie Xu",
+        "Wenzhu Luo",
+        "Yuang Cheng",
+        "Haoyuan Mu",
+        "Enjian Sun",
+        "Ershuai Yin",
+        "Qiang Li"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254917961",
+      "title": "Effects of hollow cylinder array surface on viscous dissipation, detachment dynamics and transient thermal response of nanodroplets",
+      "abstract": "",
+      "journal_name": "International Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130126",
+      "doi": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130126",
+      "cited_by_count": 0,
+      "keywords": [
+        "nanodroplets",
+        "surface effects",
+        "viscous dissipation",
+        "droplet detachment",
+        "transient thermal response",
+        "droplet evaporation",
+        "heat transfer enhancement"
+      ],
+      "authors": [
+        "Kun Zhao",
+        "Pincheng Xiang",
+        "Yong Li",
+        "Min Chen"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254919373",
+      "title": "Thermo-hydraulic performance investigation of a manifold-based double-layer staggered cross-microchannel heat sink for high-power thermal management and enhanced temperature uniformity",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-29",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134577",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134577",
+      "cited_by_count": 0,
+      "keywords": [
+        "microchannel heat sinks",
+        "thermal-hydraulic performance",
+        "temperature uniformity",
+        "heat sink design"
+      ],
+      "authors": [
+        "Changyi Cui",
+        "Suoying He",
+        "Yanjie Zhang",
+        "陈红岩",
+        "Shen Cheng"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254867410",
+      "title": "System-level optimization of evaporator wicks for high-heat-flux vapor chambers using model-generated property databases",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134513",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134513",
+      "cited_by_count": 0,
+      "keywords": [
+        "wick permeability",
+        "wick porosity",
+        "capillary pressure",
+        "wick thickness",
+        "liquid transport",
+        "dryout",
+        "boiling",
+        "electronics cooling",
+        "phase change heat transfer"
+      ],
+      "authors": [
+        "Gabriel Ågren",
+        "Lisa Prahl Wittberg",
+        "Yiğit Akkuş",
+        "Jan Visser"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254899723",
+      "title": "Experimental investigation of PVA/PEG hydrogel cooling modules for sustained evaporative thermal management",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134468",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134468",
+      "cited_by_count": 0,
+      "keywords": [
+        "polyvinyl alcohol",
+        "polyethylene glycol",
+        "thermal conductivity enhancement",
+        "structural strengthening",
+        "water replenishment",
+        "heat transfer rate"
+      ],
+      "authors": [
+        "Jianbao Yin",
+        "Shisong Wang",
+        "Mengyan Ye",
+        "Tianrui Hou",
+        "Yuming Xing"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254900899",
+      "title": "Structural characteristics and thermal-response mechanism of a novel coal-gangue-based interconnected-pore backfill material: Experiments and simulations",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134598",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134598",
+      "cited_by_count": 0,
+      "keywords": [
+        "interconnected pore structure",
+        "heat removal",
+        "underground coal mines",
+        "geothermal energy recovery",
+        "aggregate size",
+        "pore network",
+        "hydraulic conductivity",
+        "preferential flow paths",
+        "heat transfer performance"
+      ],
+      "authors": [
+        "Jiahao Guo",
+        "Hengfeng Liu",
+        "Baiyi Li",
+        "Zhihui Sun",
+        "Jialong Li",
+        "Guangming Zhao",
+        "Shuaijie Zhang",
+        "Shuqi Liu"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254906302",
+      "title": "Machine learning-based prediction for cooling behaviors of spherical fruits and vegetables in forced air pre-cooling",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134553",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134553",
+      "cited_by_count": 0,
+      "keywords": [
+        "fruit cooling",
+        "machine learning prediction",
+        "postharvest cooling"
+      ],
+      "authors": [
+        "Binguang Jia",
+        "Da Wang",
+        "Di Wu",
+        "Chaoyang Yao",
+        "Shengye Wang"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254909135",
+      "title": "Exergo-economic optimization of source-to-sink CO2 transport through a decommissioned pipeline",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134511",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134511",
+      "cited_by_count": 0,
+      "keywords": [
+        "CO2 transport",
+        "multistage compressor",
+        "thermal-hydraulic modeling",
+        "buried pipelines",
+        "exergy analysis",
+        "techno-economic analysis",
+        "levelized cost",
+        "exergy efficiency",
+        "non-dominated sorting genetic algorithm",
+        "carbon capture and storage"
+      ],
+      "authors": [
+        "Allan de Bastos Falcão",
+        "Marcus Vinícius P. Carneiro",
+        "Jaime Andrés Lozano",
+        "Jader Riso Barbosa Jr.",
+        "Alexandre K. da Silva"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254909504",
+      "title": "Experimental evidence that upstream heating suppresses deterioration of supercritical heat transfer in upward flow",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134547",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134547",
+      "cited_by_count": 0,
+      "keywords": [
+        "supercritical heat transfer",
+        "upward flow",
+        "heat transfer deterioration",
+        "supercritical water"
+      ],
+      "authors": [
+        "Sixu Yuan",
+        "Wenji Wang",
+        "Changqing Shao",
+        "Zhouhang Li"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254909659",
+      "title": "Spark plug specification and control variables for achieving maximum torque and power of hydrogen heavy-duty engines",
+      "abstract": "",
+      "journal_name": "Applied Thermal Engineering",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1016/j.applthermaleng.2026.134516",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2026.134516",
+      "cited_by_count": 0,
+      "keywords": [
+        "hydrogen engines",
+        "pre-ignition",
+        "engine knock",
+        "port fuel injection",
+        "heavy-duty engines",
+        "combustion phasing",
+        "excess air ratio",
+        "ignition timing",
+        "pressure oscillations"
+      ],
+      "authors": [
+        "Hyunwook Park",
+        "Junsun Lee",
+        "Seungmook Oh",
+        "Changup Kim",
+        "Y W Park",
+        "Dockoon Yoo"
+      ],
+      "category": "heat-transfer"
+    },
+    {
+      "openalex_id": "W7254899816",
+      "title": "Physics‐Informed Neural Network‐Based Time Extrapolation of Turbulent Flow Over a Heated‐Sphere With Data‐Driven Subgrid‐Scale Closure",
+      "abstract": "Physics‐informed neural networks (PINNs) have recently emerged as a promising framework for solving partial differential equations (PDEs) by embedding governing physical laws directly into the loss function. In this work, we investigate turbulent flow over a heated sphere confined within a circular pipe at a Reynolds number of using a time‐adaptive PINN (TA‐PINN) framework coupled with a pretrained neural network (NN)‐based sub‐grid‐scale (sgs) model. The TA‐PINN formulation allows sequential temporal learning, thereby mitigating error accumulation and improving accuracy in time extrapolation. To enhance the representational capacity of the NN and alleviate spectral bias, all models incorporated Fourier feature embeddings. The sgs closure model is trained in a fully data‐driven manner using a high‐fidelity large‐eddy simulation (LES) dataset and is subsequently integrated into the PINN framework to provide a turbulence closure. The proposed hybrid framework is employed to extrapolate the velocity and temperature fields beyond the training window, and its predictive performance is evaluated against reference LES data. The results demonstrate that the combined TA‐PINN and data‐driven sgs modeling strategy is capable of capturing key turbulent features and exhibits strong potential for accurate time extrapolation of velocity and temperature fields in complex flow configurations.",
+      "journal_name": "ASME Journal of Heat and Mass Transfer",
+      "published_date": "2026-12-27",
+      "url": "https://doi.org/10.1002/jhmt.70017",
+      "doi": "https://doi.org/10.1002/jhmt.70017",
+      "cited_by_count": 0,
+      "keywords": [
+        "physics-informed neural networks",
+        "time extrapolation",
+        "turbulent flow",
+        "heated sphere",
+        "subgrid-scale closure",
+        "data-driven turbulence modeling",
+        "spectral bias",
+        "large eddy simulation"
+      ],
+      "authors": [
+        "Saykat Kumar Biswas",
+        "N. K. Anand",
+        "Shuiwang Ji"
+      ],
+      "category": "heat-transfer"
     }
   ],
   "stats": {
-    "total": 15405,
+    "total": 15429,
     "journals": 277,
-    "last_update": "2026-12-29 06:52:20",
-    "reactor-thermal_count": 2731,
-    "heat-transfer_count": 5038,
+    "last_update": "2026-12-30 05:55:30",
+    "reactor-thermal_count": 2739,
+    "heat-transfer_count": 5054,
     "today": 0,
     "by_journal": [
       {
         "name": "Applied Thermal Engineering",
-        "count": 2972
+        "count": 2980
       },
       {
         "name": "International Journal of Heat and Mass Transfer",
-        "count": 1168
+        "count": 1175
       },
       {
         "name": "Annals of Nuclear Energy",
-        "count": 750
+        "count": 753
       },
       {
         "name": "International Journal of Thermal Sciences",
@@ -390659,11 +391322,11 @@
       },
       {
         "name": "Nuclear Engineering and Technology",
-        "count": 611
+        "count": 614
       },
       {
         "name": "Nuclear Engineering and Design",
-        "count": 402
+        "count": 404
       },
       {
         "name": "Progress in Nuclear Energy",
@@ -390998,6 +391661,10 @@
         "count": 30
       },
       {
+        "name": "ASME Journal of Heat and Mass Transfer",
+        "count": 30
+      },
+      {
         "name": "Oxford Bulletin of Economics and Statistics",
         "count": 29
       },
@@ -391011,10 +391678,6 @@
       },
       {
         "name": "The Review of Economics and Statistics",
-        "count": 29
-      },
-      {
-        "name": "ASME Journal of Heat and Mass Transfer",
         "count": 29
       },
       {
@@ -391752,12 +392415,8 @@
     ],
     "trend": [
       {
-        "date": "2026-11-30",
-        "count": 65
-      },
-      {
         "date": "2026-12-01",
-        "count": 131
+        "count": 134
       },
       {
         "date": "2026-12-02",
@@ -391861,14 +392520,18 @@
       },
       {
         "date": "2026-12-27",
-        "count": 7
+        "count": 8
       },
       {
         "date": "2026-12-28",
-        "count": 0
+        "count": 19
       },
       {
         "date": "2026-12-29",
+        "count": 1
+      },
+      {
+        "date": "2026-12-30",
         "count": 0
       }
     ]
@@ -392087,5 +392750,5 @@
       }
     ]
   },
-  "export_time": "2026-12-29T06:52:20.758728"
+  "export_time": "2026-12-30T05:55:30.321599"
 }
